@@ -12,7 +12,7 @@
 | `app/accounts.py` | Account operations, history, ledger, audit totals |
 | `app/schemas.py` | Request/response models and input validation |
 | `app/errors.py` | Domain errors and their HTTP status codes |
-| `app/database.py` | Psycopg 3 connection pool using the CockroachDB connection class |
+| `app/database.py` | Psycopg 3 connection pool (CockroachDB connection class, health check on checkout, failover hosts); see `docs/reliability.md` |
 | `app/settings.py` | Configuration from environment variables |
 | `tests/` | Unit tests, database integration tests, HTTP API tests |
 
@@ -21,6 +21,7 @@
 | Method | Path | Purpose | Success |
 | :--- | :--- | :--- | :--- |
 | GET | `/health` | Database round trip; returns the CockroachDB node that served it | 200 |
+| GET | `/health/pool` | Connection pool statistics | 200 |
 | POST | `/accounts` | Open an account with an opening balance | 201 |
 | GET | `/accounts?limit=&after=&status=` | Keyset-paginated account list | 200 |
 | GET | `/accounts/{id}` | Read one account | 200 |
@@ -105,6 +106,9 @@ After `TX_MAX_ATTEMPTS` attempts the API returns 503 `transaction_retry_exhauste
 | `TX_MAX_ATTEMPTS` | 8 | Attempts per transaction |
 | `TX_BACKOFF_BASE_SECONDS` / `TX_BACKOFF_CAP_SECONDS` | 0.02 / 1.0 | Backoff base and ceiling |
 | `APPLICATION_LABEL` | `banking-api` | `application_name` shown in the DB Console |
+| `DATABASE_FALLBACK_HOSTS` | empty | Comma-separated `host:port` list tried if the primary host is unreachable |
+| `DB_CONNECT_TIMEOUT_SECONDS` | 5 | Connection attempt timeout |
+| `POOL_MAX_LIFETIME_SECONDS` / `POOL_MAX_IDLE_SECONDS` / `POOL_RECONNECT_TIMEOUT_SECONDS` | 900 / 120 / 30 | Pool recycling and background reconnect |
 
 ## 6. Running
 
@@ -146,6 +150,8 @@ pytest
 | :--- | :--- | :--- |
 | `tests/test_retry.py` | No | Retry decisions, rollback on every failure, backoff bounds, retry budget, pool timeout |
 | `tests/test_validation.py` | No | Input validation and idempotency fingerprint |
+| `tests/test_reliability.py` | No | Pool settings, failover connection string, recovery from dead connections |
+| `tests/test_loadtest_helpers.py` | No | Metric parsing and percentile helpers used by the load tests |
 | `tests/test_database_flow.py` | Yes | Real transactions: double entry, replay, key reuse, rollback on each rejection, rollback after partial writes, a forced lost-update race that must be retried, 16 threads hammering 4 hot accounts (money conserved, no negative balance, ledger reconciles), 8 simultaneous requests with one key (one transfer), 48 parallel inserts |
 | `tests/test_api.py` | Yes | Every endpoint over HTTP, status codes, headers and error bodies |
 
@@ -153,6 +159,6 @@ Database tests are skipped automatically when the cluster is not reachable.
 
 ## 8. Notes for the rest of the team
 
-- **Person 4:** the pool is built in `app/database.py`; health checks, reconnect settings and failover tuning go there. The gateway already gets a new connection on every attempt, so a node failure mid-transaction is retried through HAProxy. Idempotency is enforced inside the transfer transaction because the schema requires an `idempotency_keys` row before a `transfers` row (foreign key).
-- **Person 5:** use `X-Transaction-Attempts` to count retries per request and `/audit/totals` to check that total money never changes under load.
+- **Person 4:** done, see `docs/reliability.md`. Idempotency is enforced inside the transfer transaction because the schema requires an `idempotency_keys` row before a `transfers` row (foreign key).
+- **Person 5:** done, see `docs/load-testing.md` and the `loadtest/` folder.
 - **Person 6:** `/health` returns `gateway_node`, which shows which CockroachDB node served the request before and after a node is stopped.
