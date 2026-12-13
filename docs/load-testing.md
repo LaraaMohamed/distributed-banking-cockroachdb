@@ -55,21 +55,25 @@ A monitor samples once per second during each run:
 
 Also look at the DB Console (`http://localhost:8081`, Metrics, SQL and Hardware dashboards) and take screenshots during a run for the report.
 
-## 3. Results (fill in from your own run)
+## 3. Results
 
-Do not copy numbers from anywhere else: run the commands on your machine and paste the generated `loadtest/results/*.md` here.
+Measured on one Windows machine running Docker Desktop (3 CockroachDB v23.1.30 nodes with in-memory stores, HAProxy, one API container), 200 accounts, 30 s per level (`--sweep 4,8,16,32 --duration 30`). Debits equalled credits after every run.
 
 | Workers | Requests | Throughput (req/s) | p50 ms | p95 ms | p99 ms | Error % | Transfers retried % |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 4 | | | | | | | |
-| 8 | | | | | | | |
-| 16 | | | | | | | |
-| 32 | | | | | | | |
+| 4 | 2107 | 70.1 | 70.55 | 88.86 | 101.53 | 0.0 | 0.0 |
+| 8 | 2590 | 86.0 | 84.13 | 183.22 | 259.86 | 0.0 | 0.0 |
+| 16 | 2515 | 83.3 | 175.35 | 329.69 | 421.65 | 0.0 | 0.0 |
+| 32 | 2098 | 68.5 | 351.39 | 641.55 | 820.58 | 0.0 | 0.07 |
 
-Questions to answer in the analysis:
+Hot-row run (`--workers 16 --duration 30 --accounts 5`): 285 requests, 8.8 req/s, p50 394.52 ms, p95 7107.68 ms, p99 17962.09 ms, error rate 0.351% (one `503`), 31.09% of transfers retried (attempt histogram `{1: 133, 2: 31, 3: 13, 4: 4, 5: 8, 7: 2, 8: 2}`). Debits still equalled credits.
 
-1. Where does throughput stop growing as workers increase, and what happens to p95/p99 after that point?
-2. How does the retry percentage change with `--accounts 200` vs `--accounts 5`? (hot-row contention)
-3. Are the HAProxy sessions and SQL query counts spread across all three nodes?
-4. Did any scenario in `concurrency_tests.py` fail? If so, which invariant?
-5. Test environment caveat: the cluster runs on one machine with in-memory stores, so absolute numbers are not production numbers; compare runs against each other.
+Concurrency scenarios: **6 of 6 passed** (320 unique inserts; exactly 10 of 40 overdraft attempts succeeded; 100 opposite transfers without deadlock, total 10000.00; one transfer and 19 replays for 20 same-key requests; `409` for same key with a different body; 600 random transfers with the sum conserved at 25000).
+
+### Analysis
+
+1. **Where throughput stops growing.** It peaks at 8 workers (about 86 req/s) and then falls (83.3 at 16, 68.5 at 32). Past that point extra workers only queue: p50 rises from 84 ms to 351 ms and p99 from 260 ms to 821 ms. The system is saturated by about 8 concurrent clients on this machine.
+2. **Retries vs number of accounts.** With 200 accounts almost no transfer needed a retry (0% to 0.07%). With 5 accounts 31% did, throughput fell to 8.8 req/s and p99 reached about 18 s, because many transactions write the same rows and CockroachDB's SERIALIZABLE isolation aborts conflicting ones (`40001`) so the gateway retries them. Correctness was unaffected.
+3. **Is every node used?** Yes. SQL queries per node were close to even (for example 6271 / 7028 / 6918 at 8 workers) and `/health` samples came from all three gateway nodes. CPU was not even: `roach1` used 29-49% against about 10% on the others (and only 3% on `roach2`/`roach3` in the hot-row run) because it holds the leaseholders of the `accounts` ranges, so writes are coordinated there. HAProxy reported 0 new sessions during runs because the pool reuses long-lived connections; sessions were spread evenly (about 6 per node open at the end).
+4. **Failed scenarios.** None.
+5. **Caveat.** Everything runs on one machine with in-memory stores, so absolute numbers are not production numbers. Compare runs with each other. A real deployment would use separate hosts and persistent disks.

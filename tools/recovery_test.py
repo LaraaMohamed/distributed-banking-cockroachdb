@@ -85,6 +85,10 @@ def main() -> int:
         t.join()
 
     after = setup.get("/audit/totals").json()
+    if "total_balance" not in after or "total_balance" not in before:
+        print("\nRESULT: FAIL (cluster unavailable at audit time; the database lost quorum or the API is down)")
+        print("Hint: with in-memory stores, stop only ONE node and do not restart it during the test.")
+        return 1
     print("\n=== outcome of every logical transfer (one per idempotency key) ===")
     for name, count in outcomes.most_common():
         print(f"  {name:36s} {count}")
