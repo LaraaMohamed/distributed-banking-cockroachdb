@@ -9,7 +9,7 @@ from fastapi.responses import JSONResponse
 from starlette.concurrency import run_in_threadpool
 
 from . import accounts, transfers
-from .database import build_pool
+from .database import build_pool, pool_snapshot
 from .errors import ApiFault
 from .retry import UNIQUE_COLLISION, BackoffPlan, TransactionGateway
 from .schemas import (
@@ -39,6 +39,7 @@ async def lifespan(service: FastAPI) -> AsyncIterator[None]:
     knobs = load_knobs()
     pool = build_pool(knobs)
     pool.open(wait=False)
+    service.state.pool = pool
     service.state.gateway = TransactionGateway(
         pool,
         BackoffPlan(
@@ -123,6 +124,12 @@ def health(gateway: Gateway) -> ClusterPulse:
         server_version=probe_row["server_version"],
         attempts=settled.attempts,
     )
+
+
+@app.get("/health/pool", tags=["system"])
+def pool_health(request: Request) -> dict[str, int]:
+    """Connection-pool statistics: size, free connections, waiters, lost connections."""
+    return pool_snapshot(request.app.state.pool)
 
 
 @app.post(

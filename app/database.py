@@ -1,194 +1,103 @@
+"""Connection pool for CockroachDB (Psycopg 3 + psycopg_pool).
+
+Reliability layers, from the outside in:
+
+1. HAProxy health-checks the nodes and only routes new connections to live ones
+   (see haproxy/haproxy.cfg). This is the primary failover mechanism.
+2. libpq multi-host failover: if DATABASE_FALLBACK_HOSTS is set, those hosts are
+   appended to the connection string, so a *new* connection still succeeds even if
+   HAProxy itself is down (it tries the next host in the list).
+3. The pool validates every connection on checkout (`check_connection`), discards
+   broken ones, and replaces them in the background (`reconnect_timeout`).
+4. TransactionGateway (retry.py) re-runs a whole transaction on a fresh connection
+   when a connection dies mid-transaction.
+"""
+import logging
+from typing import Any
+
+import psycopg
+from psycopg.conninfo import conninfo_to_dict, make_conninfo
 from psycopg.crdb import CrdbConnection
 from psycopg.rows import dict_row
 from psycopg_pool import ConnectionPool
+
 from .settings import RuntimeKnobs
-import time
-from contextlib import contextmanager
-from typing import List, Optional
-import psycopg
-from psycopg_pool import ConnectionPool, PoolTimeout
+
+log = logging.getLogger("banking.pool")
+
+
+def build_conninfo(knobs: RuntimeKnobs) -> str:
+    """Return a libpq connection string that lists the primary host plus any fallbacks.
+
+    libpq accepts comma-separated `host` and `port` lists and tries them in order.
+    """
+    parts = conninfo_to_dict(knobs.database_url)
+    if not knobs.fallback_hosts:
+        return make_conninfo(knobs.database_url)
+
+    default_port = str(parts.get("port") or "26257")
+    hosts = [str(parts.get("host") or "localhost")]
+    ports = [default_port]
+    for entry in knobs.fallback_hosts:
+        host, _, port = entry.partition(":")
+        hosts.append(host)
+        ports.append(port or default_port)
+    return make_conninfo(knobs.database_url, host=",".join(hosts), port=",".join(ports))
+
+
+def _log_reconnect_failure(failed_pool: ConnectionPool) -> None:
+    log.error("pool %s gave up reconnecting to the database", failed_pool.name)
 
 
 def build_pool(knobs: RuntimeKnobs) -> ConnectionPool:
+    connect_kwargs: dict[str, Any] = {
+        "autocommit": True,
+        "row_factory": dict_row,
+        "application_name": knobs.application_label,
+        # Do not hang on a dead node: fail fast so the retry loop can pick another one.
+        "connect_timeout": knobs.connect_timeout_seconds,
+        # Detect half-open TCP connections (node killed without a FIN) in ~45 s at most.
+        "keepalives": 1,
+        "keepalives_idle": 15,
+        "keepalives_interval": 10,
+        "keepalives_count": 3,
+    }
     return ConnectionPool(
-        conninfo=knobs.database_url,
+        conninfo=build_conninfo(knobs),
         connection_class=CrdbConnection,
         min_size=knobs.pool_floor,
         max_size=knobs.pool_ceiling,
         timeout=knobs.pool_wait_seconds,
         name=knobs.application_label,
-        kwargs={
-            "autocommit": True,
-            "row_factory": dict_row,
-            "application_name": knobs.application_label,
-        },
+        kwargs=connect_kwargs,
+        # Run `SELECT 1` on checkout; broken connections are dropped, not handed to callers.
+        check=ConnectionPool.check_connection,
+        # Recycle connections so they re-balance across nodes after a node comes back.
+        max_lifetime=knobs.pool_max_lifetime_seconds,
+        max_idle=knobs.pool_max_idle_seconds,
+        reconnect_timeout=knobs.pool_reconnect_timeout_seconds,
+        reconnect_failed=_log_reconnect_failure,
         open=False,
     )
 
 
-def _iter_conninfo_candidates(knobs: RuntimeKnobs) -> List[str]:
-    """
-    Supports a list of failover endpoints if present on knobs (e.g., database_urls or fallback_urls),
-    otherwise falls back to the primary knobs.database_url.
-    """
-    candidates: List[str] = []
-    for attr in ("database_urls", "fallback_urls", "conninfo_candidates"):
-        val = getattr(knobs, attr, None)
-        if isinstance(val, (list, tuple)):
-            candidates.extend([str(x).strip() for x in val if str(x).strip()])
-        elif isinstance(val, str) and val.strip():
-            candidates.extend([x.strip() for x in val.split(",") if x.strip()])
-
-    primary = getattr(knobs, "database_url", None)
-    if primary and str(primary).strip():
-        p = str(primary).strip()
-        if p not in candidates:
-            candidates.insert(0, p)
-
-    return candidates
+def pool_snapshot(pool: ConnectionPool) -> dict[str, int]:
+    """Current pool statistics (used by /health/pool and the load tests)."""
+    stats = pool.get_stats()
+    keys = (
+        "pool_min",
+        "pool_max",
+        "pool_size",
+        "pool_available",
+        "requests_waiting",
+        "requests_num",
+        "requests_errors",
+        "requests_timeouts",
+        "connections_num",
+        "connections_errors",
+        "connections_lost",
+    )
+    return {key: int(stats.get(key, 0)) for key in keys}
 
 
-class ResilientPoolManager:
-    """Manages the ConnectionPool with:
-    - Pooling: Opening/closing and borrowing/returning connections safely.
-    - Reconnect: Health-checking connections, replacing broken ones, and retrying on connection errors.
-    - Failover: Switching to the next candidate endpoint if opening the pool or connecting fails.
-    """
-
-    def __init__(
-        self,
-        knobs: RuntimeKnobs,
-        reconnect_attempts: int = 3,
-        reconnect_delay: float = 0.2,
-    ) -> None:
-        self.knobs = knobs
-        self.candidates = _iter_conninfo_candidates(knobs)
-        self.reconnect_attempts = reconnect_attempts
-        self.reconnect_delay = reconnect_delay
-        self._active_index: int = 0
-        self._pool: Optional[ConnectionPool] = None
-
-    def _clone_knobs_with_url(self, url: str) -> RuntimeKnobs:
-        # Clone knobs if possible, or update database_url in place as a fallback
-        try:
-            return type(self.knobs)(
-                **{**vars(self.knobs), "database_url": url}
-            )
-        except Exception:
-            self.knobs.database_url = url
-            return self.knobs
-
-    def open_pool(self, force_reopen: bool = False) -> ConnectionPool:
-        """Open the primary pool or fail over to an alternative endpoint."""
-        if self._pool is not None and not getattr(self._pool, "closed", False) and not force_reopen:
-            return self._pool
-
-        if self._pool is not None:
-            try:
-                self._pool.close()
-            except Exception:
-                pass
-            self._pool = None
-
-        last_exc: Optional[Exception] = None
-        total = max(1, len(self.candidates))
-
-        for offset in range(total):
-            idx = (self._active_index + offset) % total
-            url = self.candidates[idx]
-            active_knobs = self._clone_knobs_with_url(url)
-            pool = build_pool(active_knobs)
-            try:
-                pool.open()
-                pool.wait()
-                self._pool = pool
-                self._active_index = idx
-                return self._pool
-            except Exception as exc:
-                last_exc = exc
-                try:
-                    pool.close()
-                except Exception:
-                    pass
-
-        raise psycopg.OperationalError(
-            f"All database endpoints failed during pool open/failover: {last_exc}"
-        )
-
-    def close_pool(self) -> None:
-        if self._pool is not None:
-            try:
-                self._pool.close()
-            finally:
-                self._pool = None
-
-    def _is_conn_alive(self, conn) -> bool:
-        if conn is None or getattr(conn, "closed", True) or getattr(conn, "broken", False):
-            return False
-        try:
-            conn.execute("SELECT 1")
-            return True
-        except Exception:
-            return False
-
-    def _failover_to_next_endpoint(self) -> None:
-        if len(self.candidates) > 1:
-            self._active_index = (self._active_index + 1) % len(self.candidates)
-            self.open_pool(force_reopen=True)
-
-    @contextmanager
-    def connection(self):
-        """
-        Borrow a healthy connection from the pool with automatic reconnect on broken connections
-        and failover to the next node/endpoint when connection failures occur.
-        """
-        last_exc: Optional[Exception] = None
-
-        for attempt in range(1, self.reconnect_attempts + 1):
-            pool = self.open_pool(force_reopen=(attempt > 1 and len(self.candidates) > 1))
-            conn = None
-            discard_conn = False
-
-            try:
-                with pool.connection() as pooled_conn:
-                    conn = pooled_conn
-                    if not self._is_conn_alive(conn):
-                        discard_conn = True
-                        if hasattr(conn, "broken"):
-                            conn.broken = True
-                        raise psycopg.OperationalError("Stale or broken pooled connection")
-
-                    yield conn
-                    return
-
-            except (psycopg.OperationalError, psycopg.InterfaceError, PoolTimeout) as exc:
-                last_exc = exc
-                discard_conn = True
-                if conn is not None and hasattr(conn, "broken"):
-                    try:
-                        conn.broken = True
-                    except Exception:
-                        pass
-
-                # Attempt failover to the next endpoint before retrying
-                if attempt < self.reconnect_attempts:
-                    try:
-                        self._failover_to_next_endpoint()
-                    except Exception:
-                        pass
-                    time.sleep(self.reconnect_delay * attempt)
-
-            except Exception:
-                # Query or application errors should not trigger reconnect or failover
-                raise
-
-            finally:
-                if discard_conn and conn is not None:
-                    try:
-                        conn.close()
-                    except Exception:
-                        pass
-
-        raise psycopg.OperationalError(
-            f"Database connection failed after {self.reconnect_attempts} attempts: {last_exc}"
-        )
+__all__ = ["build_conninfo", "build_pool", "pool_snapshot", "psycopg"]
