@@ -1,0 +1,5 @@
+PASS  TLS cluster and API start
+PASS  request without API key is refused (401)
+PASS  request with API key works (201)
+PASS  idempotent client with key
+PASS  connection without TLS is refused

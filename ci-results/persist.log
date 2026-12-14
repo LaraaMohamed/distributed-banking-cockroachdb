@@ -1,0 +1,684 @@
+===== cluster and API start (disk store) =====
+ Image cockroachdb/cockroach:v23.1.30 Pulling 
+ Image cockroachdb/cockroach:v23.1.30 Pulling 
+ Image cockroachdb/cockroach:v23.1.30 Pulling 
+ 0b5e721b7ccc Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ e503828f3353 Pulling fs layer 0B
+ a09bb1026942 Pulling fs layer 0B
+ 69b9f43edad7 Pulling fs layer 0B
+ 7022b54fb366 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ afd871a21d45 Pulling fs layer 0B
+ d23e53323be0 Pulling fs layer 0B
+ 0b5e721b7ccc Pulling fs layer 0B
+ d23e53323be0 Pulling fs layer 0B
+ e503828f3353 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ afd871a21d45 Pulling fs layer 0B
+ 69b9f43edad7 Pulling fs layer 0B
+ a09bb1026942 Pulling fs layer 0B
+ 7022b54fb366 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 4f4fb700ef54 Already exists 0B
+ e503828f3353 Download complete 0B
+ 4f4fb700ef54 Already exists 0B
+ e503828f3353 Download complete 0B
+ 69b9f43edad7 Downloading 900kB
+ a09bb1026942 Downloading 6.291MB
+ 0b5e721b7ccc Download complete 0B
+ 7022b54fb366 Downloading 2.097MB
+ 0b5e721b7ccc Download complete 0B
+ a09bb1026942 Downloading 7.34MB
+ 7022b54fb366 Downloading 2.097MB
+ 69b9f43edad7 Downloading 900kB
+ d23e53323be0 Download complete 0B
+ 69b9f43edad7 Download complete 0B
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 14.68MB
+ 7022b54fb366 Download complete 0B
+ afd871a21d45 Downloading 14.68MB
+ d23e53323be0 Download complete 0B
+ a09bb1026942 Downloading 37.18MB
+ 7022b54fb366 Download complete 0B
+ 69b9f43edad7 Download complete 0B
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 37.75MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 38.8MB
+ 0b5e721b7ccc Pulling fs layer 0B
+ e503828f3353 Pulling fs layer 0B
+ afd871a21d45 Pulling fs layer 0B
+ a09bb1026942 Pulling fs layer 0B
+ 69b9f43edad7 Pulling fs layer 0B
+ 7022b54fb366 Pulling fs layer 0B
+ d23e53323be0 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ a09bb1026942 Download complete 0B
+ afd871a21d45 Downloading 67.11MB
+ a09bb1026942 Download complete 0B
+ afd871a21d45 Downloading 67.11MB
+ e503828f3353 Download complete 0B
+ afd871a21d45 Downloading 68.16MB
+ a09bb1026942 Download complete 0B
+ 69b9f43edad7 Download complete 0B
+ 7022b54fb366 Download complete 0B
+ d23e53323be0 Download complete 0B
+ 4f4fb700ef54 Already exists 0B
+ 0b5e721b7ccc Download complete 0B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ afd871a21d45 Downloading 91.23MB
+ afd871a21d45 Downloading 92.27MB
+ afd871a21d45 Downloading 92.27MB
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ afd871a21d45 Download complete 0B
+ afd871a21d45 Download complete 0B
+ afd871a21d45 Download complete 0B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Pull complete 0B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ a09bb1026942 Pull complete 0B
+ a09bb1026942 Pull complete 0B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 4f4fb700ef54 Pull complete 0B
+ e503828f3353 Pull complete 0B
+ e503828f3353 Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ e503828f3353 Pull complete 0B
+ 7022b54fb366 Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ 7022b54fb366 Pull complete 0B
+ 7022b54fb366 Pull complete 0B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ d23e53323be0 Extracting 1B
+ d23e53323be0 Extracting 1B
+ 69b9f43edad7 Pull complete 0B
+ 69b9f43edad7 Pull complete 0B
+ 69b9f43edad7 Pull complete 0B
+ afd871a21d45 Pull complete 0B
+ d23e53323be0 Extracting 1B
+ afd871a21d45 Pull complete 0B
+ afd871a21d45 Pull complete 0B
+ 0b5e721b7ccc Pull complete 0B
+ d23e53323be0 Pull complete 0B
+ Image cockroachdb/cockroach:v23.1.30 Pulled 
+ 0b5e721b7ccc Pull complete 0B
+ d23e53323be0 Pull complete 0B
+ d23e53323be0 Pull complete 0B
+ 0b5e721b7ccc Pull complete 0B
+ Image cockroachdb/cockroach:v23.1.30 Pulled 
+ Image cockroachdb/cockroach:v23.1.30 Pulled 
+ Network banking-crdb_crdb-net Creating 
+ Network banking-crdb_crdb-net Created 
+ Volume banking-crdb_roach1-data Creating 
+ Volume banking-crdb_roach1-data Created 
+ Volume banking-crdb_roach2-data Creating 
+ Volume banking-crdb_roach2-data Created 
+ Volume banking-crdb_roach3-data Creating 
+ Volume banking-crdb_roach3-data Created 
+ Container roach1 Creating 
+ Container roach3 Creating 
+ Container roach2 Creating 
+ Container roach2 Created 
+ Container roach3 Created 
+ Container roach1 Created 
+ Container roach2 Starting 
+ Container roach1 Starting 
+ Container roach3 Starting 
+ Container roach1 Started 
+ Container roach2 Started 
+ Container roach3 Started 
+Waiting 20s for nodes to start...
+ Image haproxy:2.8 Pulling 
+ 4f4fb700ef54 Pulling fs layer 0B
+ 40748add9f4f Pulling fs layer 0B
+ ba5dc9efff65 Pulling fs layer 0B
+ f36235b91cfd Pulling fs layer 0B
+ b58dccb73344 Pulling fs layer 0B
+ 20010c6ee442 Pulling fs layer 0B
+ 4f4fb700ef54 Already exists 0B
+ b58dccb73344 Downloading 2.097MB
+ b58dccb73344 Download complete 0B
+ 40748add9f4f Downloading 9.437MB
+ ba5dc9efff65 Download complete 0B
+ f36235b91cfd Download complete 0B
+ 20010c6ee442 Download complete 0B
+ cb7adf8f1dfe Download complete 0B
+ 40748add9f4f Downloading 29.84MB
+ 40748add9f4f Downloading 29.84MB
+ 765b8496c72a Downloading 2.118MB
+ 40748add9f4f Download complete 0B
+ 765b8496c72a Download complete 0B
+ 40748add9f4f Extracting 1B
+ 40748add9f4f Extracting 1B
+ 40748add9f4f Extracting 1B
+ 40748add9f4f Extracting 1B
+ 40748add9f4f Extracting 1B
+ ba5dc9efff65 Extracting 1B
+ 40748add9f4f Pull complete 0B
+ b58dccb73344 Extracting 1B
+ ba5dc9efff65 Pull complete 0B
+ f36235b91cfd Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ b58dccb73344 Pull complete 0B
+ 20010c6ee442 Pull complete 0B
+ Image haproxy:2.8 Pulled 
+ Container roach3 Running 
+ Container roach1 Running 
+ Container roach2 Running 
+ Container crdb-init Creating 
+ Container crdb-init Created 
+ Container haproxy Creating 
+ Container haproxy Created 
+ Container crdb-init Starting 
+ Container crdb-init Started 
+ Container crdb-init Waiting 
+ Container crdb-init Exited 
+ Container haproxy Starting 
+ Container haproxy Started 
+NAME        IMAGE                            COMMAND                  SERVICE   CREATED          STATUS                              PORTS
+crdb-init   cockroachdb/cockroach:v23.1.30   "/bin/bash /init-clu…"   init      9 seconds ago    Exited (0) Less than a second ago   
+haproxy     haproxy:2.8                      "docker-entrypoint.s…"   haproxy   8 seconds ago    Up Less than a second               127.0.0.1:8404->8404/tcp, 127.0.0.1:26257->26257/tcp
+roach1      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach1    39 seconds ago   Up 31 seconds                       127.0.0.1:8081->8080/tcp, 127.0.0.1:26258->26257/tcp
+roach2      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach2    39 seconds ago   Up 31 seconds                       127.0.0.1:8082->8080/tcp, 127.0.0.1:26259->26257/tcp
+roach3      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach3    39 seconds ago   Up 31 seconds                       127.0.0.1:8083->8080/tcp, 127.0.0.1:26260->26257/tcp
+
+If crdb-init shows Exited (0), run:  docker logs crdb-init   (expect 'Init complete.')
+ Image banking-api:latest Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 614B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 312B done
+#2 DONE 0.0s
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/library/python:3.12-slim
+#4 DONE 0.6s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 97B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 36.30kB done
+#6 DONE 0.0s
+
+#7 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#7 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#7 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.1s done
+#7 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0B / 12.12MB 0.2s
+#7 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.2s done
+#7 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#7 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.3s done
+#7 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#7 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.3s done
+#7 DONE 0.6s
+
+#7 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#7 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 done
+#7 DONE 0.6s
+
+#8 [2/5] WORKDIR /service
+#8 DONE 0.3s
+
+#9 [3/5] COPY requirements.txt .
+#9 DONE 0.0s
+
+#10 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#10 1.282 Collecting fastapi<1.0,>=0.110 (from -r requirements.txt (line 1))
+#10 1.338   Downloading fastapi-0.168.1-py3-none-any.whl.metadata (27 kB)
+#10 1.377 Collecting uvicorn<1.0,>=0.29 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 1.393   Downloading uvicorn-0.57.0-py3-none-any.whl.metadata (6.8 kB)
+#10 1.499 Collecting pydantic<3.0,>=2.6 (from -r requirements.txt (line 3))
+#10 1.514   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#10 1.558 Collecting psycopg<3.3,>=3.1.18 (from psycopg[binary]<3.3,>=3.1.18->-r requirements.txt (line 4))
+#10 1.573   Downloading psycopg-3.2.13-py3-none-any.whl.metadata (4.5 kB)
+#10 1.591 Collecting psycopg-pool<3.3,>=3.2 (from -r requirements.txt (line 5))
+#10 1.607   Downloading psycopg_pool-3.2.8-py3-none-any.whl.metadata (2.7 kB)
+#10 1.634 Collecting starlette>=1.6.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.649   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#10 1.669 Collecting anyio>=4.1.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.685   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#10 1.715 Collecting typing-extensions>=4.13.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.731   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#10 1.744 Collecting typing-inspection>=0.4.2 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.760   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#10 1.772 Collecting annotated-doc>=0.0.2 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.788   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#10 1.807 Collecting opentelemetry-api>=1.44.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.823   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+#10 1.843 Collecting click>=7.0 (from uvicorn<1.0,>=0.29->uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 1.858   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 1.871 Collecting h11>=0.8 (from uvicorn<1.0,>=0.29->uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 1.887   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#10 1.900 Collecting annotated-types>=0.6.0 (from pydantic<3.0,>=2.6->-r requirements.txt (line 3))
+#10 1.915   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#10 2.426 Collecting pydantic-core==2.50.5 (from pydantic<3.0,>=2.6->-r requirements.txt (line 3))
+#10 2.442   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#10 2.557 Collecting psycopg-binary==3.2.13 (from psycopg[binary]<3.3,>=3.1.18->-r requirements.txt (line 4))
+#10 2.573   Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.9 kB)
+#10 2.605 Collecting httptools>=0.8.0 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.621   Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#10 2.639 Collecting python-dotenv>=0.13 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.654   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#10 2.686 Collecting pyyaml>=5.1 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.701   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#10 2.733 Collecting uvloop>=0.15.1 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.748   Downloading uvloop-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (4.9 kB)
+#10 2.801 Collecting watchfiles>=0.20 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.816   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#10 2.902 Collecting websockets>=13.0 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.917   Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#10 2.935 Collecting idna>=2.8 (from anyio>=4.1.0->fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 2.950   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+#10 2.994 Downloading fastapi-0.168.1-py3-none-any.whl (164 kB)
+#10 3.014 Downloading uvicorn-0.57.0-py3-none-any.whl (89 kB)
+#10 3.030 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#10 3.061 Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#10 3.084    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 100.8 MB/s eta 0:00:00
+#10 3.100 Downloading psycopg-3.2.13-py3-none-any.whl (206 kB)
+#10 3.116 Downloading psycopg_pool-3.2.8-py3-none-any.whl (38 kB)
+#10 3.132 Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+#10 3.149    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 281.2 MB/s eta 0:00:00
+#10 3.165 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#10 3.181 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#10 3.197 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#10 3.212 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 3.228 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#10 3.244 Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (552 kB)
+#10 3.246    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 552.8/552.8 kB 902.5 MB/s eta 0:00:00
+#10 3.262 Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+#10 3.278 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#10 3.293 Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+#10 3.296    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 972.6 MB/s eta 0:00:00
+#10 3.311 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#10 3.327 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#10 3.342 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#10 3.358 Downloading uvloop-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.5 MB)
+#10 3.366    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 733.3 MB/s eta 0:00:00
+#10 3.382 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#10 3.398 Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#10 3.414 Downloading idna-3.22-py3-none-any.whl (70 kB)
+#10 3.469 Installing collected packages: websockets, uvloop, typing-extensions, pyyaml, python-dotenv, psycopg-binary, idna, httptools, h11, click, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic-core, psycopg-pool, psycopg, opentelemetry-api, anyio, watchfiles, starlette, pydantic, fastapi
+#10 4.706 Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.168.1 h11-0.16.0 httptools-0.9.0 idna-3.22 opentelemetry-api-1.46.1 psycopg-3.2.13 psycopg-binary-3.2.13 psycopg-pool-3.2.8 pydantic-2.14.4 pydantic-core-2.50.5 python-dotenv-1.2.4 pyyaml-6.0.4 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.57.0 uvloop-0.24.0 watchfiles-1.3.0 websockets-17.4
+#10 4.706 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 4.822 
+#10 4.822 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#10 4.822 [notice] To update, run: pip install --upgrade pip
+#10 DONE 5.3s
+
+#11 [5/5] COPY app ./app
+#11 DONE 0.0s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 1.9s done
+#12 exporting manifest sha256:0375ee56c8c85085a7032670d625c96c099e43003e9abfd8ba65dc5607739506 done
+#12 exporting config sha256:1a426607a6fa7e1015c125128ced1a09f2d4ac4717036eca7726458a60dfdb42 done
+#12 exporting attestation manifest sha256:e45273317ed780adafd1ebff19c301d07a324a9ac3b590abde05c68b2c275263 done
+#12 exporting manifest list sha256:cfbe7e945defb51ff606fdc5c6c4550edd4cc055ce006fbffd5e3d7a5c520d20 done
+#12 naming to docker.io/library/banking-api:latest done
+#12 unpacking to docker.io/library/banking-api:latest
+#12 unpacking to docker.io/library/banking-api:latest 0.3s done
+#12 DONE 2.3s
+
+#13 resolving provenance for metadata file
+#13 DONE 0.0s
+ Image banking-api:latest Built 
+ Container roach3 Running 
+ Container roach1 Running 
+ Container roach2 Running 
+ Container haproxy Running 
+ Container banking-api Creating 
+ Container banking-api Created 
+ Container crdb-init Starting 
+ Container crdb-init Started 
+ Container crdb-init Waiting 
+ Container crdb-init Exited 
+ Container banking-api Starting 
+ Container banking-api Started 
+{"status":"ok","gateway_node":1,"server_version":"CockroachDB CCL v23.1.30 (x86_64-pc-linux-gnu, built 2024/12/09 17:37:15, go1.19.13)","attempts":1}===== restart after 'docker compose down' =====
+ Container banking-api Stopping 
+ Container banking-api Stopped 
+ Container banking-api Removing 
+ Container banking-api Removed 
+ Container haproxy Stopping 
+ Container haproxy Stopped 
+ Container haproxy Removing 
+ Container haproxy Removed 
+ Container crdb-init Stopping 
+ Container crdb-init Stopped 
+ Container crdb-init Removing 
+ Container crdb-init Removed 
+ Container roach3 Stopping 
+ Container roach1 Stopping 
+ Container roach2 Stopping 
+ Container roach2 Stopped 
+ Container roach2 Removing 
+ Container roach2 Removed 
+ Container roach3 Stopped 
+ Container roach3 Removing 
+ Container roach3 Removed 
+ Container roach1 Stopped 
+ Container roach1 Removing 
+ Container roach1 Removed 
+ Network banking-crdb_crdb-net Removing 
+ Network banking-crdb_crdb-net Removed 
+===== cluster and API start again =====
+ Network banking-crdb_crdb-net Creating 
+ Network banking-crdb_crdb-net Created 
+ Container roach2 Creating 
+ Container roach3 Creating 
+ Container roach1 Creating 
+ Container roach2 Created 
+ Container roach3 Created 
+ Container roach1 Created 
+ Container roach1 Starting 
+ Container roach2 Starting 
+ Container roach3 Starting 
+ Container roach2 Started 
+ Container roach3 Started 
+ Container roach1 Started 
+Waiting 20s for nodes to start...
+ Container roach3 Running 
+ Container roach1 Running 
+ Container roach2 Running 
+ Container crdb-init Creating 
+ Container crdb-init Created 
+ Container haproxy Creating 
+ Container haproxy Created 
+ Container crdb-init Starting 
+ Container crdb-init Started 
+ Container crdb-init Waiting 
+ Container crdb-init Exited 
+ Container haproxy Starting 
+ Container haproxy Started 
+NAME        IMAGE                            COMMAND                  SERVICE   CREATED          STATUS                              PORTS
+crdb-init   cockroachdb/cockroach:v23.1.30   "/bin/bash /init-clu…"   init      2 seconds ago    Exited (0) Less than a second ago   
+haproxy     haproxy:2.8                      "docker-entrypoint.s…"   haproxy   2 seconds ago    Up Less than a second               127.0.0.1:8404->8404/tcp, 127.0.0.1:26257->26257/tcp
+roach1      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach1    22 seconds ago   Up 22 seconds                       127.0.0.1:8081->8080/tcp, 127.0.0.1:26258->26257/tcp
+roach2      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach2    22 seconds ago   Up 22 seconds                       127.0.0.1:8082->8080/tcp, 127.0.0.1:26259->26257/tcp
+roach3      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach3    22 seconds ago   Up 22 seconds                       127.0.0.1:8083->8080/tcp, 127.0.0.1:26260->26257/tcp
+
+If crdb-init shows Exited (0), run:  docker logs crdb-init   (expect 'Init complete.')
+ Image banking-api:latest Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 614B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 312B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 0.2s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 97B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 363B done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#6 DONE 0.0s
+
+#7 [2/5] WORKDIR /service
+#7 CACHED
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 CACHED
+
+#9 [3/5] COPY requirements.txt .
+#9 CACHED
+
+#10 [5/5] COPY app ./app
+#10 CACHED
+
+#11 exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:0375ee56c8c85085a7032670d625c96c099e43003e9abfd8ba65dc5607739506 done
+#11 exporting config sha256:1a426607a6fa7e1015c125128ced1a09f2d4ac4717036eca7726458a60dfdb42 done
+#11 exporting attestation manifest sha256:91a2cb438db999f246b7f206bbbc393b1e387deac19a1d752c24c26b52ac3037 done
+#11 exporting manifest list sha256:94b7c8859a7583d0eaff15e386a9a42a7f2f4d7d72931bbaad28c3b7ed5ff049 done
+#11 naming to docker.io/library/banking-api:latest done
+#11 unpacking to docker.io/library/banking-api:latest done
+#11 DONE 0.0s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image banking-api:latest Built 
+ Container roach1 Running 
+ Container roach3 Running 
+ Container roach2 Running 
+ Container haproxy Running 
+ Container banking-api Creating 
+ Container banking-api Created 
+ Container crdb-init Starting 
+ Container crdb-init Started 
+ Container crdb-init Waiting 
+ Container crdb-init Exited 
+ Container banking-api Starting 
+ Container banking-api Started 
+{"status":"ok","gateway_node":1,"server_version":"CockroachDB CCL v23.1.30 (x86_64-pc-linux-gnu, built 2024/12/09 17:37:15, go1.19.13)","attempts":1}===== account and balance survived the restart =====
+{"account_id":"bd517136-aa63-447a-992e-1aa977c77a3e","owner_name":"persist","currency":"USD","balance":"123.45","status":"ACTIVE","created_at":"2026-12-14T22:45:59.405180Z","updated_at":"2026-12-14T22:45:59.405180Z"}
+NAME          IMAGE                            COMMAND                  SERVICE   CREATED          STATUS                     PORTS
+banking-api   banking-api:latest               "uvicorn app.main:ap…"   api       4 seconds ago    Up 2 seconds               127.0.0.1:8000->8000/tcp
+crdb-init     cockroachdb/cockroach:v23.1.30   "/bin/bash /init-clu…"   init      7 seconds ago    Exited (0) 2 seconds ago   
+haproxy       haproxy:2.8                      "docker-entrypoint.s…"   haproxy   7 seconds ago    Up 4 seconds               127.0.0.1:8404->8404/tcp, 127.0.0.1:26257->26257/tcp
+roach1        cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach1    27 seconds ago   Up 26 seconds              127.0.0.1:8081->8080/tcp, 127.0.0.1:26258->26257/tcp
+roach2        cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach2    27 seconds ago   Up 26 seconds              127.0.0.1:8082->8080/tcp, 127.0.0.1:26259->26257/tcp
+roach3        cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach3    27 seconds ago   Up 26 seconds              127.0.0.1:8083->8080/tcp, 127.0.0.1:26260->26257/tcp
+--- crdb-init ---
+Cluster was already initialized.
+Applying Person 1 schema (stripping UTF-8 BOM if present)...
+CREATE DATABASE
+SET
+NOTICE: relation "accounts" already exists, skipping
+CREATE TABLE
+NOTICE: relation "idempotency_keys" already exists, skipping
+CREATE TABLE
+NOTICE: relation "transfers" already exists, skipping
+CREATE TABLE
+CREATE TABLE
+NOTICE: relation "ledger_entries" already exists, skipping
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+Setting replication factor to 3...
+CONFIGURE ZONE 1
+CONFIGURE ZONE 1
+Init complete.
+Cluster was already initialized.
+Applying Person 1 schema (stripping UTF-8 BOM if present)...
+CREATE DATABASE
+SET
+CREATE TABLE
+NOTICE: relation "accounts" already exists, skipping
+CREATE TABLE
+NOTICE: relation "idempotency_keys" already exists, skipping
+NOTICE: relation "transfers" already exists, skipping
+CREATE TABLE
+NOTICE: relation "ledger_entries" already exists, skipping
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+Setting replication factor to 3...
+CONFIGURE ZONE 1
+CONFIGURE ZONE 1
+Init complete.
+--- haproxy ---
+[NOTICE]   (1) : New worker (8) forked
+[NOTICE]   (1) : Loading success.
+--- banking-api ---
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     172.18.0.1:50086 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:50092 - "GET /accounts/bd517136-aa63-447a-992e-1aa977c77a3e HTTP/1.1" 200 OK
+--- roach1 ---
+*
+* WARNING: ALL SECURITY CONTROLS HAVE BEEN DISABLED!
+* 
+* This mode is intended for non-production testing only.
+* 
+* In this mode:
+* - Your cluster is open to any client that can access roach1.
+* - Intruders with access to your machine or network can observe client-server traffic.
+* - Intruders can log in without password and read or write any data in the cluster.
+* - Intruders can consume all your server's resources and cause unavailability.
+*
+*
+* INFO: To start a secure server without mandating TLS for clients,
+* consider --accept-sql-without-tls instead. For other options, see:
+* 
+* - https://go.crdb.dev/issue-v/53404/v23.1
+* - https://www.cockroachlabs.com/docs/v23.1/secure-a-cluster.html
+*
+*
+* WARNING: Running a server without --sql-addr, with a combined RPC/SQL listener, is deprecated.
+* This feature will be removed in a later version of CockroachDB.
+*
+CockroachDB node starting at 2026-12-14 22:46:14.496771006 +0000 UTC m=+3.803641307 (took 3.4s)
+build:               CCL v23.1.30 @ 2024/12/09 17:37:15 (go1.19.13)
+webui:               http://roach1:8080
+sql:                 postgresql://root@roach1:26257/defaultdb?sslmode=disable
+sql (JDBC):          jdbc:postgresql://roach1:26257/defaultdb?sslmode=disable&user=root
+RPC client flags:    /cockroach/cockroach <client cmd> --host=roach1:26257 --insecure
+logs:                /cockroach/cockroach-data/logs
+temp dir:            /cockroach/cockroach-data/cockroach-temp1368714815
+external I/O path:   /cockroach/cockroach-data/extern
+store[0]:            path=/cockroach/cockroach-data
+storage engine:      pebble
+clusterID:           59c1f79f-705e-4184-835f-fafb875c0d94
+status:              restarted pre-existing node
+nodeID:              1

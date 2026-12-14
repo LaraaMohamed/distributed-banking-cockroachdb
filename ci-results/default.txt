@@ -1,0 +1,11 @@
+PASS  cluster and API start
+PASS  verify-cluster script
+======================== 69 passed, 1 warning in 5.89s =========================
+PASS  pytest (none skipped)
+PASS  idempotent client
+PASS  concurrency tests
+PASS  purge expired keys
+seconds with zero successful transfers: 0 of 100
+longest pause: 0 s
+RESULT: PASS
+PASS  leaseholder failover

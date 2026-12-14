@@ -1,0 +1,4 @@
+PASS  cluster and API start (disk store)
+PASS  restart after 'docker compose down'
+PASS  cluster and API start again
+PASS  account and balance survived the restart

@@ -1,0 +1,936 @@
+===== TLS cluster and API start =====
+ Image haproxy:2.8 Pulling 
+ Image cockroachdb/cockroach:v23.1.30 Pulling 
+ Image cockroachdb/cockroach:v23.1.30 Pulling 
+ Image cockroachdb/cockroach:v23.1.30 Pulling 
+ Image cockroachdb/cockroach:v23.1.30 Pulling 
+ Image cockroachdb/cockroach:v23.1.30 Pulling 
+ 20010c6ee442 Pulling fs layer 0B
+ 40748add9f4f Pulling fs layer 0B
+ f36235b91cfd Pulling fs layer 0B
+ ba5dc9efff65 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ b58dccb73344 Pulling fs layer 0B
+ 7022b54fb366 Pulling fs layer 0B
+ afd871a21d45 Pulling fs layer 0B
+ a09bb1026942 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 0b5e721b7ccc Pulling fs layer 0B
+ 69b9f43edad7 Pulling fs layer 0B
+ e503828f3353 Pulling fs layer 0B
+ d23e53323be0 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 0b5e721b7ccc Pulling fs layer 0B
+ e503828f3353 Pulling fs layer 0B
+ afd871a21d45 Pulling fs layer 0B
+ a09bb1026942 Pulling fs layer 0B
+ 69b9f43edad7 Pulling fs layer 0B
+ 7022b54fb366 Pulling fs layer 0B
+ d23e53323be0 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ e503828f3353 Pulling fs layer 0B
+ a09bb1026942 Pulling fs layer 0B
+ 0b5e721b7ccc Pulling fs layer 0B
+ 7022b54fb366 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ afd871a21d45 Pulling fs layer 0B
+ d23e53323be0 Pulling fs layer 0B
+ 69b9f43edad7 Pulling fs layer 0B
+ 4f4fb700ef54 Already exists 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 4f4fb700ef54 Already exists 0B
+ 4f4fb700ef54 Already exists 0B
+ 4f4fb700ef54 Already exists 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 0b5e721b7ccc Pulling fs layer 0B
+ a09bb1026942 Pulling fs layer 0B
+ e503828f3353 Pulling fs layer 0B
+ afd871a21d45 Pulling fs layer 0B
+ 69b9f43edad7 Pulling fs layer 0B
+ d23e53323be0 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 7022b54fb366 Pulling fs layer 0B
+ afd871a21d45 Downloading 5.243MB
+ afd871a21d45 Downloading 5.243MB
+ afd871a21d45 Downloading 4.194MB
+ 4f4fb700ef54 Already exists 0B
+ afd871a21d45 Downloading 5.243MB
+ f36235b91cfd Download complete 0B
+ b58dccb73344 Downloading 8.464MB
+ 20010c6ee442 Download complete 0B
+ d23e53323be0 Downloading 834.9kB
+ afd871a21d45 Downloading 9.437MB
+ e503828f3353 Download complete 0B
+ afd871a21d45 Downloading 9.437MB
+ a09bb1026942 Downloading 3.146MB
+ e503828f3353 Download complete 0B
+ afd871a21d45 Downloading 9.437MB
+ a09bb1026942 Downloading 3.146MB
+ ba5dc9efff65 Download complete 0B
+ d23e53323be0 Download complete 0B
+ 0b5e721b7ccc Download complete 0B
+ a09bb1026942 Downloading 3.146MB
+ 0b5e721b7ccc Pulling fs layer 0B
+ e503828f3353 Pulling fs layer 0B
+ afd871a21d45 Pulling fs layer 0B
+ 69b9f43edad7 Download complete 0B
+ 7022b54fb366 Downloading 2.097MB
+ d23e53323be0 Downloading 834.9kB
+ 0b5e721b7ccc Download complete 0B
+ 7022b54fb366 Downloading 2.097MB
+ e503828f3353 Download complete 0B
+ afd871a21d45 Downloading 9.437MB
+ b58dccb73344 Download complete 0B
+ 40748add9f4f Downloading 16.78MB
+ 69b9f43edad7 Pulling fs layer 0B
+ d23e53323be0 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ a09bb1026942 Pulling fs layer 0B
+ 7022b54fb366 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 69b9f43edad7 Download complete 0B
+ 69b9f43edad7 Download complete 0B
+ d23e53323be0 Downloading 834.9kB
+ 7022b54fb366 Downloading 2.097MB
+ 69b9f43edad7 Download complete 0B
+ 0b5e721b7ccc Download complete 0B
+ 0b5e721b7ccc Download complete 0B
+ e503828f3353 Download complete 0B
+ a09bb1026942 Downloading 3.146MB
+ 7022b54fb366 Downloading 2.097MB
+ afd871a21d45 Downloading 28.31MB
+ afd871a21d45 Downloading 28.31MB
+ a09bb1026942 Downloading 22.02MB
+ d23e53323be0 Download complete 0B
+ a09bb1026942 Downloading 22.02MB
+ cb7adf8f1dfe Download complete 0B
+ 40748add9f4f Downloading 29.84MB
+ a09bb1026942 Downloading 22.02MB
+ 7022b54fb366 Download complete 0B
+ e503828f3353 Download complete 0B
+ 7022b54fb366 Download complete 0B
+ a09bb1026942 Downloading 22.02MB
+ afd871a21d45 Downloading 28.31MB
+ 7022b54fb366 Download complete 0B
+ 7022b54fb366 Download complete 0B
+ afd871a21d45 Downloading 28.31MB
+ a09bb1026942 Downloading 22.02MB
+ afd871a21d45 Downloading 28.31MB
+ d23e53323be0 Download complete 0B
+ d23e53323be0 Download complete 0B
+ 7022b54fb366 Download complete 0B
+ 4f4fb700ef54 Already exists 0B
+ 69b9f43edad7 Download complete 0B
+ d23e53323be0 Download complete 0B
+ 0b5e721b7ccc Download complete 0B
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 62.91MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 62.91MB
+ 40748add9f4f Downloading 29.84MB
+ 765b8496c72a Downloading 2.118MB
+ afd871a21d45 Downloading 63.96MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 63.96MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 63.96MB
+ a09bb1026942 Downloading 37.18MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 71.3MB
+ afd871a21d45 Downloading 71.3MB
+ a09bb1026942 Downloading 37.18MB
+ 765b8496c72a Downloading 2.118MB
+ 40748add9f4f Downloading 29.84MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 71.3MB
+ afd871a21d45 Downloading 71.3MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 71.3MB
+ a09bb1026942 Downloading 37.18MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ 40748add9f4f Downloading 29.84MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ 765b8496c72a Downloading 2.118MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ 765b8496c72a Downloading 2.118MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ 765b8496c72a Downloading 2.118MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ 40748add9f4f Download complete 0B
+ a09bb1026942 Downloading 37.18MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ 40748add9f4f Extracting 1B
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ 765b8496c72a Downloading 2.118MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ 40748add9f4f Extracting 1B
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ 765b8496c72a Downloading 2.118MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ 40748add9f4f Extracting 1B
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ a09bb1026942 Downloading 37.18MB
+ 765b8496c72a Downloading 2.118MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ 40748add9f4f Extracting 1B
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ a09bb1026942 Downloading 37.18MB
+ afd871a21d45 Downloading 113.8MB
+ 40748add9f4f Extracting 1B
+ a09bb1026942 Download complete 0B
+ 765b8496c72a Download complete 0B
+ a09bb1026942 Download complete 0B
+ afd871a21d45 Download complete 0B
+ afd871a21d45 Download complete 0B
+ a09bb1026942 Download complete 0B
+ a09bb1026942 Download complete 0B
+ a09bb1026942 Download complete 0B
+ afd871a21d45 Download complete 0B
+ afd871a21d45 Download complete 0B
+ afd871a21d45 Download complete 0B
+ 40748add9f4f Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ 40748add9f4f Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ 40748add9f4f Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ 40748add9f4f Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ 40748add9f4f Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ 40748add9f4f Extracting 2B
+ a09bb1026942 Extracting 1B
+ 40748add9f4f Extracting 2B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ 40748add9f4f Extracting 2B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ 40748add9f4f Extracting 2B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ 40748add9f4f Extracting 2B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ 40748add9f4f Extracting 2B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ 40748add9f4f Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ 40748add9f4f Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ 40748add9f4f Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Pull complete 0B
+ a09bb1026942 Pull complete 0B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 40748add9f4f Extracting 2B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ a09bb1026942 Pull complete 0B
+ a09bb1026942 Pull complete 0B
+ 7022b54fb366 Extracting 1B
+ a09bb1026942 Pull complete 0B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ ba5dc9efff65 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 40748add9f4f Pull complete 0B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ ba5dc9efff65 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ f36235b91cfd Extracting 1B
+ ba5dc9efff65 Pull complete 0B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ f36235b91cfd Pull complete 0B
+ 7022b54fb366 Extracting 1B
+ b58dccb73344 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 4f4fb700ef54 Extracting 1B
+ 4f4fb700ef54 Extracting 1B
+ 4f4fb700ef54 Extracting 1B
+ 4f4fb700ef54 Extracting 1B
+ b58dccb73344 Extracting 1B
+ 7022b54fb366 Pull complete 0B
+ 4f4fb700ef54 Extracting 1B
+ 7022b54fb366 Pull complete 0B
+ 7022b54fb366 Pull complete 0B
+ 7022b54fb366 Pull complete 0B
+ 7022b54fb366 Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ e503828f3353 Pull complete 0B
+ b58dccb73344 Extracting 1B
+ e503828f3353 Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ e503828f3353 Pull complete 0B
+ e503828f3353 Pull complete 0B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ e503828f3353 Pull complete 0B
+ afd871a21d45 Extracting 1B
+ 4f4fb700ef54 Extracting 1B
+ 20010c6ee442 Pull complete 0B
+ b58dccb73344 Pull complete 0B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ 4f4fb700ef54 Pull complete 0B
+ Image haproxy:2.8 Pulled 
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Pull complete 0B
+ afd871a21d45 Pull complete 0B
+ afd871a21d45 Pull complete 0B
+ afd871a21d45 Pull complete 0B
+ afd871a21d45 Pull complete 0B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Pull complete 0B
+ 69b9f43edad7 Pull complete 0B
+ 69b9f43edad7 Pull complete 0B
+ 69b9f43edad7 Pull complete 0B
+ 69b9f43edad7 Pull complete 0B
+ d23e53323be0 Pull complete 0B
+ d23e53323be0 Pull complete 0B
+ d23e53323be0 Pull complete 0B
+ d23e53323be0 Pull complete 0B
+ d23e53323be0 Pull complete 0B
+ 0b5e721b7ccc Pull complete 0B
+ 0b5e721b7ccc Pull complete 0B
+ 0b5e721b7ccc Pull complete 0B
+ Image cockroachdb/cockroach:v23.1.30 Pulled 
+ Image cockroachdb/cockroach:v23.1.30 Pulled 
+ Image cockroachdb/cockroach:v23.1.30 Pulled 
+ 0b5e721b7ccc Pull complete 0B
+ Image cockroachdb/cockroach:v23.1.30 Pulled 
+ 0b5e721b7ccc Pull complete 0B
+ Image cockroachdb/cockroach:v23.1.30 Pulled 
+ Image banking-api:latest Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 614B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 312B done
+#2 DONE 0.0s
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/library/python:3.12-slim
+#4 DONE 0.7s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 97B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 36.30kB done
+#6 DONE 0.1s
+
+#7 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#7 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.1s done
+#7 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.1s done
+#7 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0B / 1.29MB 0.2s
+#7 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0B / 12.12MB 0.2s
+#7 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.2s done
+#7 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.2s done
+#7 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.0s done
+#7 DONE 0.4s
+
+#7 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#7 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#7 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.2s done
+#7 DONE 0.6s
+
+#7 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#7 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 done
+#7 DONE 0.6s
+
+#8 [2/5] WORKDIR /service
+#8 DONE 2.2s
+
+#9 [3/5] COPY requirements.txt .
+#9 DONE 0.0s
+
+#10 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#10 0.984 Collecting fastapi<1.0,>=0.110 (from -r requirements.txt (line 1))
+#10 1.033   Downloading fastapi-0.168.1-py3-none-any.whl.metadata (27 kB)
+#10 1.069 Collecting uvicorn<1.0,>=0.29 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 1.081   Downloading uvicorn-0.57.0-py3-none-any.whl.metadata (6.8 kB)
+#10 1.173 Collecting pydantic<3.0,>=2.6 (from -r requirements.txt (line 3))
+#10 1.185   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#10 1.224 Collecting psycopg<3.3,>=3.1.18 (from psycopg[binary]<3.3,>=3.1.18->-r requirements.txt (line 4))
+#10 1.236   Downloading psycopg-3.2.13-py3-none-any.whl.metadata (4.5 kB)
+#10 1.257 Collecting psycopg-pool<3.3,>=3.2 (from -r requirements.txt (line 5))
+#10 1.269   Downloading psycopg_pool-3.2.8-py3-none-any.whl.metadata (2.7 kB)
+#10 1.296 Collecting starlette>=1.6.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.309   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#10 1.331 Collecting anyio>=4.1.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.344   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#10 1.376 Collecting typing-extensions>=4.13.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.389   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#10 1.407 Collecting typing-inspection>=0.4.2 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.421   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#10 1.438 Collecting annotated-doc>=0.0.2 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.451   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#10 1.473 Collecting opentelemetry-api>=1.44.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.486   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+#10 1.509 Collecting click>=7.0 (from uvicorn<1.0,>=0.29->uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 1.522   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 1.539 Collecting h11>=0.8 (from uvicorn<1.0,>=0.29->uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 1.553   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#10 1.570 Collecting annotated-types>=0.6.0 (from pydantic<3.0,>=2.6->-r requirements.txt (line 3))
+#10 1.583   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#10 1.974 Collecting pydantic-core==2.50.5 (from pydantic<3.0,>=2.6->-r requirements.txt (line 3))
+#10 1.988   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#10 2.081 Collecting psycopg-binary==3.2.13 (from psycopg[binary]<3.3,>=3.1.18->-r requirements.txt (line 4))
+#10 2.094   Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.9 kB)
+#10 2.125 Collecting httptools>=0.8.0 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.138   Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#10 2.159 Collecting python-dotenv>=0.13 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.172   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#10 2.203 Collecting pyyaml>=5.1 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.216   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#10 2.248 Collecting uvloop>=0.15.1 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.261   Downloading uvloop-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (4.9 kB)
+#10 2.309 Collecting watchfiles>=0.20 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.321   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#10 2.392 Collecting websockets>=13.0 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.404   Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#10 2.425 Collecting idna>=2.8 (from anyio>=4.1.0->fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 2.438   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+#10 2.472 Downloading fastapi-0.168.1-py3-none-any.whl (164 kB)
+#10 2.487 Downloading uvicorn-0.57.0-py3-none-any.whl (89 kB)
+#10 2.500 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#10 2.525 Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#10 2.543    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 127.0 MB/s eta 0:00:00
+#10 2.555 Downloading psycopg-3.2.13-py3-none-any.whl (206 kB)
+#10 2.569 Downloading psycopg_pool-3.2.8-py3-none-any.whl (38 kB)
+#10 2.581 Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+#10 2.604    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 194.0 MB/s eta 0:00:00
+#10 2.617 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#10 2.630 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#10 2.642 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#10 2.655 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 2.667 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#10 2.681 Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (552 kB)
+#10 2.683    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 552.8/552.8 kB 1.3 GB/s eta 0:00:00
+#10 2.696 Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+#10 2.708 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#10 2.721 Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+#10 2.723    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 1.1 GB/s eta 0:00:00
+#10 2.736 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#10 2.749 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#10 2.762 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#10 2.775 Downloading uvloop-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.5 MB)
+#10 2.784    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 672.9 MB/s eta 0:00:00
+#10 2.797 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#10 2.811 Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#10 2.823 Downloading idna-3.22-py3-none-any.whl (70 kB)
+#10 2.864 Installing collected packages: websockets, uvloop, typing-extensions, pyyaml, python-dotenv, psycopg-binary, idna, httptools, h11, click, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic-core, psycopg-pool, psycopg, opentelemetry-api, anyio, watchfiles, starlette, pydantic, fastapi
+#10 3.882 Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.168.1 h11-0.16.0 httptools-0.9.0 idna-3.22 opentelemetry-api-1.46.1 psycopg-3.2.13 psycopg-binary-3.2.13 psycopg-pool-3.2.8 pydantic-2.14.4 pydantic-core-2.50.5 python-dotenv-1.2.4 pyyaml-6.0.4 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.57.0 uvloop-0.24.0 watchfiles-1.3.0 websockets-17.4
+#10 3.883 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 3.954 
+#10 3.954 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#10 3.954 [notice] To update, run: pip install --upgrade pip
+#10 DONE 4.4s
+
+#11 [5/5] COPY app ./app
+#11 DONE 0.0s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 1.5s done
+#12 exporting manifest sha256:241a9a26f097606bd607d6de0616deae60eb39869191b6941f5955ad131c7416 done
+#12 exporting config sha256:b982e6fbb6a2336febbadbe272d19e98a20324078a485aac3f84a244ac89ac19 done
+#12 exporting attestation manifest sha256:1050f771d7b7afee435824eee5752df1b64c9a9df8d148d1d6e3521d844cf5ab done
+#12 exporting manifest list sha256:808f7282d9d94cf03c0d5bed01aadd0acd4e6f4f70e96a065478d5416dff6d01 done
+#12 naming to docker.io/library/banking-api:latest done
+#12 unpacking to docker.io/library/banking-api:latest
+#12 unpacking to docker.io/library/banking-api:latest 0.3s done
+#12 DONE 1.8s
+
+#13 resolving provenance for metadata file
+#13 DONE 0.0s
+ Image banking-api:latest Built 
+ Network banking-crdb_crdb-net Creating 
+ Network banking-crdb_crdb-net Created 
+ Network banking-crdb_default Creating 
+ Network banking-crdb_default Created 
+ Volume banking-crdb_roach2-data Creating 
+ Volume banking-crdb_roach2-data Created 
+ Volume banking-crdb_roach3-data Creating 
+ Volume banking-crdb_roach3-data Created 
+ Volume banking-crdb_roach1-data Creating 
+ Volume banking-crdb_roach1-data Created 
+ Volume banking-crdb_certs Creating 
+ Volume banking-crdb_certs Created 
+ Container banking-crdb-certs-1 Creating 
+ Container banking-crdb-certs-1 Created 
+ Container roach3 Creating 
+ Container roach1 Creating 
+ Container roach2 Creating 
+ Container roach3 Created 
+ Container roach2 Created 
+ Container roach1 Created 
+ Container crdb-init Creating 
+ Container crdb-init Created 
+ Container haproxy Creating 
+ Container haproxy Created 
+ Container banking-api Creating 
+ Container banking-api Created 
+ Container banking-crdb-certs-1 Starting 
+ Container banking-crdb-certs-1 Started 
+ Container banking-crdb-certs-1 Waiting 
+ Container banking-crdb-certs-1 Waiting 
+ Container banking-crdb-certs-1 Waiting 
+ Container banking-crdb-certs-1 Exited 
+ Container roach3 Starting 
+ Container banking-crdb-certs-1 Exited 
+ Container roach1 Starting 
+ Container banking-crdb-certs-1 Exited 
+ Container roach2 Starting 
+ Container roach3 Started 
+ Container roach1 Started 
+ Container roach2 Started 
+ Container crdb-init Starting 
+ Container crdb-init Started 
+ Container crdb-init Waiting 
+ Container crdb-init Exited 
+ Container haproxy Starting 
+ Container haproxy Started 
+ Container banking-api Starting 
+ Container banking-api Started 
+{"status":"ok","gateway_node":1,"server_version":"CockroachDB CCL v23.1.30 (x86_64-pc-linux-gnu, built 2024/12/09 17:37:15, go1.19.13)","attempts":1}===== request without API key is refused (401) =====
+===== request with API key works (201) =====
+===== idempotent client with key =====
+send 1: HTTP 201 replayed=False attempts=1
+send 2: HTTP 201 replayed=True attempts=1
+send 3: HTTP 201 replayed=True attempts=1
+send 4: HTTP 201 replayed=True attempts=1
+send 5: HTTP 201 replayed=True attempts=1
+distinct transfers created: 1 | replays: 4
+balance A=90.00 (expected 90.00)  balance B=10.00 (expected 10.00)
+RESULT: PASS - no duplicate money movement
+===== connection without TLS is refused =====
+ERROR: SSL authentication error while connecting.
+failed to connect to `host=roach1 user=root database=`: server error (ERROR: node is running secure mode, SSL connection required (SQLSTATE 08P01))
+Failed running "sql"
+NAME                   IMAGE                            COMMAND                  SERVICE   CREATED         STATUS                     PORTS
+banking-api            banking-api:latest               "uvicorn app.main:ap…"   api       9 seconds ago   Up 2 seconds               127.0.0.1:8000->8000/tcp
+banking-crdb-certs-1   cockroachdb/cockroach:v23.1.30   "/bin/bash -c 'set -…"   certs     9 seconds ago   Exited (0) 7 seconds ago   
+crdb-init              cockroachdb/cockroach:v23.1.30   "/bin/bash /init-clu…"   init      9 seconds ago   Exited (0) 3 seconds ago   
+haproxy                haproxy:2.8                      "docker-entrypoint.s…"   haproxy   9 seconds ago   Up 2 seconds               127.0.0.1:8404->8404/tcp, 127.0.0.1:26257->26257/tcp
+roach1                 cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach1    9 seconds ago   Up 7 seconds               127.0.0.1:8081->8080/tcp, 127.0.0.1:26258->26257/tcp
+roach2                 cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach2    9 seconds ago   Up 7 seconds               127.0.0.1:8082->8080/tcp, 127.0.0.1:26259->26257/tcp
+roach3                 cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach3    9 seconds ago   Up 7 seconds               127.0.0.1:8083->8080/tcp, 127.0.0.1:26260->26257/tcp
+--- crdb-init ---
+Cluster initialized.
+Applying Person 1 schema (stripping UTF-8 BOM if present)...
+CREATE DATABASE
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+Setting replication factor to 3...
+CONFIGURE ZONE 1
+CONFIGURE ZONE 1
+Init complete.
+--- haproxy ---
+[NOTICE]   (1) : New worker (8) forked
+[NOTICE]   (1) : Loading success.
+--- banking-api ---
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     172.18.0.1:50154 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:50162 - "POST /accounts HTTP/1.1" 401 Unauthorized
+INFO:     172.18.0.1:50172 - "POST /accounts HTTP/1.1" 201 Created
+INFO:     172.18.0.1:50184 - "POST /accounts HTTP/1.1" 201 Created
+INFO:     172.18.0.1:50184 - "POST /accounts HTTP/1.1" 201 Created
+INFO:     172.18.0.1:50184 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:50184 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:50184 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:50184 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:50184 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:50184 - "GET /accounts/1bb19043-e447-41d8-be3b-ce9249610c13 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:50184 - "GET /accounts/ca4bb065-d1bc-4098-b61f-4da3f6847bad HTTP/1.1" 200 OK
+--- roach1 ---
+I261214 22:45:25.323680 7510 sql/gcjob/gc_job_utils.go:284  [T1,n1,job=SCHEMA CHANGE GC id=1236067697512644609] 1007  updated progress payload: indexes:<index_id:3 status:WAITING_FOR_MVCC_GC > ranges_unsplit_done:true 
+I261214 22:45:25.326596 7510 sql/gcjob/gc_job_utils.go:291  [T1,n1,job=SCHEMA CHANGE GC id=1236067697512644609] 1008  updated running status: waiting for MVCC GC
+I261214 22:45:25.520809 7564 4@util/log/event_log.go:27  [T1,n1,client=172.18.0.5:41162,hostssl,user=root] 1009 ={"Timestamp":1797288325520803206,"EventType":"client_authentication_ok","InstanceID":1,"Network":"tcp","RemoteAddress":"172.18.0.5:41162","SessionID":"18f14035a99c72340000000000000001","Transport":"hostssl","User":"root","SystemIdentity":"root","Method":"cert-password"}
+I261214 22:45:25.522454 7564 1@util/log/event_log.go:27  [T1,n1,client=172.18.0.5:41162,hostssl,user=root] 1010 ={"Timestamp":1797288325521035697,"EventType":"set_zone_config","Statement":"ALTER RANGE default CONFIGURE ZONE USING num_replicas = 3","Tag":"CONFIGURE ZONE","User":"root","ApplicationName":"$ cockroach sql","Target":"RANGE default","Options":["num_replicas = 3"],"ResolvedOldConfig":"range_min_bytes:134217728 range_max_bytes:536870912 gc:<ttl_seconds:14400 > num_replicas:3 inherited_constraints:false null_voter_constraints_is_empty:true inherited_lease_preferences:false "}
+I261214 22:45:25.522924 7604 4@util/log/event_log.go:27  [T1,n1,client=172.18.0.5:41162,hostssl,user=root] 1011 ={"Timestamp":1797288325522921483,"EventType":"client_session_end","InstanceID":1,"Network":"tcp","RemoteAddress":"172.18.0.5:41162","SessionID":"18f14035a99c72340000000000000001","Duration":2334663}
+I261214 22:45:25.552189 7643 13@kv/kvserver/replicate_queue.go:1294  [T1,n1,replicate,s1,r9/1:/Table/{5-6}] 1012  adding voter n2,s2: [1*:31]
+I261214 22:45:25.552990 7643 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r9/1:/Table/{5-6}] 1013  change replicas (add [(n2,s2):2LEARNER] remove []): existing descriptor r9:/Table/{5-6} [(n1,s1):1, next=2, gen=0]
+I261214 22:45:25.556299 7643 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r9/1:/Table/{5-6}] 1014  proposing SIMPLE(l2) [(n2,s2):2LEARNER]: after=[(n1,s1):1 (n2,s2):2LEARNER] next=3
+I261214 22:45:25.557796 7646 13@kv/kvserver/store_snapshot.go:1574  [T1,n1,s1,r9/1:/Table/{5-6}] 1015  streamed INITIAL snapshot 0c521d29 at applied index 36 to (n2,s2):2LEARNER with 1.3 KiB in 0.00s @ 14 MiB/s: kvs=24 rangeKVs=0, rate-limit: 32 MiB/s, queued: 0.00s
+I261214 22:45:25.560126 7643 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r9/1:/Table/{5-6}] 1016  change replicas (add [(n2,s2):2] remove []): existing descriptor r9:/Table/{5-6} [(n1,s1):1, (n2,s2):2LEARNER, next=3, gen=1]
+I261214 22:45:25.564096 7643 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r9/1:/Table/{5-6}] 1017  proposing SIMPLE(v2) [(n2,s2):2]: after=[(n1,s1):1 (n2,s2):2] next=3
+I261214 22:45:25.565685 7625 13@kv/kvserver/replicate_queue.go:1294  [T1,n1,replicate,s1,r9/1:/Table/{5-6}] 1018  adding voter n3,s3: [1*:38, 2:38]
+I261214 22:45:25.566259 7625 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r9/1:/Table/{5-6}] 1019  change replicas (add [(n3,s3):3LEARNER] remove []): existing descriptor r9:/Table/{5-6} [(n1,s1):1, (n2,s2):2, next=3, gen=2]
+I261214 22:45:25.573788 7625 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r9/1:/Table/{5-6}] 1020  proposing SIMPLE(l3) [(n3,s3):3LEARNER]: after=[(n1,s1):1 (n2,s2):2 (n3,s3):3LEARNER] next=4
+I261214 22:45:25.575710 7632 13@kv/kvserver/store_snapshot.go:1574  [T1,n1,s1,r9/1:/Table/{5-6}] 1021  streamed INITIAL snapshot 0cfa2b1a at applied index 40 to (n3,s3):3LEARNER with 2.0 KiB in 0.00s @ 18 MiB/s: kvs=28 rangeKVs=0, rate-limit: 32 MiB/s, queued: 0.00s
+I261214 22:45:25.578463 7625 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r9/1:/Table/{5-6}] 1022  change replicas (add [(n3,s3):3] remove []): existing descriptor r9:/Table/{5-6} [(n1,s1):1, (n2,s2):2, (n3,s3):3LEARNER, next=4, gen=3]
+I261214 22:45:25.583015 7625 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r9/1:/Table/{5-6}] 1023  proposing SIMPLE(v3) [(n3,s3):3]: after=[(n1,s1):1 (n2,s2):2 (n3,s3):3] next=4
+I261214 22:45:25.584006 7672 13@kv/kvserver/replicate_queue.go:2079  [T1,n1,replicate,s1,r9/1:/Table/{5-6}] 1024  transferring lease to s2
+I261214 22:45:25.758263 7662 4@util/log/event_log.go:27  [T1,n1,client=172.18.0.5:41166,hostssl,user=root] 1025 ={"Timestamp":1797288325758258768,"EventType":"client_authentication_ok","InstanceID":1,"Network":"tcp","RemoteAddress":"172.18.0.5:41166","SessionID":"18f14035b7c38ee60000000000000001","Transport":"hostssl","User":"root","SystemIdentity":"root","Method":"cert-password"}
+I261214 22:45:25.762745 7662 1@util/log/event_log.go:27  [T1,n1,client=172.18.0.5:41166,hostssl,user=root] 1026 ={"Timestamp":1797288325758507539,"EventType":"set_zone_config","Statement":"ALTER DATABASE banking_db CONFIGURE ZONE USING num_replicas = 3","Tag":"CONFIGURE ZONE","User":"root","DescriptorID":104,"ApplicationName":"$ cockroach sql","Target":"DATABASE banking_db","Options":["num_replicas = 3"],"ResolvedOldConfig":"range_min_bytes:134217728 range_max_bytes:536870912 gc:<ttl_seconds:14400 > num_replicas:3 inherited_constraints:false null_voter_constraints_is_empty:true inherited_lease_preferences:false "}
+I261214 22:45:25.763143 7661 4@util/log/event_log.go:27  [T1,n1,client=172.18.0.5:41166,hostssl,user=root] 1027 ={"Timestamp":1797288325763140363,"EventType":"client_session_end","InstanceID":1,"Network":"tcp","RemoteAddress":"172.18.0.5:41166","SessionID":"18f14035b7c38ee60000000000000001","Duration":5108778}
+I261214 22:45:27.105562 7962 4@util/log/event_log.go:27  [T1,n1,client=172.18.0.5:41176,hostssl,user=root] 1028 ={"Timestamp":1797288327105557411,"EventType":"client_authentication_ok","InstanceID":1,"Network":"tcp","RemoteAddress":"172.18.0.5:41176","SessionID":"18f140360811268a0000000000000001","Transport":"hostssl","User":"root","SystemIdentity":"root","Method":"cert-password"}
+I261214 22:45:27.553618 8004 13@kv/kvserver/replicate_queue.go:1294  [T1,n1,replicate,s1,r19/1:/Table/1{7-8}] 1029  adding voter n2,s2: [1*:12]
+I261214 22:45:27.554185 8004 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r19/1:/Table/1{7-8}] 1030  change replicas (add [(n2,s2):2LEARNER] remove []): existing descriptor r19:/Table/1{7-8} [(n1,s1):1, next=2, gen=0]
+I261214 22:45:27.556418 8004 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r19/1:/Table/1{7-8}] 1031  proposing SIMPLE(l2) [(n2,s2):2LEARNER]: after=[(n1,s1):1 (n2,s2):2LEARNER] next=3
+I261214 22:45:27.557564 8008 13@kv/kvserver/store_snapshot.go:1574  [T1,n1,s1,r19/1:/Table/1{7-8}] 1032  streamed INITIAL snapshot 80e2091c at applied index 16 to (n2,s2):2LEARNER with 761 B in 0.00s @ 8.0 MiB/s: kvs=10 rangeKVs=0, rate-limit: 32 MiB/s, queued: 0.00s
+I261214 22:45:27.559751 8004 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r19/1:/Table/1{7-8}] 1033  change replicas (add [(n2,s2):2] remove []): existing descriptor r19:/Table/1{7-8} [(n1,s1):1, (n2,s2):2LEARNER, next=3, gen=1]
+I261214 22:45:27.564260 8004 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r19/1:/Table/1{7-8}] 1034  proposing SIMPLE(v2) [(n2,s2):2]: after=[(n1,s1):1 (n2,s2):2] next=3
+I261214 22:45:27.565102 7982 13@kv/kvserver/replicate_queue.go:1294  [T1,n1,replicate,s1,r5/1:/{Systemtse-Table/0}] 1035  adding voter n3,s3: [1*:12]
+I261214 22:45:27.565612 7982 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r5/1:/{Systemtse-Table/0}] 1036  change replicas (add [(n3,s3):2LEARNER] remove []): existing descriptor r5:/{Systemtse-Table/0} [(n1,s1):1, next=2, gen=0]
+I261214 22:45:27.568350 7982 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r5/1:/{Systemtse-Table/0}] 1037  proposing SIMPLE(l2) [(n3,s3):2LEARNER]: after=[(n1,s1):1 (n3,s3):2LEARNER] next=3
+I261214 22:45:27.569417 8042 13@kv/kvserver/store_snapshot.go:1574  [T1,n1,s1,r5/1:/{Systemtse-Table/0}] 1038  streamed INITIAL snapshot dad06155 at applied index 14 to (n3,s3):2LEARNER with 718 B in 0.00s @ 9.9 MiB/s: kvs=9 rangeKVs=0, rate-limit: 32 MiB/s, queued: 0.00s
+I261214 22:45:27.571470 7982 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r5/1:/{Systemtse-Table/0}] 1039  change replicas (add [(n3,s3):2] remove []): existing descriptor r5:/{Systemtse-Table/0} [(n1,s1):1, (n3,s3):2LEARNER, next=3, gen=1]
+I261214 22:45:27.575090 7982 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r5/1:/{Systemtse-Table/0}] 1040  proposing SIMPLE(v2) [(n3,s3):2]: after=[(n1,s1):1 (n3,s3):2] next=3
+I261214 22:45:27.575694 8049 13@kv/kvserver/replicate_queue.go:1294  [T1,n1,replicate,s1,r19/1:/Table/1{7-8}] 1041  adding voter n3,s3: [1*:18, 2:18]
+I261214 22:45:27.576058 8049 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r19/1:/Table/1{7-8}] 1042  change replicas (add [(n3,s3):3LEARNER] remove []): existing descriptor r19:/Table/1{7-8} [(n1,s1):1, (n2,s2):2, next=3, gen=2]
+I261214 22:45:27.578652 8049 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r19/1:/Table/1{7-8}] 1043  proposing SIMPLE(l3) [(n3,s3):3LEARNER]: after=[(n1,s1):1 (n2,s2):2 (n3,s3):3LEARNER] next=4
+I261214 22:45:27.581186 8083 13@kv/kvserver/store_snapshot.go:1574  [T1,n1,s1,r19/1:/Table/1{7-8}] 1044  streamed INITIAL snapshot f89b7370 at applied index 20 to (n3,s3):3LEARNER with 1.5 KiB in 0.00s @ 16 MiB/s: kvs=14 rangeKVs=0, rate-limit: 32 MiB/s, queued: 0.00s
+I261214 22:45:27.583177 8049 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r19/1:/Table/1{7-8}] 1045  change replicas (add [(n3,s3):3] remove []): existing descriptor r19:/Table/1{7-8} [(n1,s1):1, (n2,s2):2, (n3,s3):3LEARNER, next=4, gen=3]
+I261214 22:45:27.586134 8049 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r19/1:/Table/1{7-8}] 1046  proposing SIMPLE(v3) [(n3,s3):3]: after=[(n1,s1):1 (n2,s2):2 (n3,s3):3] next=4
+I261214 22:45:27.587021 8072 13@kv/kvserver/replicate_queue.go:1294  [T1,n1,replicate,s1,r5/1:/{Systemtse-Table/0}] 1047  adding voter n2,s2: [1*:16, 2:16]
+I261214 22:45:27.587558 8072 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r5/1:/{Systemtse-Table/0}] 1048  change replicas (add [(n2,s2):3LEARNER] remove []): existing descriptor r5:/{Systemtse-Table/0} [(n1,s1):1, (n3,s3):2, next=3, gen=2]
+I261214 22:45:27.590154 8072 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r5/1:/{Systemtse-Table/0}] 1049  proposing SIMPLE(l3) [(n2,s2):3LEARNER]: after=[(n1,s1):1 (n3,s3):2 (n2,s2):3LEARNER] next=4
+I261214 22:45:27.591634 8063 13@kv/kvserver/store_snapshot.go:1574  [T1,n1,s1,r5/1:/{Systemtse-Table/0}] 1050  streamed INITIAL snapshot f8929408 at applied index 18 to (n2,s2):3LEARNER with 1.4 KiB in 0.00s @ 18 MiB/s: kvs=13 rangeKVs=0, rate-limit: 32 MiB/s, queued: 0.00s
+I261214 22:45:27.593859 8072 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r5/1:/{Systemtse-Table/0}] 1051  change replicas (add [(n2,s2):3] remove []): existing descriptor r5:/{Systemtse-Table/0} [(n1,s1):1, (n3,s3):2, (n2,s2):3LEARNER, next=4, gen=3]
+I261214 22:45:27.597711 8072 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r5/1:/{Systemtse-Table/0}] 1052  proposing SIMPLE(v3) [(n2,s2):3]: after=[(n1,s1):1 (n3,s3):2 (n2,s2):3] next=4
+I261214 22:45:27.598787 8118 13@kv/kvserver/replicate_queue.go:2079  [T1,n1,replicate,s1,r19/1:/Table/1{7-8}] 1053  transferring lease to s2
+I261214 22:45:28.553534 8228 13@kv/kvserver/replicate_queue.go:1294  [T1,n1,replicate,s1,r3/1:/System/{NodeLive…-tsd}] 1054  adding voter n2,s2: [1*:29]
+I261214 22:45:28.554269 8228 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r3/1:/System/{NodeLive…-tsd}] 1055  change replicas (add [(n2,s2):2LEARNER] remove []): existing descriptor r3:/System/{NodeLivenessMax-tsd} [(n1,s1):1, next=2, gen=0]
+I261214 22:45:28.556531 8228 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r3/1:/System/{NodeLive…-tsd}] 1056  proposing SIMPLE(l2) [(n2,s2):2LEARNER]: after=[(n1,s1):1 (n2,s2):2LEARNER] next=3
+I261214 22:45:28.566478 8232 13@kv/kvserver/store_snapshot.go:1574  [T1,n1,s1,r3/1:/System/{NodeLive…-tsd}] 1057  streamed INITIAL snapshot 65c27dba at applied index 36 to (n2,s2):2LEARNER with 317 KiB in 0.01s @ 35 MiB/s: kvs=26 rangeKVs=0, rate-limit: 32 MiB/s, queued: 0.00s
+I261214 22:45:28.569195 8228 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r3/1:/System/{NodeLive…-tsd}] 1058  change replicas (add [(n2,s2):2] remove []): existing descriptor r3:/System/{NodeLivenessMax-tsd} [(n1,s1):1, (n2,s2):2LEARNER, next=3, gen=1]
+I261214 22:45:28.571885 8228 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r3/1:/System/{NodeLive…-tsd}] 1059  proposing SIMPLE(v2) [(n2,s2):2]: after=[(n1,s1):1 (n2,s2):2] next=3
+I261214 22:45:28.572556 8259 13@kv/kvserver/replicate_queue.go:1294  [T1,n1,replicate,s1,r3/1:/System/{NodeLive…-tsd}] 1060  adding voter n3,s3: [1*:38, 2:38]
+I261214 22:45:28.572941 8259 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r3/1:/System/{NodeLive…-tsd}] 1061  change replicas (add [(n3,s3):3LEARNER] remove []): existing descriptor r3:/System/{NodeLivenessMax-tsd} [(n1,s1):1, (n2,s2):2, next=3, gen=2]
+I261214 22:45:28.579684 8259 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r3/1:/System/{NodeLive…-tsd}] 1062  proposing SIMPLE(l3) [(n3,s3):3LEARNER]: after=[(n1,s1):1 (n2,s2):2 (n3,s3):3LEARNER] next=4
+I261214 22:45:28.590228 8267 13@kv/kvserver/store_snapshot.go:1574  [T1,n1,s1,r3/1:/System/{NodeLive…-tsd}] 1063  streamed INITIAL snapshot 1a67c3d9 at applied index 40 to (n3,s3):3LEARNER with 318 KiB in 0.01s @ 34 MiB/s: kvs=30 rangeKVs=0, rate-limit: 32 MiB/s, queued: 0.00s
+I261214 22:45:28.592710 8259 13@kv/kvserver/replica_command.go:2371  [T1,n1,replicate,s1,r3/1:/System/{NodeLive…-tsd}] 1064  change replicas (add [(n3,s3):3] remove []): existing descriptor r3:/System/{NodeLivenessMax-tsd} [(n1,s1):1, (n2,s2):2, (n3,s3):3LEARNER, next=4, gen=3]
+I261214 22:45:28.595707 8259 13@kv/kvserver/replica_raft.go:376  [T1,n1,s1,r3/1:/System/{NodeLive…-tsd}] 1065  proposing SIMPLE(v3) [(n3,s3):3]: after=[(n1,s1):1 (n2,s2):2 (n3,s3):3] next=4
+E261214 22:45:29.031016 8375 1@server/server_sql.go:1799  [T1,n1,client=172.18.0.2:45176] 1066  serving SQL client conn: node is running secure mode, SSL connection required
