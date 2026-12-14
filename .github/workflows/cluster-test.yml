@@ -1,0 +1,37 @@
+name: cluster-test
+on:
+  push:
+    branches: [cluster-test]
+permissions:
+  contents: write
+jobs:
+  scenario:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        name: [default, persist, secure]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements-dev.txt
+      - run: bash .github/ci/run.sh ${{ matrix.name }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "results-${{ matrix.name }}", path: results/ }
+  report:
+    needs: scenario
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: ci-results, merge-multiple: true }
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ci-results
+          git commit -m "Cluster test results"
+          git push
