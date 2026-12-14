@@ -157,3 +157,10 @@ docker stop roach3
 
 - **[Final Project Report (PDF)](docs/Final_Report.pdf)** — Complete technical report covering requirements, schema & ERD, cluster topology, transaction retries, fault tolerance, concurrency/load benchmarks, and stress-test verification.
 - **[Explanatory Study Guide & Glossary (PDF)](docs/Project_Study_Guide_and_Glossary.pdf)** — Step-by-step beginner walkthrough of every phase, all distributed-database concepts (CockroachDB, Raft, Quorum, Leaseholders, HAProxy, SERIALIZABLE, Idempotency), every abbreviation/error code, and viva Q&A preparation.
+
+## Security, persistence and failover
+
+- TLS and API key: `docs/security.md`
+- Keep data on disk: set `CRDB_STORE=/cockroach/cockroach-data`
+- Failover against the leaseholder: `scripts/failover-leaseholder.sh`
+- Expired idempotency keys: `python tools/purge_expired_keys.py`
