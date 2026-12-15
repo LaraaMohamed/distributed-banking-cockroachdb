@@ -1,4 +1,4 @@
-"""Person 6: range distribution experiment for CockroachDB v23.1.
+"""Range distribution experiment for CockroachDB v23.1.
 
 Read-only inspection of the existing banking schema, plus a controlled experiment
 in a NEW uniquely named database. No existing banking rows or schema are changed.
