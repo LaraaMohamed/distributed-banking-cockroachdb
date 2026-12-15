@@ -3,6 +3,11 @@ on:
   push:
     branches: [person6-submission]
     paths:
+      - 'app/**'
+      - 'schema/**'
+      - 'docker-compose*.yml'
+      - 'tests/**'
+      - 'person6/verify_failover.py'
       - 'person6/distribution_lab.py'
       - 'person6/test_distribution_lab.py'
       - '.github/workflows/person6-distribution.yml'
@@ -12,14 +17,14 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Install database driver
-        run: python -m pip install 'psycopg[binary]>=3.1,<4'
+        run: python -m pip install -r requirements-dev.txt
       - name: Compile and run helper tests
         run: |
           python -m compileall -q person6
@@ -35,6 +40,24 @@ jobs:
           mkdir -p person6/ci-evidence
           python person6/distribution_lab.py --benchmark --cleanup --wait 120 --rows 2000 --workers 8 --seed 2026 --evidence person6/ci-evidence/layout-2026.json
           python person6/distribution_lab.py --benchmark --cleanup --wait 120 --rows 2000 --workers 8 --seed 2027 --evidence person6/ci-evidence/layout-2027.json
+      - name: Verify merged banking application on CockroachDB
+        run: |
+          set -o pipefail
+          python -m pytest -q -rs | tee person6/ci-evidence/pytest-merged.txt
+          if grep -Eq '[0-9]+ skipped' person6/ci-evidence/pytest-merged.txt; then exit 1; fi
+      - name: Start REST API and verify concurrent requests
+        run: |
+          set -o pipefail
+          docker compose -f docker-compose.yml -f docker-compose.api.yml up -d --build api
+          for i in $(seq 1 60); do
+            if curl -fsS http://localhost:8000/health; then break; fi
+            sleep 2
+          done
+          curl -fsS http://localhost:8000/health
+          python -m loadtest.concurrency_tests | tee person6/ci-evidence/concurrency-merged.txt
+      - name: Stop a node and verify committed transfers
+        run: |
+          python person6/verify_failover.py --node roach3 --stop-node --evidence person6/ci-evidence/failover-merged.jsonl
       - name: Capture evidence and logs
         if: always()
         run: |
@@ -51,4 +74,4 @@ jobs:
           path: person6/ci-evidence/
       - name: Remove disposable cluster
         if: always()
-        run: docker compose down -v
+        run: docker compose -f docker-compose.yml -f docker-compose.api.yml down -v
