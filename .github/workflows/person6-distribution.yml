@@ -7,6 +7,8 @@ on:
       - 'schema/**'
       - 'docker-compose*.yml'
       - 'tests/**'
+      - 'person6/browser_smoke.py'
+      - 'person6/Banking_Transfer_Interactive_Report.html'
       - 'person6/verify_failover.py'
       - 'person6/distribution_lab.py'
       - 'person6/test_distribution_lab.py'
@@ -55,6 +57,11 @@ jobs:
           done
           curl -fsS http://localhost:8000/health
           python loadtest/concurrency_tests.py | tee person6/ci-evidence/concurrency-merged.txt
+      - name: Verify interactive report and live dashboard in Chromium
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          TEST_LIVE_DASHBOARD=1 python person6/browser_smoke.py
       - name: Stop a node and verify committed transfers
         run: |
           python person6/verify_failover.py --node roach3 --stop-node --evidence person6/ci-evidence/failover-merged.jsonl

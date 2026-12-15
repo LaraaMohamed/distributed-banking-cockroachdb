@@ -212,3 +212,7 @@ The repeated distribution experiment verified 8,000 inserts. Seed 2026: 3,464.66
 - Keep data on disk: set `CRDB_STORE=/cockroach/cockroach-data`
 - Failover against the leaseholder: `scripts/failover-leaseholder.sh`
 - Expired idempotency keys: `python tools/purge_expired_keys.py`
+
+## Live cluster dashboard
+
+After starting the local Compose cluster and API, open http://localhost:8000/dashboard. The read-only page refreshes every five seconds and reports HAProxy backend status, pool counters, SQL gateway, per-table range/replica/lease placement, and currency-separated ledger reconciliation. It never changes accounts or stops nodes. The dashboard is intended for the loopback classroom demo with `BANK_API_KEY` unset; the existing API-key dependency protects its routes if configured. Do not expose an insecure cluster publicly. Set `DASHBOARD_HAPROXY_STATS` only if the server-side stats URL differs from the local default. To demonstrate failover, run the documented verifier on a disposable cluster while observing the page. The interactive HTML report remains an offline walkthrough.

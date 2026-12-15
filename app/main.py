@@ -11,6 +11,7 @@ from fastapi.responses import JSONResponse
 from starlette.concurrency import run_in_threadpool
 
 from . import accounts, transfers
+from .dashboard import router as dashboard_router
 from .database import build_pool, pool_snapshot
 from .errors import ApiFault, NotAuthenticated
 from .retry import UNIQUE_COLLISION, BackoffPlan, TransactionGateway
@@ -289,3 +290,6 @@ def audit_totals(response: Response, gateway: Gateway) -> BookTotals:
     settled = gateway.run(accounts.book_totals, replay_safe=True)
     response.headers[ATTEMPTS_HEADER] = str(settled.attempts)
     return settled.value
+
+
+app.include_router(dashboard_router)
