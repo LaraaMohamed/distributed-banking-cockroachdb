@@ -1,12 +1,13 @@
 name: Person 6 distribution verification
 on:
   push:
-    branches: [person6-submission]
+    branches: [main, person6-submission]
     paths:
       - 'app/**'
       - 'schema/**'
       - 'docker-compose*.yml'
       - 'tests/**'
+      - 'loadtest/**'
       - 'person6/browser_smoke.py'
       - 'person6/Banking_Transfer_Interactive_Report.html'
       - 'person6/verify_failover.py'
@@ -62,6 +63,24 @@ jobs:
           python -m pip install playwright
           python -m playwright install --with-deps chromium
           TEST_LIVE_DASHBOARD=1 python person6/browser_smoke.py
+      - name: Measure load and verify utilization of all three nodes
+        run: |
+          set -o pipefail
+          python loadtest/load_test.py --workers 8 --duration 30 --accounts 200 | tee person6/ci-evidence/load-current.txt
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          source = max(Path("loadtest/results").glob("load-*.json"), key=lambda p: p.stat().st_mtime)
+          runs = json.loads(source.read_text())
+          Path("person6/ci-evidence/load-current.json").write_text(json.dumps(runs, indent=2))
+          for r in runs:
+              nodes = r["node_utilisation"]["crdb_nodes"]
+              assert len(nodes) == 3, nodes
+              assert all(n.get("sql_queries_during_test", 0) > 0 for n in nodes.values()), nodes
+              assert r["requests_ok"] > 0 and r["errors"] == 0, r
+              assert r["money_conserved"] is True and r["debits_equal_credits"] is True, r
+              print("LOAD VERIFIED", r["requests_total"], "requests;", r["throughput_rps"], "req/s;", nodes)
+          PY
       - name: Stop a node and verify committed transfers
         run: |
           python person6/verify_failover.py --node roach3 --stop-node --evidence person6/ci-evidence/failover-merged.jsonl
