@@ -12,7 +12,7 @@ This checklist uses the Distributed Database Systems assignment text provided fo
 | Stop a node while the app is running and demonstrate continued operation | [Demo procedure](README.md) and [integration evidence](evidence/README.md) |
 | Attempt multiple simultaneous insertions | The parallel-insertions scenario in [concurrency tests](../loadtest/concurrency_tests.py), with results in the [live evidence](evidence/) |
 | GitHub repo with code and documentation | [Team repository](https://github.com/ZyadWKhedr/distributed-banking-cockroachdb). The integrated fork contains the `person6/` folder; team main submission is a separate step. |
-| PDF report documenting the process | [Existing team report](../docs/Final_Report.pdf). The revised unified PDF is pending. |
+| PDF report documenting the process | [Existing team report](../docs/Final_Report.pdf). [Updated unified report](../docs/Final_Report_Updated.pdf) covers all six roles and the integrated evidence. |
 | Submit the team roster and code by December 21 | Confirm the form link and required fields with the team. The supplied assignment excerpt did not include the link. |
 
 For the final upload, confirm that the instructors can open the GitHub link, render the ERD in the repository or PDF, and access the outage evidence from the submitted revision.

@@ -200,6 +200,8 @@ The repeated distribution experiment verified 8,000 inserts. Seed 2026: 3,464.66
 
 ## Reports & Study Materials
 
+- **[Updated consolidated technical report (PDF)](docs/Final_Report_Updated.pdf)** — Seven-page English report covering all six roles, integrated verification, distribution results and dashboard instructions. The original team report remains below.
+
 - **[Final Project Report (PDF)](docs/Final_Report.pdf)** — Original team technical report (before the integration additions), covering requirements, schema & ERD, cluster topology, transaction retries, fault tolerance, concurrency/load benchmarks, and stress-test verification.
 - **[Explanatory Study Guide & Glossary (PDF)](docs/Project_Study_Guide_and_Glossary.pdf)** — Step-by-step beginner walkthrough of every phase, all distributed-database concepts (CockroachDB, Raft, Quorum, Leaseholders, HAProxy, SERIALIZABLE, Idempotency), every abbreviation/error code, and viva Q&A preparation.
 
