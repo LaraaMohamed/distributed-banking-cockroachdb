@@ -189,7 +189,14 @@ python -m unittest discover -s person6 -p 'test_distribution_lab.py'
 
 All observed ranges had three replicas; lease placement was not necessarily balanced. These synthetic insert trials show mixed throughput effects, not a universal speedup or a full banking benchmark.
 
-Evidence: [local logs](person6/evidence/), [distribution CI run](https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49484655084), [merged integration CI run](https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49487705425). Consult the merged run for its actual status; earlier results do not establish a pass for the integrated revision.
+Evidence: [local logs](person6/evidence/), [distribution CI run](https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49484655084), [successful merged integration CI](https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49488022236).
+
+
+### Integrated revision verification (15 December 2026)
+
+[GitHub Actions run 49488022236](https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49488022236) completed successfully on a real three-node Docker cluster: 69 application tests passed (one warning), three distribution helper tests passed, all six concurrency scenarios passed, and the targeted Docker outage audit passed with roach3 stopped. The fresh transfer and same-key replay returned the same receipt; three unique transfers, six transfer ledger entries and balances of USD 96.25 and 103.75 preserved USD 200.00. Opening entries are separate.
+
+The repeated distribution experiment verified 8,000 inserts. Seed 2026: 3,464.66 vs 3,493.93 inserts/s (+0.84%); seed 2027: 3,447.67 vs 3,102.05 inserts/s (-10.02%), baseline vs split. The earlier run 49487705425 failed at a script import; the command was corrected and the repeat passed every stage.
 
 ## Reports & Study Materials
 

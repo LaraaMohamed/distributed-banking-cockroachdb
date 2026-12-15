@@ -42,3 +42,9 @@ The repository's [original final report](../docs/Final_Report.pdf) and [reliabil
 ## Distribution experiment and integrated revision
 
 The integration branch combines the reliability fixes from main with the Person 6 verifier, distribution lab and evidence. See [experiment guide](DISTRIBUTION_LAB.md) for commands and the measured results. The [merged verification workflow](https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49487705425) is the source for current verification status. Historical evidence was recorded before the merge and is not a substitute for testing the combined revision.
+
+### Integrated revision verification (15 December 2026)
+
+[GitHub Actions run 49488022236](https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49488022236) completed successfully on a real three-node Docker cluster: 69 application tests passed (one warning), three distribution helper tests passed, all six concurrency scenarios passed, and the targeted Docker outage audit passed with roach3 stopped. The fresh transfer and same-key replay returned the same receipt; three unique transfers, six transfer ledger entries and balances of USD 96.25 and 103.75 preserved USD 200.00. Opening entries are separate.
+
+The repeated distribution experiment verified 8,000 inserts. Seed 2026: 3,464.66 vs 3,493.93 inserts/s (+0.84%); seed 2027: 3,447.67 vs 3,102.05 inserts/s (-10.02%), baseline vs split. The earlier run 49487705425 failed at a script import; the command was corrected and the repeat passed every stage.
