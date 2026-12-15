@@ -54,7 +54,7 @@ jobs:
             sleep 2
           done
           curl -fsS http://localhost:8000/health
-          python -m loadtest.concurrency_tests | tee person6/ci-evidence/concurrency-merged.txt
+          python loadtest/concurrency_tests.py | tee person6/ci-evidence/concurrency-merged.txt
       - name: Stop a node and verify committed transfers
         run: |
           python person6/verify_failover.py --node roach3 --stop-node --evidence person6/ci-evidence/failover-merged.jsonl
