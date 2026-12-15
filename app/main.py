@@ -1,5 +1,7 @@
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+import os
+import secrets
 from typing import Annotated, Any
 from uuid import UUID
 
@@ -10,7 +12,7 @@ from starlette.concurrency import run_in_threadpool
 
 from . import accounts, transfers
 from .database import build_pool, pool_snapshot
-from .errors import ApiFault
+from .errors import ApiFault, NotAuthenticated
 from .retry import UNIQUE_COLLISION, BackoffPlan, TransactionGateway
 from .schemas import (
     AccountOpening,
@@ -54,7 +56,17 @@ async def lifespan(service: FastAPI) -> AsyncIterator[None]:
         await run_in_threadpool(pool.close)
 
 
+def require_api_key(request: Request, x_api_key: Annotated[str | None, Header()] = None) -> None:
+    """Enforced only when BANK_API_KEY is set. /health stays open for monitoring."""
+    expected = os.getenv("BANK_API_KEY")
+    if not expected or request.url.path == "/health":
+        return
+    if not secrets.compare_digest((x_api_key or "").encode(), expected.encode()):
+        raise NotAuthenticated("Missing or wrong X-API-Key header")
+
+
 app = FastAPI(
+    dependencies=[Depends(require_api_key)],
     title="Distributed Banking API",
     version="1.0.0",
     description="Money transfers on a CockroachDB cluster with serializable transactions and automatic retries.",
