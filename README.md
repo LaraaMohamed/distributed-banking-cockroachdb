@@ -26,6 +26,12 @@ flowchart LR
 
 ---
 
+## Latest runtime verification & screenshots
+
+- [Latest successful GitHub Actions run](https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49852947063) — 71 tests passed, all 6 concurrency scenarios passed, the three-node cluster and Chromium walkthrough checks passed, and the node-outage verification completed.
+- [Runtime evidence and measured results](docs/runtime-evidence.md).
+- [Download CI screenshots and raw evidence](https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49852947063/artifacts/17025567438) — includes the interactive overview, Person 6 focused-code view and live dashboard screenshots.
+
 ## Project Phases & Documentation
 
 | Phase / Role | Scope | Key Files & Docs |

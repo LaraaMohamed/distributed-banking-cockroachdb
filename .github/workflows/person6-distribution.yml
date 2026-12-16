@@ -1,8 +1,9 @@
 name: Person 6 distribution verification
 on:
   push:
-    branches: [main, person6-submission, person6-final-full-project]
+    branches: [main, person6-submission, person6-final-full-project, final-report-runtime-evidence]
     paths:
+      - 'docs/**'
       - 'app/**'
       - 'schema/**'
       - 'docker-compose*.yml'
