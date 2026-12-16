@@ -1,6 +1,6 @@
 PASS  cluster and API start
 PASS  verify-cluster script
-======================== 69 passed, 1 warning in 5.89s =========================
+======================== 69 passed, 1 warning in 7.82s =========================
 PASS  pytest (none skipped)
 PASS  idempotent client
 PASS  concurrency tests

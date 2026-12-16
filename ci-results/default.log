@@ -2,72 +2,78 @@
  Image cockroachdb/cockroach:v23.1.30 Pulling 
  Image cockroachdb/cockroach:v23.1.30 Pulling 
  Image cockroachdb/cockroach:v23.1.30 Pulling 
- 4f4fb700ef54 Pulling fs layer 0B
- d23e53323be0 Pulling fs layer 0B
- 0b5e721b7ccc Pulling fs layer 0B
+ 7022b54fb366 Pulling fs layer 0B
  a09bb1026942 Pulling fs layer 0B
+ d23e53323be0 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 0b5e721b7ccc Pulling fs layer 0B
  69b9f43edad7 Pulling fs layer 0B
  afd871a21d45 Pulling fs layer 0B
+ e503828f3353 Pulling fs layer 0B
+ 4f4fb700ef54 Already exists 0B
+ a09bb1026942 Pulling fs layer 0B
  7022b54fb366 Pulling fs layer 0B
  e503828f3353 Pulling fs layer 0B
  4f4fb700ef54 Pulling fs layer 0B
- 4f4fb700ef54 Already exists 0B
+ 4f4fb700ef54 Pulling fs layer 0B
  0b5e721b7ccc Pulling fs layer 0B
- 4f4fb700ef54 Pulling fs layer 0B
- afd871a21d45 Pulling fs layer 0B
- d23e53323be0 Pulling fs layer 0B
- e503828f3353 Pulling fs layer 0B
- a09bb1026942 Pulling fs layer 0B
- 7022b54fb366 Pulling fs layer 0B
- 4f4fb700ef54 Pulling fs layer 0B
- 69b9f43edad7 Pulling fs layer 0B
- 69b9f43edad7 Download complete 0B
- 69b9f43edad7 Download complete 0B
- 4f4fb700ef54 Already exists 0B
- a09bb1026942 Pulling fs layer 0B
- 0b5e721b7ccc Pulling fs layer 0B
- 7022b54fb366 Pulling fs layer 0B
- 4f4fb700ef54 Pulling fs layer 0B
- e503828f3353 Pulling fs layer 0B
- afd871a21d45 Pulling fs layer 0B
  69b9f43edad7 Pulling fs layer 0B
  d23e53323be0 Pulling fs layer 0B
+ afd871a21d45 Pulling fs layer 0B
  4f4fb700ef54 Pulling fs layer 0B
- a09bb1026942 Downloading 11.53MB
- a09bb1026942 Downloading 11.53MB
+ 4f4fb700ef54 Pulling fs layer 0B
+ a09bb1026942 Pulling fs layer 0B
+ d23e53323be0 Pulling fs layer 0B
+ 69b9f43edad7 Pulling fs layer 0B
+ 7022b54fb366 Pulling fs layer 0B
+ 0b5e721b7ccc Pulling fs layer 0B
+ e503828f3353 Pulling fs layer 0B
+ afd871a21d45 Pulling fs layer 0B
  4f4fb700ef54 Already exists 0B
+ 4f4fb700ef54 Already exists 0B
+ a09bb1026942 Downloading 14.68MB
+ a09bb1026942 Downloading 13.63MB
+ 7022b54fb366 Download complete 0B
+ 7022b54fb366 Download complete 0B
+ 7022b54fb366 Download complete 0B
+ a09bb1026942 Downloading 14.68MB
+ afd871a21d45 Downloading 5.243MB
+ a09bb1026942 Downloading 37.18MB
  69b9f43edad7 Download complete 0B
- a09bb1026942 Downloading 11.53MB
+ e503828f3353 Download complete 0B
  0b5e721b7ccc Download complete 0B
  0b5e721b7ccc Download complete 0B
- 0b5e721b7ccc Download complete 0B
- 7022b54fb366 Download complete 0B
- afd871a21d45 Downloading 22.02MB
+ e503828f3353 Download complete 0B
+ 69b9f43edad7 Download complete 0B
  a09bb1026942 Downloading 37.18MB
- d23e53323be0 Download complete 0B
- a09bb1026942 Downloading 37.18MB
- afd871a21d45 Downloading 22.02MB
- 7022b54fb366 Download complete 0B
- afd871a21d45 Downloading 22.02MB
+ 69b9f43edad7 Download complete 0B
+ e503828f3353 Download complete 0B
+ afd871a21d45 Downloading 5.243MB
  d23e53323be0 Download complete 0B
  a09bb1026942 Downloading 37.18MB
  d23e53323be0 Download complete 0B
- 7022b54fb366 Download complete 0B
- e503828f3353 Download complete 0B
- e503828f3353 Download complete 0B
- e503828f3353 Download complete 0B
- afd871a21d45 Downloading 41.94MB
- afd871a21d45 Downloading 41.94MB
+ d23e53323be0 Download complete 0B
+ 0b5e721b7ccc Download complete 0B
+ afd871a21d45 Downloading 5.243MB
  a09bb1026942 Download complete 0B
+ afd871a21d45 Downloading 31.46MB
  a09bb1026942 Download complete 0B
- afd871a21d45 Downloading 41.94MB
+ afd871a21d45 Downloading 31.46MB
+ afd871a21d45 Downloading 31.46MB
  a09bb1026942 Download complete 0B
  a09bb1026942 Extracting 1B
  a09bb1026942 Extracting 1B
  a09bb1026942 Extracting 1B
- afd871a21d45 Downloading 70.25MB
- afd871a21d45 Downloading 70.25MB
- afd871a21d45 Downloading 70.25MB
+ afd871a21d45 Downloading 55.57MB
+ afd871a21d45 Downloading 55.57MB
+ afd871a21d45 Downloading 55.57MB
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ afd871a21d45 Downloading 75.5MB
+ afd871a21d45 Downloading 75.5MB
+ afd871a21d45 Downloading 75.5MB
  a09bb1026942 Extracting 1B
  a09bb1026942 Extracting 1B
  a09bb1026942 Extracting 1B
@@ -77,9 +83,9 @@
  a09bb1026942 Extracting 1B
  a09bb1026942 Extracting 1B
  a09bb1026942 Extracting 1B
- afd871a21d45 Downloading 113.8MB
- afd871a21d45 Downloading 113.8MB
- afd871a21d45 Downloading 113.8MB
+ afd871a21d45 Downloading 112.2MB
+ afd871a21d45 Downloading 112.2MB
+ afd871a21d45 Downloading 112.2MB
  a09bb1026942 Extracting 1B
  a09bb1026942 Extracting 1B
  a09bb1026942 Extracting 1B
@@ -98,6 +104,15 @@
  a09bb1026942 Extracting 1B
  a09bb1026942 Extracting 1B
  a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 1B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
+ a09bb1026942 Extracting 2B
  7022b54fb366 Extracting 1B
  7022b54fb366 Extracting 1B
  7022b54fb366 Extracting 1B
@@ -107,6 +122,16 @@
  7022b54fb366 Extracting 1B
  7022b54fb366 Extracting 1B
  7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 7022b54fb366 Extracting 1B
+ 4f4fb700ef54 Pull complete 0B
  4f4fb700ef54 Pull complete 0B
  7022b54fb366 Pull complete 0B
  7022b54fb366 Pull complete 0B
@@ -146,6 +171,7 @@
  afd871a21d45 Extracting 1B
  afd871a21d45 Extracting 1B
  afd871a21d45 Extracting 1B
+ afd871a21d45 Extracting 1B
  afd871a21d45 Extracting 2B
  afd871a21d45 Extracting 2B
  afd871a21d45 Extracting 2B
@@ -162,21 +188,55 @@
  afd871a21d45 Extracting 2B
  afd871a21d45 Extracting 2B
  afd871a21d45 Extracting 2B
- 69b9f43edad7 Pull complete 0B
- 69b9f43edad7 Pull complete 0B
- 0b5e721b7ccc Pull complete 0B
- 4f4fb700ef54 Pull complete 0B
- d23e53323be0 Pull complete 0B
- 69b9f43edad7 Pull complete 0B
- 4f4fb700ef54 Pull complete 0B
- 0b5e721b7ccc Pull complete 0B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 2B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ afd871a21d45 Extracting 3B
+ 69b9f43edad7 Extracting 1B
+ 69b9f43edad7 Extracting 1B
  afd871a21d45 Pull complete 0B
+ 69b9f43edad7 Extracting 1B
+ afd871a21d45 Pull complete 0B
+ afd871a21d45 Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
  0b5e721b7ccc Pull complete 0B
+ 69b9f43edad7 Pull complete 0B
  d23e53323be0 Pull complete 0B
- d23e53323be0 Pull complete 0B
+ 69b9f43edad7 Pull complete 0B
+ 0b5e721b7ccc Pull complete 0B
+ 69b9f43edad7 Pull complete 0B
  Image cockroachdb/cockroach:v23.1.30 Pulled 
- afd871a21d45 Pull complete 0B
- afd871a21d45 Pull complete 0B
+ d23e53323be0 Pull complete 0B
+ d23e53323be0 Pull complete 0B
+ 0b5e721b7ccc Pull complete 0B
  Image cockroachdb/cockroach:v23.1.30 Pulled 
  Image cockroachdb/cockroach:v23.1.30 Pulled 
  Network banking-crdb_crdb-net Creating 
@@ -187,53 +247,54 @@
  Volume banking-crdb_roach1-data Created 
  Volume banking-crdb_roach2-data Creating 
  Volume banking-crdb_roach2-data Created 
+ Container roach1 Creating 
  Container roach3 Creating 
  Container roach2 Creating 
- Container roach1 Creating 
- Container roach3 Created 
  Container roach2 Created 
  Container roach1 Created 
+ Container roach3 Created 
+ Container roach1 Starting 
  Container roach3 Starting 
  Container roach2 Starting 
- Container roach1 Starting 
  Container roach2 Started 
- Container roach3 Started 
  Container roach1 Started 
+ Container roach3 Started 
 Waiting 20s for nodes to start...
  Image haproxy:2.8 Pulling 
- 40748add9f4f Pulling fs layer 0B
  4f4fb700ef54 Pulling fs layer 0B
- b58dccb73344 Pulling fs layer 0B
- 20010c6ee442 Pulling fs layer 0B
  f36235b91cfd Pulling fs layer 0B
+ b58dccb73344 Pulling fs layer 0B
+ 40748add9f4f Pulling fs layer 0B
  ba5dc9efff65 Pulling fs layer 0B
+ 20010c6ee442 Pulling fs layer 0B
  4f4fb700ef54 Already exists 0B
- 40748add9f4f Downloading 3.146MB
- 40748add9f4f Download complete 0B
- b58dccb73344 Downloading 5.243MB
  20010c6ee442 Download complete 0B
  f36235b91cfd Download complete 0B
- 40748add9f4f Extracting 1B
- ba5dc9efff65 Download complete 0B
+ 40748add9f4f Downloading 7.34MB
  b58dccb73344 Download complete 0B
+ 40748add9f4f Download complete 0B
+ ba5dc9efff65 Download complete 0B
  40748add9f4f Extracting 1B
- 765b8496c72a Downloading 2.118MB
  cb7adf8f1dfe Download complete 0B
- 40748add9f4f Extracting 1B
  765b8496c72a Download complete 0B
+ 40748add9f4f Extracting 1B
+ 40748add9f4f Extracting 1B
+ 40748add9f4f Extracting 1B
+ 40748add9f4f Extracting 1B
  40748add9f4f Extracting 1B
  40748add9f4f Extracting 1B
  40748add9f4f Pull complete 0B
  ba5dc9efff65 Extracting 1B
  f36235b91cfd Pull complete 0B
+ b58dccb73344 Extracting 1B
  ba5dc9efff65 Pull complete 0B
- b58dccb73344 Pull complete 0B
  4f4fb700ef54 Pull complete 0B
  20010c6ee442 Pull complete 0B
+ b58dccb73344 Pull complete 0B
  Image haproxy:2.8 Pulled 
- Container roach3 Running 
- Container roach2 Running 
  Container roach1 Running 
+ Container roach2 Running 
+ Container roach3 Running 
  Container crdb-init Creating 
  Container crdb-init Created 
  Container haproxy Creating 
@@ -245,11 +306,11 @@ Waiting 20s for nodes to start...
  Container haproxy Starting 
  Container haproxy Started 
 NAME        IMAGE                            COMMAND                  SERVICE   CREATED          STATUS                              PORTS
-crdb-init   cockroachdb/cockroach:v23.1.30   "/bin/bash /init-clu…"   init      4 seconds ago    Exited (0) Less than a second ago   
-haproxy     haproxy:2.8                      "docker-entrypoint.s…"   haproxy   4 seconds ago    Up Less than a second               127.0.0.1:8404->8404/tcp, 127.0.0.1:26257->26257/tcp
-roach1      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach1    28 seconds ago   Up 27 seconds                       127.0.0.1:8081->8080/tcp, 127.0.0.1:26258->26257/tcp
-roach2      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach2    28 seconds ago   Up 27 seconds                       127.0.0.1:8082->8080/tcp, 127.0.0.1:26259->26257/tcp
-roach3      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach3    28 seconds ago   Up 27 seconds                       127.0.0.1:8083->8080/tcp, 127.0.0.1:26260->26257/tcp
+crdb-init   cockroachdb/cockroach:v23.1.30   "/bin/bash /init-clu…"   init      6 seconds ago    Exited (0) Less than a second ago   
+haproxy     haproxy:2.8                      "docker-entrypoint.s…"   haproxy   5 seconds ago    Up Less than a second               127.0.0.1:8404->8404/tcp, 127.0.0.1:26257->26257/tcp
+roach1      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach1    29 seconds ago   Up 28 seconds                       127.0.0.1:8081->8080/tcp, 127.0.0.1:26258->26257/tcp
+roach2      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach2    29 seconds ago   Up 28 seconds                       127.0.0.1:8082->8080/tcp, 127.0.0.1:26259->26257/tcp
+roach3      cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach3    29 seconds ago   Up 28 seconds                       127.0.0.1:8083->8080/tcp, 127.0.0.1:26260->26257/tcp
 
 If crdb-init shows Exited (0), run:  docker logs crdb-init   (expect 'Init complete.')
  Image banking-api:latest Building 
@@ -268,7 +329,7 @@ If crdb-init shows Exited (0), run:  docker logs crdb-init   (expect 'Init compl
 #4 DONE 0.0s
 
 #3 [internal] load metadata for docker.io/library/python:3.12-slim
-#3 DONE 0.8s
+#3 DONE 0.9s
 
 #5 [internal] load .dockerignore
 #5 transferring context: 97B done
@@ -281,128 +342,131 @@ If crdb-init shows Exited (0), run:  docker logs crdb-init   (expect 'Init compl
 #7 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
 #7 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
 #7 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.1s done
-#7 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0B / 12.12MB 0.2s
-#7 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.3s done
 #7 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.3s done
-#7 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.0s done
+#7 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0B / 1.29MB 0.2s
+#7 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.3s done
+#7 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#7 DONE 0.4s
+
+#7 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
 #7 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
-#7 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.2s done
-#7 DONE 0.5s
+#7 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.4s done
+#7 DONE 0.8s
 
 #7 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
 #7 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 done
-#7 DONE 0.5s
+#7 DONE 0.8s
 
 #8 [2/5] WORKDIR /service
-#8 DONE 0.0s
+#8 DONE 0.1s
 
 #9 [3/5] COPY requirements.txt .
 #9 DONE 0.0s
 
 #10 [4/5] RUN pip install --no-cache-dir -r requirements.txt
-#10 1.035 Collecting fastapi<1.0,>=0.110 (from -r requirements.txt (line 1))
-#10 1.082   Downloading fastapi-0.168.1-py3-none-any.whl.metadata (27 kB)
-#10 1.113 Collecting uvicorn<1.0,>=0.29 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
-#10 1.123   Downloading uvicorn-0.57.0-py3-none-any.whl.metadata (6.8 kB)
-#10 1.215 Collecting pydantic<3.0,>=2.6 (from -r requirements.txt (line 3))
-#10 1.224   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
-#10 1.253 Collecting psycopg<3.3,>=3.1.18 (from psycopg[binary]<3.3,>=3.1.18->-r requirements.txt (line 4))
-#10 1.262   Downloading psycopg-3.2.13-py3-none-any.whl.metadata (4.5 kB)
-#10 1.278 Collecting psycopg-pool<3.3,>=3.2 (from -r requirements.txt (line 5))
-#10 1.288   Downloading psycopg_pool-3.2.8-py3-none-any.whl.metadata (2.7 kB)
-#10 1.310 Collecting starlette>=1.6.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
-#10 1.319   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
-#10 1.335 Collecting anyio>=4.1.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
-#10 1.345   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
-#10 1.370 Collecting typing-extensions>=4.13.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
-#10 1.379   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
-#10 1.390 Collecting typing-inspection>=0.4.2 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
-#10 1.399   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
-#10 1.409 Collecting annotated-doc>=0.0.2 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
-#10 1.422   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
-#10 1.438 Collecting opentelemetry-api>=1.44.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
-#10 1.449   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
-#10 1.465 Collecting click>=7.0 (from uvicorn<1.0,>=0.29->uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
-#10 1.475   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
-#10 1.486 Collecting h11>=0.8 (from uvicorn<1.0,>=0.29->uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
-#10 1.495   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
-#10 1.507 Collecting annotated-types>=0.6.0 (from pydantic<3.0,>=2.6->-r requirements.txt (line 3))
-#10 1.517   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
-#10 1.946 Collecting pydantic-core==2.50.5 (from pydantic<3.0,>=2.6->-r requirements.txt (line 3))
-#10 1.956   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
-#10 2.053 Collecting psycopg-binary==3.2.13 (from psycopg[binary]<3.3,>=3.1.18->-r requirements.txt (line 4))
-#10 2.063   Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.9 kB)
-#10 2.090 Collecting httptools>=0.8.0 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
-#10 2.099   Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
-#10 2.113 Collecting python-dotenv>=0.13 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
-#10 2.122   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
-#10 2.148 Collecting pyyaml>=5.1 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
-#10 2.157   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
-#10 2.184 Collecting uvloop>=0.15.1 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
-#10 2.194   Downloading uvloop-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (4.9 kB)
-#10 2.238 Collecting watchfiles>=0.20 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
-#10 2.248   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
-#10 2.321 Collecting websockets>=13.0 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
-#10 2.329   Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
-#10 2.344 Collecting idna>=2.8 (from anyio>=4.1.0->fastapi<1.0,>=0.110->-r requirements.txt (line 1))
-#10 2.353   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
-#10 2.386 Downloading fastapi-0.168.1-py3-none-any.whl (164 kB)
-#10 2.396 Downloading uvicorn-0.57.0-py3-none-any.whl (89 kB)
-#10 2.406 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
-#10 2.423 Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
-#10 2.436    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 191.4 MB/s eta 0:00:00
-#10 2.445 Downloading psycopg-3.2.13-py3-none-any.whl (206 kB)
-#10 2.456 Downloading psycopg_pool-3.2.8-py3-none-any.whl (38 kB)
-#10 2.465 Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
-#10 2.482    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 273.0 MB/s eta 0:00:00
-#10 2.491 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
-#10 2.501 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
-#10 2.510 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
-#10 2.520 Downloading click-8.5.1-py3-none-any.whl (126 kB)
-#10 2.529 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
-#10 2.537 Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (552 kB)
-#10 2.540    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 552.8/552.8 kB 587.9 MB/s eta 0:00:00
-#10 2.549 Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
-#10 2.558 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
-#10 2.567 Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
-#10 2.570    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 575.4 MB/s eta 0:00:00
-#10 2.579 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
-#10 2.588 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
-#10 2.597 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
-#10 2.606 Downloading uvloop-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.5 MB)
-#10 2.617    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 461.4 MB/s eta 0:00:00
-#10 2.627 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
-#10 2.636 Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
-#10 2.646 Downloading idna-3.22-py3-none-any.whl (70 kB)
-#10 2.694 Installing collected packages: websockets, uvloop, typing-extensions, pyyaml, python-dotenv, psycopg-binary, idna, httptools, h11, click, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic-core, psycopg-pool, psycopg, opentelemetry-api, anyio, watchfiles, starlette, pydantic, fastapi
-#10 3.733 Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.168.1 h11-0.16.0 httptools-0.9.0 idna-3.22 opentelemetry-api-1.46.1 psycopg-3.2.13 psycopg-binary-3.2.13 psycopg-pool-3.2.8 pydantic-2.14.4 pydantic-core-2.50.5 python-dotenv-1.2.4 pyyaml-6.0.4 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.57.0 uvloop-0.24.0 watchfiles-1.3.0 websockets-17.4
-#10 3.733 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
-#10 3.814 
-#10 3.814 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
-#10 3.814 [notice] To update, run: pip install --upgrade pip
-#10 DONE 3.9s
+#10 1.481 Collecting fastapi<1.0,>=0.110 (from -r requirements.txt (line 1))
+#10 1.513   Downloading fastapi-0.168.1-py3-none-any.whl.metadata (27 kB)
+#10 1.557 Collecting uvicorn<1.0,>=0.29 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 1.564   Downloading uvicorn-0.58.0-py3-none-any.whl.metadata (6.8 kB)
+#10 1.692 Collecting pydantic<3.0,>=2.6 (from -r requirements.txt (line 3))
+#10 1.700   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#10 1.733 Collecting psycopg<3.3,>=3.1.18 (from psycopg[binary]<3.3,>=3.1.18->-r requirements.txt (line 4))
+#10 1.740   Downloading psycopg-3.2.13-py3-none-any.whl.metadata (4.5 kB)
+#10 1.760 Collecting psycopg-pool<3.3,>=3.2 (from -r requirements.txt (line 5))
+#10 1.767   Downloading psycopg_pool-3.2.8-py3-none-any.whl.metadata (2.7 kB)
+#10 1.798 Collecting starlette>=1.6.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.805   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#10 1.827 Collecting anyio>=4.1.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.834   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#10 1.873 Collecting typing-extensions>=4.13.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.880   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#10 1.891 Collecting typing-inspection>=0.4.2 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.898   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#10 1.908 Collecting annotated-doc>=0.0.2 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.915   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#10 1.937 Collecting opentelemetry-api>=1.44.0 (from fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 1.944   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+#10 1.967 Collecting click>=7.0 (from uvicorn<1.0,>=0.29->uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 1.974   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 1.986 Collecting h11>=0.8 (from uvicorn<1.0,>=0.29->uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 1.994   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#10 2.006 Collecting annotated-types>=0.6.0 (from pydantic<3.0,>=2.6->-r requirements.txt (line 3))
+#10 2.013   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#10 2.680 Collecting pydantic-core==2.50.5 (from pydantic<3.0,>=2.6->-r requirements.txt (line 3))
+#10 2.688   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#10 2.850 Collecting psycopg-binary==3.2.13 (from psycopg[binary]<3.3,>=3.1.18->-r requirements.txt (line 4))
+#10 2.859   Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.9 kB)
+#10 2.895 Collecting httptools>=0.8.0 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.902   Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#10 2.919 Collecting python-dotenv>=0.13 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.927   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#10 2.984 Collecting pyyaml>=5.1 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 2.991   Downloading pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#10 3.034 Collecting uvloop>=0.15.1 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 3.041   Downloading uvloop-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (4.9 kB)
+#10 3.112 Collecting watchfiles>=0.20 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 3.120   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#10 3.236 Collecting websockets>=13.0 (from uvicorn[standard]<1.0,>=0.29->-r requirements.txt (line 2))
+#10 3.244   Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#10 3.267 Collecting idna>=2.8 (from anyio>=4.1.0->fastapi<1.0,>=0.110->-r requirements.txt (line 1))
+#10 3.274   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+#10 3.322 Downloading fastapi-0.168.1-py3-none-any.whl (164 kB)
+#10 3.330 Downloading uvicorn-0.58.0-py3-none-any.whl (89 kB)
+#10 3.337 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#10 3.350 Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#10 3.360    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 280.1 MB/s eta 0:00:00
+#10 3.368 Downloading psycopg-3.2.13-py3-none-any.whl (206 kB)
+#10 3.375 Downloading psycopg_pool-3.2.8-py3-none-any.whl (38 kB)
+#10 3.390 Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+#10 3.400    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 600.5 MB/s eta 0:00:00
+#10 3.407 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#10 3.414 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#10 3.421 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#10 3.429 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 3.436 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#10 3.444 Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (552 kB)
+#10 3.447    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 552.8/552.8 kB 536.3 MB/s eta 0:00:00
+#10 3.454 Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+#10 3.462 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#10 3.470 Downloading pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (848 kB)
+#10 3.474    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 848.8/848.8 kB 528.6 MB/s eta 0:00:00
+#10 3.482 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#10 3.490 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#10 3.498 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#10 3.509 Downloading uvloop-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.5 MB)
+#10 3.521    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 576.2 MB/s eta 0:00:00
+#10 3.530 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#10 3.538 Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#10 3.546 Downloading idna-3.22-py3-none-any.whl (70 kB)
+#10 3.620 Installing collected packages: websockets, uvloop, typing-extensions, pyyaml, python-dotenv, psycopg-binary, idna, httptools, h11, click, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic-core, psycopg-pool, psycopg, opentelemetry-api, anyio, watchfiles, starlette, pydantic, fastapi
+#10 5.105 Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.168.1 h11-0.16.0 httptools-0.9.0 idna-3.22 opentelemetry-api-1.46.1 psycopg-3.2.13 psycopg-binary-3.2.13 psycopg-pool-3.2.8 pydantic-2.14.4 pydantic-core-2.50.5 python-dotenv-1.2.4 pyyaml-6.0.5 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.58.0 uvloop-0.24.0 watchfiles-1.3.0 websockets-17.4
+#10 5.106 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 5.201 
+#10 5.201 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#10 5.201 [notice] To update, run: pip install --upgrade pip
+#10 DONE 5.4s
 
 #11 [5/5] COPY app ./app
 #11 DONE 0.0s
 
 #12 exporting to image
 #12 exporting layers
-#12 exporting layers 1.6s done
-#12 exporting manifest sha256:7ff54ef3f191b809a102ae73a56bd67e94948f15139d286751b5699993b59125 done
-#12 exporting config sha256:c5b6b82ee895a7729626b9a919958344384493aee952b4ca4cc1d0f4f5686af7 done
-#12 exporting attestation manifest sha256:ccce66f130aa6b2e999f00be9951e65c569a125eda1fde0674849355ab3fc325 done
-#12 exporting manifest list sha256:774aab3ebbb0bec6097088441fdb263ac9138eeed3bc9d83ebf2293ee15f53fb done
+#12 exporting layers 2.2s done
+#12 exporting manifest sha256:d8b7111423faf3526fcaa94befa50abd13165cc13d7163d4b575e654e76c240e done
+#12 exporting config sha256:e676b5be7c7aef8b7977da93d22128b59b7a2e395fbe57895e4c910c47afb5d7 done
+#12 exporting attestation manifest sha256:aee68b6acdb05715de483bbbeaa16b51c7be9ffb556867f297dbdb60edf67c36 done
+#12 exporting manifest list sha256:8647a334f2117cc3cde4d369fcb1c6a3f9d65042930c18c5d86b80fb4f075282 done
 #12 naming to docker.io/library/banking-api:latest done
 #12 unpacking to docker.io/library/banking-api:latest
-#12 unpacking to docker.io/library/banking-api:latest 0.3s done
-#12 DONE 1.9s
+#12 unpacking to docker.io/library/banking-api:latest 0.4s done
+#12 DONE 2.6s
 
 #13 resolving provenance for metadata file
 #13 DONE 0.0s
  Image banking-api:latest Built 
  Container roach3 Running 
- Container roach1 Running 
  Container roach2 Running 
+ Container roach1 Running 
  Container haproxy Running 
  Container banking-api Creating 
  Container banking-api Created 
@@ -415,9 +479,9 @@ If crdb-init shows Exited (0), run:  docker logs crdb-init   (expect 'Init compl
 {"status":"ok","gateway_node":1,"server_version":"CockroachDB CCL v23.1.30 (x86_64-pc-linux-gnu, built 2024/12/09 17:37:15, go1.19.13)","attempts":1}===== verify-cluster script =====
 === 1. Node status (expect 3 nodes, is_live = true) ===
 id	address	sql_address	build	started_at	updated_at	locality	is_available	is_live	replicas_leaders	replicas_leaseholders	ranges	ranges_unavailable	ranges_underreplicated
-1	roach1:26257	roach1:26257	v23.1.30	2026-12-14 22:45:44.095484 +0000 UTC	2026-12-14 22:46:02.100665 +0000 UTC		true	true	42	42	73	0	33
-2	roach3:26257	roach3:26257	v23.1.30	2026-12-14 22:45:45.102014 +0000 UTC	2026-12-14 22:46:03.104778 +0000 UTC		true	true	2	2	42	0	0
-3	roach2:26257	roach2:26257	v23.1.30	2026-12-14 22:45:45.110644 +0000 UTC	2026-12-14 22:46:03.135248 +0000 UTC		true	true	5	5	41	0	0
+1	roach1:26257	roach1:26257	v23.1.30	2026-12-16 15:37:26.554501 +0000 UTC	2026-12-16 15:37:44.565581 +0000 UTC		true	true	40	40	73	0	27
+2	roach2:26257	roach2:26257	v23.1.30	2026-12-16 15:37:27.046978 +0000 UTC	2026-12-16 15:37:45.052223 +0000 UTC		true	true	2	2	40	0	0
+3	roach3:26257	roach3:26257	v23.1.30	2026-12-16 15:37:27.047073 +0000 UTC	2026-12-16 15:37:45.613557 +0000 UTC		true	true	5	5	40	0	0
 
 === 2. Replication factor ===
 target	raw_config_sql
@@ -431,7 +495,7 @@ RANGE default	"ALTER RANGE default CONFIGURE ZONE USING
 
 === 3. Replicas and leaseholders for the accounts table ===
 start_key	end_key	index_name	range_id	range_size_mb	lease_holder	lease_holder_locality	replicas	replica_localities	voting_replicas	non_voting_replicas
-NULL			84	0	3		{1,2,3}	"{"""","""",""""}"	{1,3,2}	{}
+NULL			72	0	1		{1,2,3}	"{"""","""",""""}"	{1,2,3}	{}
 	NULL	idx_accounts_status_currency	64	0	1		{1,2,3}	"{"""","""",""""}"	{1,3,2}	{}
 NOTICE: attention! the pre-23.1 behavior of SHOW RANGES and crdb_internal.ranges{,_no_leases} is deprecated!
 HINT: Consider enabling the new functionality by setting 'sql.show_ranges_deprecated_behavior.enabled' to 'false'.
@@ -441,11 +505,11 @@ HINT: Consider enabling the new functionality by setting 'sql.show_ranges_deprec
 The new SHOW RANGES statement has more options. Refer to the online documentation or execute 'SHOW RANGES ??' for details.
 
 === 4. Under-replicated ranges (expect 0) ===
-under_replicated
-25
 NOTICE: attention! the pre-23.1 behavior of SHOW RANGES and crdb_internal.ranges{,_no_leases} is deprecated!
 HINT: Consider enabling the new functionality by setting 'sql.show_ranges_deprecated_behavior.enabled' to 'false'.
 The new SHOW RANGES statement has more options. Refer to the online documentation or execute 'SHOW RANGES ??' for details.
+under_replicated
+26
 
 === 5. Replication test: write on roach1, read on roach2 and roach3 ===
 INSERT 0 1
@@ -480,7 +544,7 @@ tests/test_validation.py ..............                                  [100%]
     from starlette.testclient import TestClient as TestClient  # noqa
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-======================== 69 passed, 1 warning in 5.89s =========================
+======================== 69 passed, 1 warning in 7.82s =========================
 ===== idempotent client =====
 send 1: HTTP 201 replayed=False attempts=1
 send 2: HTTP 201 replayed=True attempts=1
@@ -491,20 +555,20 @@ distinct transfers created: 1 | replays: 4
 balance A=90.00 (expected 90.00)  balance B=10.00 (expected 10.00)
 RESULT: PASS - no duplicate money movement
 ===== concurrency tests =====
-[PASS] parallel_insertions (0.88s)
+[PASS] parallel_insertions (1.3s)
        320 inserts, 320 unique ids, table grew by 320 (expected 320)
-[PASS] overdraft_race (0.29s)
+[PASS] overdraft_race (0.37s)
        status codes {422: 30, 201: 10}; src=0.00 dst=100.00; attempts {'1': 10, '?': 30}
-[PASS] opposite_transfers_deadlock (1.44s)
-       status codes {201: 100}; A=4800.00 (expected 4800.00), total=10000.00; attempts {'1': 95, '2': 5}
-[PASS] same_idempotency_key_race (0.12s)
+[PASS] opposite_transfers_deadlock (2.01s)
+       status codes {201: 100}; A=4800.00 (expected 4800.00), total=10000.00; attempts {'1': 96, '2': 4}
+[PASS] same_idempotency_key_race (0.18s)
        status codes {201: 20}; distinct transfers 1; replays 19/19; src=75.00
-[PASS] same_key_different_body (0.04s)
+[PASS] same_key_different_body (0.05s)
        first=201 second=409 src=90.00
-[PASS] many_to_many_conservation (4.08s)
-       status codes {201: 600}; sum=25000.00 (expected 25000); min=121.00; requests that needed a retry: 5; attempts {'1': 595, '2': 4, '3': 1}
+[PASS] many_to_many_conservation (5.89s)
+       status codes {201: 600}; sum=25000.00 (expected 25000); min=132.00; requests that needed a retry: 9; attempts {'1': 591, '2': 7, '4': 2}
 
-6/6 scenarios passed. Saved /home/runner/work/distributed-banking-cockroachdb/distributed-banking-cockroachdb/loadtest/results/concurrency-20261214-224619.json
+6/6 scenarios passed. Saved /home/runner/work/distributed-banking-cockroachdb/distributed-banking-cockroachdb/loadtest/results/concurrency-20261216-153808.json
 ===== purge expired keys =====
 cleared 1 expired replies
 ===== leaseholder failover =====
@@ -519,45 +583,45 @@ roach1
 Starting roach1 again.
 roach1
 setup done: 20 accounts, total balance before = 63400.50
-[  5s] gateway_node=1 ok_so_far=727
-[ 10s] gateway_node=2 ok_so_far=1454
-[ 15s] gateway_node=1 ok_so_far=2184
-[ 20s] gateway_node=3 ok_so_far=2908
-[ 25s] gateway_node=2 ok_so_far=3463
-[ 30s] gateway_node=3 ok_so_far=4089
-[ 35s] gateway_node=2 ok_so_far=4788
-[ 40s] gateway_node=3 ok_so_far=5648
-[ 45s] gateway_node=2 ok_so_far=6506
-[ 50s] gateway_node=2 ok_so_far=7401
-[ 55s] gateway_node=3 ok_so_far=8213
-[ 60s] gateway_node=3 ok_so_far=9014
-[ 65s] gateway_node=3 ok_so_far=9877
-[ 70s] gateway_node=3 ok_so_far=10672
-[ 75s] gateway_node=3 ok_so_far=11383
-[ 80s] gateway_node=3 ok_so_far=12092
-[ 85s] gateway_node=3 ok_so_far=12852
-[ 90s] gateway_node=2 ok_so_far=13564
-[ 95s] gateway_node=2 ok_so_far=14264
-[100s] gateway_node=2 ok_so_far=14981
+[  5s] gateway_node=1 ok_so_far=509
+[ 10s] gateway_node=2 ok_so_far=949
+[ 15s] gateway_node=2 ok_so_far=1338
+[ 20s] gateway_node=3 ok_so_far=1694
+[ 25s] gateway_node=2 ok_so_far=2015
+[ 30s] gateway_node=2 ok_so_far=2448
+[ 35s] gateway_node=2 ok_so_far=3013
+[ 40s] gateway_node=2 ok_so_far=3648
+[ 45s] gateway_node=3 ok_so_far=4286
+[ 50s] gateway_node=2 ok_so_far=4914
+[ 55s] gateway_node=3 ok_so_far=5568
+[ 60s] gateway_node=2 ok_so_far=6151
+[ 65s] gateway_node=2 ok_so_far=6749
+[ 70s] gateway_node=2 ok_so_far=7278
+[ 75s] gateway_node=2 ok_so_far=7878
+[ 80s] gateway_node=2 ok_so_far=8385
+[ 85s] gateway_node=2 ok_so_far=8799
+[ 90s] gateway_node=2 ok_so_far=9224
+[ 95s] gateway_node=2 ok_so_far=9659
+[100s] gateway_node=2 ok_so_far=10155
 
 === outcome of every logical transfer (one per idempotency key) ===
-  ok                                   14981
+  ok                                   10155
 seconds with zero successful transfers: 0 of 100
 longest pause: 0 s
 
 === consistency audit ===
 total balance conserved : True (63400.50 -> 63400.50)
 debits == credits       : True
-min account balance >= 0: True (320.00)
-transfers committed (14981) within [14981, 14981]: True
+min account balance >= 0: True (231.00)
+transfers committed (10155) within [10155, 10155]: True
 RESULT: PASS
-NAME          IMAGE                            COMMAND                  SERVICE   CREATED         STATUS                          PORTS
-banking-api   banking-api:latest               "uvicorn app.main:ap…"   api       2 minutes ago   Up About a minute               127.0.0.1:8000->8000/tcp
-crdb-init     cockroachdb/cockroach:v23.1.30   "/bin/bash /init-clu…"   init      2 minutes ago   Exited (0) About a minute ago   
-haproxy       haproxy:2.8                      "docker-entrypoint.s…"   haproxy   2 minutes ago   Up 2 minutes                    127.0.0.1:8404->8404/tcp, 127.0.0.1:26257->26257/tcp
-roach1        cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach1    2 minutes ago   Up 47 seconds                   127.0.0.1:8081->8080/tcp, 127.0.0.1:26258->26257/tcp
-roach2        cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach2    2 minutes ago   Up 2 minutes                    127.0.0.1:8082->8080/tcp, 127.0.0.1:26259->26257/tcp
-roach3        cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach3    2 minutes ago   Up 2 minutes                    127.0.0.1:8083->8080/tcp, 127.0.0.1:26260->26257/tcp
+NAME          IMAGE                            COMMAND                  SERVICE   CREATED         STATUS                     PORTS
+banking-api   banking-api:latest               "uvicorn app.main:ap…"   api       2 minutes ago   Up 2 minutes               127.0.0.1:8000->8000/tcp
+crdb-init     cockroachdb/cockroach:v23.1.30   "/bin/bash /init-clu…"   init      2 minutes ago   Exited (0) 2 minutes ago   
+haproxy       haproxy:2.8                      "docker-entrypoint.s…"   haproxy   2 minutes ago   Up 2 minutes               127.0.0.1:8404->8404/tcp, 127.0.0.1:26257->26257/tcp
+roach1        cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach1    2 minutes ago   Up 42 seconds              127.0.0.1:8081->8080/tcp, 127.0.0.1:26258->26257/tcp
+roach2        cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach2    2 minutes ago   Up 2 minutes               127.0.0.1:8082->8080/tcp, 127.0.0.1:26259->26257/tcp
+roach3        cockroachdb/cockroach:v23.1.30   "/cockroach/cockroac…"   roach3    2 minutes ago   Up 2 minutes               127.0.0.1:8083->8080/tcp, 127.0.0.1:26260->26257/tcp
 --- crdb-init ---
 Cluster initialized.
 Applying Person 1 schema (stripping UTF-8 BOM if present)...
@@ -583,12 +647,12 @@ CREATE DATABASE
 SET
 NOTICE: relation "accounts" already exists, skipping
 CREATE TABLE
+CREATE TABLE
 NOTICE: relation "idempotency_keys" already exists, skipping
-CREATE TABLE
-CREATE TABLE
 NOTICE: relation "transfers" already exists, skipping
 CREATE TABLE
 NOTICE: relation "ledger_entries" already exists, skipping
+CREATE TABLE
 CREATE INDEX
 CREATE INDEX
 CREATE INDEX
@@ -602,127 +666,127 @@ Init complete.
 --- haproxy ---
 [NOTICE]   (1) : New worker (8) forked
 [NOTICE]   (1) : Loading success.
-[WARNING]  (8) : Server cockroach_sql/roach1 is DOWN, reason: Layer4 timeout, check duration: 2001ms. 2 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server cockroach_sql/roach1 is DOWN, reason: Layer7 wrong status, code: 503, info: "Service Unavailable", check duration: 4ms. 2 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
 [WARNING]  (8) : Server cockroach_sql/roach1 is UP, reason: Layer7 check passed, code: 200, check duration: 0ms. 3 active and 0 backup servers online. 0 sessions requeued, 0 total in queue.
 --- banking-api ---
-INFO:     172.18.0.1:44866 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44830 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44894 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44870 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44830 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44844 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44866 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44870 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44886 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44894 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44844 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44886 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44870 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44844 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44894 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44886 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44870 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44860 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44886 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44844 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44860 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44870 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44886 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44844 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44818 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44870 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44844 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44860 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44894 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44886 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44818 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44844 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44866 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44870 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44894 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44886 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44830 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:44860 - "POST /transfers HTTP/1.1" 201 Created
-INFO:     172.18.0.1:33574 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /audit/totals HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/f40e60e4-f8e1-45c7-ae6f-bc5a2c92db57 HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/35f3a63f-ef77-411c-8d6a-d90cdb9e850a HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/18f3e9c1-47b7-4924-bddc-ccf4cc47a5e0 HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/c64f3422-d106-4948-b18f-5aa6365f44d0 HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/6fba2a60-23c2-4870-9955-5303d92798b7 HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/c03cece9-4389-4be7-93b3-2975952d5b7e HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/577d160f-3403-4b41-8e98-9be3d95057dc HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/b2da3b74-55a5-41f0-b3ab-4563f876a762 HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/1f522a1e-b16a-49ee-966a-cbeed0297b09 HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/7d3b0be2-cb41-407f-a2a7-590ea186500f HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/7d3d3aa4-5a44-4066-8d85-a84c9ea386ba HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/56170818-19c1-40fc-81bd-0ed4a493791a HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/b6d5a325-1438-45b2-a8f9-c53b76677717 HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/6d3ca04a-27ec-4932-9adb-18834b1a9bef HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/42a612f6-1332-41c3-b1b5-5a6a51526a7b HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/a41e0946-82c8-464d-8ac8-73e198d2983e HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/09ba11f9-ce0b-44b1-a3ec-4861f92d21fa HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/16fb35e3-8600-42a2-aca6-f108dd1ec403 HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/9ff3c9ae-4a50-49c4-89e9-38b04b8a5363 HTTP/1.1" 200 OK
-INFO:     172.18.0.1:33574 - "GET /accounts/3377374d-f0cb-407a-ad8a-b39533e536c2 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:58814 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58806 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58838 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58850 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58822 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58800 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58810 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58850 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58834 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58806 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58838 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58800 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58822 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58806 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58810 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58814 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58850 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58822 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58806 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58810 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58834 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58838 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58822 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58814 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58806 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58834 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58850 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58810 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58800 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58822 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58850 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58838 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58814 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58800 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58822 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58806 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58834 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:58810 - "POST /transfers HTTP/1.1" 201 Created
+INFO:     172.18.0.1:51376 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /audit/totals HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/997074ac-e7e1-451b-8b5f-27c0241994af HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/b6d70608-c459-4d6c-b18d-174a942d2cc1 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/509ebca3-cda9-4c4d-9d69-7b4cbb403615 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/ee5efe20-3a35-4835-be67-0b530a954d36 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/cee7a6e4-da41-4fc2-97f5-f0b3164ca077 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/8a57c9aa-3d0e-4aad-a741-c08e4146ca32 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/15de414f-39d2-44e7-b781-b3e8383b66ab HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/57355701-cd49-4a94-9ed7-dd18f0caedf3 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/00192ebe-3e79-479a-841a-82fcaadc7ab4 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/54fc5d6a-c36f-4a53-8cba-af6608de9c2c HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/fbcaf971-1617-4ac5-add0-faf0628b9f65 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/a38218ef-b99c-4bdb-9a4c-6f9fe2c6150a HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/c6e5009a-a1f2-40b6-9a18-15f92f908239 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/cea21132-0360-47ab-bebd-efd41d0e0d86 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/0d66e3d5-b8cd-4c32-8455-67e9cf76e35b HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/d4f0106e-5641-4d59-8b23-4454ef39fd07 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/da33bdba-de7a-4b92-bd40-ceeae7802aa7 HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/0c02df9f-4fe7-4e23-8781-d4ec341608df HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/699f1fda-6390-404a-acd8-55c33d1f98ac HTTP/1.1" 200 OK
+INFO:     172.18.0.1:51376 - "GET /accounts/260e8cd9-f974-4b3d-b413-9cc308a34eb0 HTTP/1.1" 200 OK
 --- roach1 ---
-I261214 22:47:57.364649 1029 kv/kvserver/closedts/sidetransport/sender.go:798  [T1,n4,ctstream=1] 1911  side-transport failed to connect to n1: unable to dial n1: breaker open
-I261214 22:47:57.369759 38720 13@kv/kvserver/replica_raftstorage.go:475  [T1,n4,s4,r45/4:{-}] 1912  applying INITIAL snapshot b29cae06 from (n3,s3):3 at applied index 252
-I261214 22:47:57.371862 38720 3@pebble/event.go:697  [n4,s4,pebble] 1913  [JOB 406] ingesting: sstable created 000577
-I261214 22:47:57.371927 38720 3@pebble/event.go:697  [n4,s4,pebble] 1914  [JOB 406] ingesting: sstable created 000582
-I261214 22:47:57.371949 38720 3@pebble/event.go:697  [n4,s4,pebble] 1915  [JOB 406] ingesting: sstable created 000578
-I261214 22:47:57.371966 38720 3@pebble/event.go:697  [n4,s4,pebble] 1916  [JOB 406] ingesting: sstable created 000579
-I261214 22:47:57.371981 38720 3@pebble/event.go:697  [n4,s4,pebble] 1917  [JOB 406] ingesting: sstable created 000580
-I261214 22:47:57.372017 38720 3@pebble/event.go:697  [n4,s4,pebble] 1918  [JOB 406] ingesting: sstable created 000581
-I261214 22:47:57.372097 38720 3@pebble/event.go:717  [n4,s4,pebble] 1919  [JOB 407] WAL created 000583 (recycled 000562)
-I261214 22:47:57.372178 38720 3@pebble/event.go:717  [n4,s4,pebble] 1920  [JOB 408] WAL created 000584 (recycled 000563)
-I261214 22:47:57.372264 38720 3@pebble/event.go:705  [n4,s4,pebble] 1921  [JOB 406] ingested as flushable 000577 (1.5 K), 000582 (1.1 K), 000578 (1.8 K), 000579 (1.2 K), 000580 (1.1 K), 000581 (31 K)
-I261214 22:47:57.372782 38720 kv/kvserver/replica_raftstorage.go:486  [T1,n4,s4,r45/4:/Table/4{3-4}] 1922  applied INITIAL snapshot b29cae06 from (n3,s3):3 at applied index 252 (total=1ms data=143 KiB ingestion=6@1ms)
-I261214 22:47:57.372969 38826 3@pebble/event.go:677  [n4,s4,pebble] 1923  [JOB 409] flushing 1 memtable to L0
-I261214 22:47:57.373119 38826 3@pebble/event.go:697  [n4,s4,pebble] 1924  [JOB 409] flushing: sstable created 000585
-I261214 22:47:57.375159 38826 3@pebble/event.go:681  [n4,s4,pebble] 1925  [JOB 409] flushed 1 memtable to L0 [000585] (54 K), in 0.0s (0.0s total), output rate 26 M/s
-I261214 22:47:57.375318 38829 3@pebble/event.go:677  [n4,s4,pebble] 1926  [JOB 410] flushing 6 ingested tables
-I261214 22:47:57.377772 38829 3@pebble/event.go:681  [n4,s4,pebble] 1927  [JOB 410] flushed 6 ingested flushables L0:000577 (1.5 K) + L0:000582 (1.1 K) + L0:000578 (1.8 K) + L0:000579 (1.2 K) + L0:000580 (1.1 K) + L0:000581 (31 K) in 0.0s (0.0s total), output rate 141 M/s
-I261214 22:47:57.404190 38484 3@pebble/event.go:697  [n4,s4,pebble] 1928  [JOB 397] compacting: sstable created 000586
-I261214 22:47:57.468502 38484 3@pebble/event.go:669  [n4,s4,pebble] 1929  [JOB 397] compacted(default) L0 [000564] (491 K) + L6 [000552 000553 000554 000555 000550 000551] (16 M) -> L6 [000565 000575 000576 000586] (16 M), in 0.3s (0.3s total), output rate 59 M/s
-I261214 22:47:57.473168 38949 3@pebble/event.go:665  [n4,s4,pebble] 1930  [JOB 412] compacting(default) L0 [000556 000561 000557 000558 000559 000560 000574 000566 000571 000567 000568 000569 000570 000585 000577 000582 000578 000579 000580 000581] (125 K) + L6 [000565 000575 000576 000586] (16 M)
-I261214 22:47:57.473730 38948 3@pebble/event.go:701  [n4,s4,pebble] 1931  [JOB 397] sstable deleted 000550
-I261214 22:47:57.473977 38948 3@pebble/event.go:701  [n4,s4,pebble] 1932  [JOB 397] sstable deleted 000551
-I261214 22:47:57.474057 38948 3@pebble/event.go:701  [n4,s4,pebble] 1933  [JOB 397] sstable deleted 000552
-I261214 22:47:57.474094 38948 3@pebble/event.go:701  [n4,s4,pebble] 1934  [JOB 397] sstable deleted 000553
-I261214 22:47:57.474121 38948 3@pebble/event.go:701  [n4,s4,pebble] 1935  [JOB 397] sstable deleted 000554
-I261214 22:47:57.474139 38948 3@pebble/event.go:701  [n4,s4,pebble] 1936  [JOB 397] sstable deleted 000555
-I261214 22:47:57.474155 38948 3@pebble/event.go:701  [n4,s4,pebble] 1937  [JOB 397] sstable deleted 000564
-I261214 22:47:57.474208 38949 3@pebble/event.go:697  [n4,s4,pebble] 1938  [JOB 412] compacting: sstable created 000587
-I261214 22:47:57.523864 38949 3@pebble/event.go:697  [n4,s4,pebble] 1939  [JOB 412] compacting: sstable created 000588
-I261214 22:47:57.606513 38949 3@pebble/event.go:697  [n4,s4,pebble] 1940  [JOB 412] compacting: sstable created 000589
-I261214 22:47:57.654444 38949 3@pebble/event.go:697  [n4,s4,pebble] 1941  [JOB 412] compacting: sstable created 000590
-I261214 22:47:57.703641 38949 3@pebble/event.go:669  [n4,s4,pebble] 1942  [JOB 412] compacted(default) L0 [000556 000561 000557 000558 000559 000560 000574 000566 000571 000567 000568 000569 000570 000585 000577 000582 000578 000579 000580 000581] (125 K) + L6 [000565 000575 000576 000586] (16 M) -> L6 [000587 000588 000589 000590] (16 M), in 0.2s (0.2s total), output rate 70 M/s
-I261214 22:47:57.705674 39219 3@pebble/event.go:701  [n4,s4,pebble] 1943  [JOB 412] sstable deleted 000556
-I261214 22:47:57.705731 39219 3@pebble/event.go:701  [n4,s4,pebble] 1944  [JOB 412] sstable deleted 000557
-I261214 22:47:57.705769 39219 3@pebble/event.go:701  [n4,s4,pebble] 1945  [JOB 412] sstable deleted 000558
-I261214 22:47:57.705778 39219 3@pebble/event.go:701  [n4,s4,pebble] 1946  [JOB 412] sstable deleted 000559
-I261214 22:47:57.705787 39219 3@pebble/event.go:701  [n4,s4,pebble] 1947  [JOB 412] sstable deleted 000560
-I261214 22:47:57.705796 39219 3@pebble/event.go:701  [n4,s4,pebble] 1948  [JOB 412] sstable deleted 000561
-I261214 22:47:57.705806 39219 3@pebble/event.go:701  [n4,s4,pebble] 1949  [JOB 412] sstable deleted 000565
-I261214 22:47:57.705817 39219 3@pebble/event.go:701  [n4,s4,pebble] 1950  [JOB 412] sstable deleted 000566
-I261214 22:47:57.705825 39219 3@pebble/event.go:701  [n4,s4,pebble] 1951  [JOB 412] sstable deleted 000567
-I261214 22:47:57.705832 39219 3@pebble/event.go:701  [n4,s4,pebble] 1952  [JOB 412] sstable deleted 000568
-I261214 22:47:57.705842 39219 3@pebble/event.go:701  [n4,s4,pebble] 1953  [JOB 412] sstable deleted 000569
-I261214 22:47:57.705852 39219 3@pebble/event.go:701  [n4,s4,pebble] 1954  [JOB 412] sstable deleted 000570
-I261214 22:47:57.705862 39219 3@pebble/event.go:701  [n4,s4,pebble] 1955  [JOB 412] sstable deleted 000571
-I261214 22:47:57.705876 39219 3@pebble/event.go:701  [n4,s4,pebble] 1956  [JOB 412] sstable deleted 000574
-I261214 22:47:57.705888 39219 3@pebble/event.go:701  [n4,s4,pebble] 1957  [JOB 412] sstable deleted 000575
-I261214 22:47:57.705899 39219 3@pebble/event.go:701  [n4,s4,pebble] 1958  [JOB 412] sstable deleted 000576
-I261214 22:47:57.705908 39219 3@pebble/event.go:701  [n4,s4,pebble] 1959  [JOB 412] sstable deleted 000577
-I261214 22:47:57.705916 39219 3@pebble/event.go:701  [n4,s4,pebble] 1960  [JOB 412] sstable deleted 000578
-I261214 22:47:57.705925 39219 3@pebble/event.go:701  [n4,s4,pebble] 1961  [JOB 412] sstable deleted 000579
-I261214 22:47:57.705935 39219 3@pebble/event.go:701  [n4,s4,pebble] 1962  [JOB 412] sstable deleted 000580
-I261214 22:47:57.705945 39219 3@pebble/event.go:701  [n4,s4,pebble] 1963  [JOB 412] sstable deleted 000581
-I261214 22:47:57.705958 39219 3@pebble/event.go:701  [n4,s4,pebble] 1964  [JOB 412] sstable deleted 000582
-I261214 22:47:57.705967 39219 3@pebble/event.go:701  [n4,s4,pebble] 1965  [JOB 412] sstable deleted 000585
-I261214 22:47:57.705979 39219 3@pebble/event.go:701  [n4,s4,pebble] 1966  [JOB 412] sstable deleted 000586
-E261214 22:47:58.974113 41517 2@rpc/context.go:2407  [T1,n4,rnode=1,raddr=roach1:26257,class=system,rpc] 1967  unable to connect (is the peer up and reachable?): initial connection heartbeat failed: grpc: client requested node ID 1 doesn't match server node ID 4 [code 2/Unknown]
-I261214 22:47:58.974179 41517 rpc/context.go:2321  [T1,n4,rnode=1,raddr=roach1:26257,class=system,rpc] 1968  connection heartbeat loop ended with err: initial connection heartbeat failed: grpc: client requested node ID 1 doesn't match server node ID 4 [code 2/Unknown]
-E261214 22:47:59.974597 43285 2@rpc/context.go:2407  [T1,n4,rnode=1,raddr=roach1:26257,class=system,rpc] 1969  unable to connect (is the peer up and reachable?): initial connection heartbeat failed: grpc: client requested node ID 1 doesn't match server node ID 4 [code 2/Unknown]
-I261214 22:47:59.975194 43285 rpc/context.go:2321  [T1,n4,rnode=1,raddr=roach1:26257,class=system,rpc] 1970  connection heartbeat loop ended with err: initial connection heartbeat failed: grpc: client requested node ID 1 doesn't match server node ID 4 [code 2/Unknown]
+I261216 15:39:49.181987 26222 3@pebble/event.go:697  [n4,s4,pebble] 1797  [JOB 369] ingesting: sstable created 000533
+I261216 15:39:49.182061 26222 3@pebble/event.go:717  [n4,s4,pebble] 1798  [JOB 370] WAL created 000535 (recycled 000510)
+I261216 15:39:49.182172 26222 3@pebble/event.go:717  [n4,s4,pebble] 1799  [JOB 371] WAL created 000536 (recycled 000523)
+I261216 15:39:49.182265 26222 3@pebble/event.go:705  [n4,s4,pebble] 1800  [JOB 369] ingested as flushable 000529 (1.4 K), 000534 (1.1 K), 000530 (1.8 K), 000531 (1.2 K), 000532 (1.1 K), 000533 (1.1 K)
+I261216 15:39:49.182800 26222 kv/kvserver/replica_raftstorage.go:486  [T1,n4,s4,r58/4:/Table/5{7-8}] 1801  applied INITIAL snapshot e6bd8248 from (n3,s3):3 at applied index 34 (total=1ms data=1.1 KiB ingestion=6@1ms)
+I261216 15:39:49.183046 26303 3@pebble/event.go:677  [n4,s4,pebble] 1802  [JOB 372] flushing 1 memtable to L0
+I261216 15:39:49.183105 26303 3@pebble/event.go:697  [n4,s4,pebble] 1803  [JOB 372] flushing: sstable created 000537
+I261216 15:39:49.200663 26303 3@pebble/event.go:681  [n4,s4,pebble] 1804  [JOB 372] flushed 1 memtable to L0 [000537] (287 K), in 0.0s (0.0s total), output rate 16 M/s
+I261216 15:39:49.200837 26323 3@pebble/event.go:665  [n4,s4,pebble] 1805  [JOB 373] compacting(default) L0 [000537] (287 K) + L6 [000528 000527] (7.6 M)
+I261216 15:39:49.201135 26322 3@pebble/event.go:677  [n4,s4,pebble] 1806  [JOB 374] flushing 6 ingested tables
+I261216 15:39:49.201682 26322 3@pebble/event.go:681  [n4,s4,pebble] 1807  [JOB 374] flushed 6 ingested flushables L0:000529 (1.4 K) + L0:000534 (1.1 K) + L0:000530 (1.8 K) + L0:000531 (1.2 K) + L0:000532 (1.1 K) + L0:000533 (1.1 K) in 0.0s (0.0s total), output rate 17 M/s
+I261216 15:39:49.202000 26323 3@pebble/event.go:697  [n4,s4,pebble] 1808  [JOB 373] compacting: sstable created 000538
+I261216 15:39:49.209096 26266 13@kv/kvserver/replica_raftstorage.go:475  [T1,n4,s4,r8/4:{-}] 1809  applying INITIAL snapshot a9838886 from (n2,s2):2 at applied index 39
+I261216 15:39:49.209453 26266 3@pebble/event.go:697  [n4,s4,pebble] 1810  [JOB 376] ingesting: sstable created 000539
+I261216 15:39:49.210512 26266 3@pebble/event.go:697  [n4,s4,pebble] 1811  [JOB 376] ingesting: sstable created 000544
+I261216 15:39:49.210553 26266 3@pebble/event.go:697  [n4,s4,pebble] 1812  [JOB 376] ingesting: sstable created 000540
+I261216 15:39:49.210576 26266 3@pebble/event.go:697  [n4,s4,pebble] 1813  [JOB 376] ingesting: sstable created 000541
+I261216 15:39:49.210677 26266 3@pebble/event.go:697  [n4,s4,pebble] 1814  [JOB 376] ingesting: sstable created 000542
+I261216 15:39:49.210706 26266 3@pebble/event.go:697  [n4,s4,pebble] 1815  [JOB 376] ingesting: sstable created 000543
+I261216 15:39:49.210882 26266 3@pebble/event.go:717  [n4,s4,pebble] 1816  [JOB 377] WAL created 000545 (recycled 000524)
+I261216 15:39:49.211059 26266 3@pebble/event.go:717  [n4,s4,pebble] 1817  [JOB 378] WAL created 000546 (recycled 000535)
+I261216 15:39:49.211123 26266 3@pebble/event.go:705  [n4,s4,pebble] 1818  [JOB 376] ingested as flushable 000539 (1.4 K), 000544 (1.1 K), 000540 (1.8 K), 000541 (1.2 K), 000542 (1.1 K), 000543 (1.4 K)
+I261216 15:39:49.211508 26349 3@pebble/event.go:677  [n4,s4,pebble] 1819  [JOB 379] flushing 1 memtable to L0
+I261216 15:39:49.211565 26349 3@pebble/event.go:697  [n4,s4,pebble] 1820  [JOB 379] flushing: sstable created 000547
+I261216 15:39:49.211605 26266 kv/kvserver/replica_raftstorage.go:486  [T1,n4,s4,r8/4:/Table/{4-5}] 1821  applied INITIAL snapshot a9838886 from (n2,s2):2 at applied index 39 (total=2ms data=1.2 KiB ingestion=6@2ms)
+I261216 15:39:49.211982 26349 3@pebble/event.go:681  [n4,s4,pebble] 1822  [JOB 379] flushed 1 memtable to L0 [000547] (7.2 K), in 0.0s (0.0s total), output rate 23 M/s
+I261216 15:39:49.212097 26273 3@pebble/event.go:677  [n4,s4,pebble] 1823  [JOB 380] flushing 6 ingested tables
+I261216 15:39:49.212455 26273 3@pebble/event.go:681  [n4,s4,pebble] 1824  [JOB 380] flushed 6 ingested flushables L0:000539 (1.4 K) + L0:000544 (1.1 K) + L0:000540 (1.8 K) + L0:000541 (1.2 K) + L0:000542 (1.1 K) + L0:000543 (1.4 K) in 0.0s (0.0s total), output rate 34 M/s
+I261216 15:39:49.219869 26372 rpc/context.go:2321  [T1,n4,rnode=1,raddr=roach1:26257,class=default,rpc] 1825  connection heartbeat loop ended with err: initial connection heartbeat failed: grpc: client requested node ID 1 doesn't match server node ID 4 [code 2/Unknown]
+I261216 15:39:49.242487 26337 13@kv/kvserver/replica_raft.go:376  [T1,n4,s4,r58/4:/Table/5{7-8}] 1826  proposing LEAVE_JOINT: after=[(n1,s1):1 (n2,s2):2 (n3,s3):3LEARNER (n4,s4):4] next=5
+I261216 15:39:49.261341 26429 13@kv/kvserver/replica_raft.go:376  [T1,n4,s4,r58/4:/Table/5{7-8}] 1827  proposing SIMPLE(r3) [(n3,s3):3LEARNER]: after=[(n1,s1):1 (n2,s2):2 (n4,s4):4] next=5
+I261216 15:39:49.270916 26436 13@kv/kvserver/replica_raft.go:376  [T1,n4,s4,r8/4:/Table/{4-5}] 1828  proposing LEAVE_JOINT: after=[(n1,s1):1 (n2,s2):2LEARNER (n3,s3):3 (n4,s4):4] next=5
+I261216 15:39:49.282683 26459 13@kv/kvserver/replica_raft.go:376  [T1,n4,s4,r8/4:/Table/{4-5}] 1829  proposing SIMPLE(r2) [(n2,s2):2LEARNER]: after=[(n1,s1):1 (n4,s4):4 (n3,s3):3] next=5
+I261216 15:39:49.292545 26321 kv/kvserver/replica_command.go:2301  [T1,n4,replicate,s4,r58/4:/Table/5{7-8}] 1830  we were trying to exit a joint config but found that we are no longer in one; skipping
+I261216 15:39:49.293154 26321 kv/kvserver/replica_command.go:2317  [T1,n4,replicate,s4,r58/4:/Table/5{7-8}] 1831  skipping learner removal because it was already removed
+I261216 15:39:49.294816 26323 3@pebble/event.go:697  [n4,s4,pebble] 1832  [JOB 373] compacting: sstable created 000548
+I261216 15:39:49.314993 26483 rpc/context.go:2321  [T1,n4,rnode=1,raddr=roach1:26257,class=system,rpc] 1833  connection heartbeat loop ended with err: initial connection heartbeat failed: grpc: client requested node ID 1 doesn't match server node ID 4 [code 2/Unknown]
+I261216 15:39:49.334650 26323 3@pebble/event.go:669  [n4,s4,pebble] 1834  [JOB 373] compacted(default) L0 [000537] (287 K) + L6 [000528 000527] (7.6 M) -> L6 [000538 000548] (7.8 M), in 0.1s (0.1s total), output rate 58 M/s
+I261216 15:39:49.335311 26360 3@pebble/event.go:665  [n4,s4,pebble] 1835  [JOB 382] compacting(default) L0 [000529 000534 000530 000531 000532 000533 000547 000539 000544 000540 000541 000542 000543] (23 K) + L6 [000538 000548] (7.8 M)
+I261216 15:39:49.335505 26359 3@pebble/event.go:701  [n4,s4,pebble] 1836  [JOB 373] sstable deleted 000527
+I261216 15:39:49.335556 26359 3@pebble/event.go:701  [n4,s4,pebble] 1837  [JOB 373] sstable deleted 000528
+I261216 15:39:49.335584 26359 3@pebble/event.go:701  [n4,s4,pebble] 1838  [JOB 373] sstable deleted 000537
+I261216 15:39:49.335679 26360 3@pebble/event.go:697  [n4,s4,pebble] 1839  [JOB 382] compacting: sstable created 000549
+I261216 15:39:49.393183 26360 3@pebble/event.go:697  [n4,s4,pebble] 1840  [JOB 382] compacting: sstable created 000550
+I261216 15:39:49.442051 26360 3@pebble/event.go:669  [n4,s4,pebble] 1841  [JOB 382] compacted(default) L0 [000529 000534 000530 000531 000532 000533 000547 000539 000544 000540 000541 000542 000543] (23 K) + L6 [000538 000548] (7.8 M) -> L6 [000549 000550] (7.8 M), in 0.1s (0.1s total), output rate 73 M/s
+I261216 15:39:49.442734 26365 3@pebble/event.go:701  [n4,s4,pebble] 1842  [JOB 382] sstable deleted 000529
+I261216 15:39:49.442783 26365 3@pebble/event.go:701  [n4,s4,pebble] 1843  [JOB 382] sstable deleted 000530
+I261216 15:39:49.442808 26365 3@pebble/event.go:701  [n4,s4,pebble] 1844  [JOB 382] sstable deleted 000531
+I261216 15:39:49.442839 26365 3@pebble/event.go:701  [n4,s4,pebble] 1845  [JOB 382] sstable deleted 000532
+I261216 15:39:49.442865 26365 3@pebble/event.go:701  [n4,s4,pebble] 1846  [JOB 382] sstable deleted 000533
+I261216 15:39:49.442893 26365 3@pebble/event.go:701  [n4,s4,pebble] 1847  [JOB 382] sstable deleted 000534
+I261216 15:39:49.442918 26365 3@pebble/event.go:701  [n4,s4,pebble] 1848  [JOB 382] sstable deleted 000538
+I261216 15:39:49.442956 26365 3@pebble/event.go:701  [n4,s4,pebble] 1849  [JOB 382] sstable deleted 000539
+I261216 15:39:49.442986 26365 3@pebble/event.go:701  [n4,s4,pebble] 1850  [JOB 382] sstable deleted 000540
+I261216 15:39:49.443013 26365 3@pebble/event.go:701  [n4,s4,pebble] 1851  [JOB 382] sstable deleted 000541
+I261216 15:39:49.443036 26365 3@pebble/event.go:701  [n4,s4,pebble] 1852  [JOB 382] sstable deleted 000542
+I261216 15:39:49.443061 26365 3@pebble/event.go:701  [n4,s4,pebble] 1853  [JOB 382] sstable deleted 000543
+I261216 15:39:49.443087 26365 3@pebble/event.go:701  [n4,s4,pebble] 1854  [JOB 382] sstable deleted 000544
+I261216 15:39:49.443112 26365 3@pebble/event.go:701  [n4,s4,pebble] 1855  [JOB 382] sstable deleted 000547
+I261216 15:39:49.443139 26365 3@pebble/event.go:701  [n4,s4,pebble] 1856  [JOB 382] sstable deleted 000548
