@@ -26,8 +26,8 @@ with sync_playwright() as p:
     page.locator("#prev").click()
     expect(page.locator("#cap")).to_contain_text("Same request sent again")
 
-    # The current report opens a contributor card, then exposes that person's source files.
-    page.locator('#rolesgrid [data-person="6"]').click()
+    # Role IDs are zero-padded strings in roleData (01 ... 06).
+    page.locator('#rolesgrid [data-person="06"]').click()
     expect(page.locator("#person-detail")).to_be_visible()
     expect(page.locator("#person-detail")).to_contain_text("Integration and distribution validation")
     person6_file = page.locator('#person-detail button[data-person-file="person6/distribution_lab.py"]')
