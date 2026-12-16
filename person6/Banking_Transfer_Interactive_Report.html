@@ -568,7 +568,7 @@ const roleData=[
 ['06','Integration and distribution validation','Integrate reliability improvements; inspect range and lease placement, compare UUID layouts, verify node failure and provide live monitoring.','person6/distribution_lab.py']];
 document.querySelector('#rolesgrid').innerHTML=roleData.map(([n,t,d,f])=>'<article class="rolecard"><span class="number">'+n+'</span><h3>'+t+'</h3><p>'+d+'</p><button data-rolefile="'+f+'">Explore source →</button></article>').join('');
 document.querySelector('#rolesgrid').onclick=e=>{const f=e.target.dataset.rolefile;if(f){openFile(f);document.querySelector('#code').scrollIntoView({behavior:'smooth'})}};
-document.querySelector('#currentresults').innerHTML='<div class="stats"><article><b>71</b><small>Application tests passed</small></article><article><b>6/6</b><small>Concurrency cases</small></article><article><b>5,340</b><small>Requests / 30 s</small></article><article><b>0%</b><small>Unexpected errors</small></article></div><div class="g2"><div class="card"><h3>Current Main · SQL queries by node</h3>'+[['roach1',15484],['roach2',12411],['roach3',14362]].map(([n,v])=>'<div class="hb"><span>'+n+'</span><span><i style="width:'+100*v/15484+'%"></i></span><span>'+v.toLocaleString('en-US')+'</span></div>').join('')+'<p>177.9 requests/s · p95 88.38 ms · 0.11% transfer retries. Positive query deltas demonstrate activity on all three nodes, not equal lease placement.</p></div><div class="card"><h3>Single-node failure verification</h3><p>roach3 stopped; the other two nodes and API remained running. A new transfer committed and replay returned the same receipt. Three transfers, six transfer ledger entries; $96.25 + $103.75 = $200.00.</p><a href="https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49489573439">Verified CI run →</a></div></div><div class="g2"><article class="card"><h3>Range distribution · 8,000 inserts</h3><p>One initial range versus eight UUID-split ranges. Three replicas per observed range. Two seeds produced mixed throughput results (+0.84%, -10.02% in the integrated run), so no universal speedup is established.</p><button id="rangeSource">Explore range experiment →</button></article><article class="card"><h3>Integration improvements</h3><p>Opening ledger entries, account closure rules, expiry checks, optional TLS/API key and persistent stores. The animated examples retain their original abbreviated source and model; current source files are listed under current/ in the code explorer.</p><button id="outageSource">Explore outage verifier →</button></article></div>';
+document.querySelector('#currentresults').innerHTML='<div class="stats"><article><b>71</b><small>Application tests passed</small></article><article><b>6/6</b><small>Concurrency cases</small></article><article><b>5,340</b><small>Requests / 30 s</small></article><article><b>0%</b><small>Unexpected errors</small></article></div><div class="g2"><div class="card"><h3>Current Main · SQL queries by node</h3>'+[['roach1',15484],['roach2',12411],['roach3',14362]].map(([n,v])=>'<div class="hb"><span>'+n+'</span><span><i style="width:'+100*v/15484+'%"></i></span><span>'+v.toLocaleString('en-US')+'</span></div>').join('')+'<p>177.9 requests/s · p95 88.38 ms · 0.11% transfer retries. Positive query deltas demonstrate activity on all three nodes, not equal lease placement.</p></div><div class="card"><h3>Single-node failure verification</h3><p>roach3 stopped; the other two nodes and API remained running. A new transfer committed and replay returned the same receipt. Three transfers, six transfer ledger entries; $96.25 + $103.75 = $200.00.</p><a href="https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49489573439">Verified CI run →</a></div></div><div class="g2"><article class="card"><h3>Range distribution · 8,000 inserts</h3><p>One initial range versus eight UUID-split ranges. Three replicas per observed range. Two seeds produced mixed throughput results (+0.84%, -10.02% in <a href="https://github.com/LaraaMohamed/distributed-banking-cockroachdb/actions/runs/49488022236">integrated CI run 49488022236</a>), so no universal speedup is established.</p><button id="rangeSource">Explore range experiment →</button></article><article class="card"><h3>Integration improvements</h3><p>Opening ledger entries, account closure rules, expiry checks, optional TLS/API key and persistent stores. The animated examples retain their original abbreviated source and model; current source files are listed under current/ in the code explorer.</p><button id="outageSource">Explore outage verifier →</button></article></div>';
 document.querySelector('#rangeSource').onclick=()=>{openFile('person6/distribution_lab.py');document.querySelector('#code').scrollIntoView({behavior:'smooth'})};
 document.querySelector('#outageSource').onclick=()=>{openFile('person6/verify_failover.py');document.querySelector('#code').scrollIntoView({behavior:'smooth'})};
 
@@ -577,4 +577,420 @@ document.querySelector('#outageSource').onclick=()=>{openFile('person6/verify_fa
 :root{color-scheme:light;--bg:#f5f8f7;--ink:#142d38;--blue:#087f70}body{margin:0}main{max-width:1600px;padding:0 32px 64px 268px}header{min-height:100px;border-bottom:1px solid var(--line)}header h1{font-size:clamp(24px,3vw,36px)}#nav{position:fixed;inset:0 auto 0 0;width:236px;border-radius:0;border:0;border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:stretch;gap:5px;padding:24px 16px;overflow-y:auto;white-space:normal}#nav:before{content:"BANKING / SYSTEM LAB";font-size:12px;font-weight:800;letter-spacing:.1em;padding:12px 8px 24px;color:var(--blue)}#nav a{padding:12px;border-radius:8px;color:var(--ink)}#nav a.active,#nav a:hover{background:var(--mark);color:var(--blue)}.pick{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}.grp{align-items:center}.grp b{min-width:145px}.grp button{font-size:13px}.stagebox{padding:18px;min-height:220px}.stagebox .cv{overflow:hidden}.stage{grid-template-columns:minmax(0,1fr);gap:16px}.tables{grid-template-columns:repeat(2,minmax(0,1fr))}.src{max-height:none;overflow-x:auto;overflow-y:visible}.notes{max-height:none;overflow:visible}.cap{border-left:4px solid var(--blue);font-size:16px}.workspace-heading{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--soft);font-weight:700;margin:0 0 12px}.workspace-tools{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.workspace-tools a{color:var(--blue);font-weight:600;text-decoration:none}.bar:not(.it){background:var(--card)}#player.full{z-index:100}#player.full .stagebox{max-width:100%}#player.full .stage{display:none}#player.full .deep{display:none}#player.full .workspace-tools{display:none}@media(max-width:1000px){main{padding:0 20px 48px}#nav{position:sticky;inset:auto;top:0;width:auto;flex-direction:row;overflow-x:auto;padding:8px;white-space:nowrap;border:1px solid var(--line);border-radius:12px}#nav:before{display:none}#nav a{padding:9px}header{min-height:0}}@media(max-width:620px){main{padding-inline:12px}.tables{grid-template-columns:1fr}.stagebox{padding:6px;min-height:0}.pick{padding:10px}.grp b{width:100%}.cap{font-size:14px}.bar:not(.it){gap:5px}.dots{min-width:100%;order:9}}
 </style><script>
 (()=>{const p=document.querySelector('#player');const stage=p.querySelector('.stage');const labels=['Database state · synchronized tables','Source code · active execution'];[...stage.children].forEach((c,i)=>{const h=document.createElement('div');h.className='workspace-heading';h.textContent=labels[i];c.prepend(h)});const tools=document.createElement('div');tools.className='workspace-tools';tools.innerHTML='<a href="https://github.com/LaraaMohamed/distributed-banking-cockroachdb/blob/main/docs/Final_Report_Updated.pdf" target="_blank" rel="noopener">Open project PDF ↗</a> · <a href="https://github.com/LaraaMohamed/distributed-banking-cockroachdb" target="_blank" rel="noopener">Source repository ↗</a>';document.querySelector('header').after(tools);const nav=document.querySelector('#nav');const links=[...nav.querySelectorAll('a')];links.forEach(a=>a.addEventListener('click',()=>{links.forEach(x=>x.classList.remove('active'));a.classList.add('active')}));document.querySelector('#prev').setAttribute('aria-label','Previous step');document.querySelector('#next').setAttribute('aria-label','Next step');document.querySelector('#play').setAttribute('aria-label','Play or pause animation');})();
-</script></body></html>
+</script><style id="presentation-redesign">
+/* ===== Presentation redesign: one design system layered over the earlier styles ===== */
+:root{--side:276px;--bg:#f5f7f9;--card:#ffffff;--ink:#0f2430;--soft:#5b6b78;--line:#dfe6eb;--blue:#0a7d6c;--green:#0f7a55;--red:#c0392b;--amber:#a86a00;--code:#f3f6f8;--mark:#e2f3ee;--accent-soft:#e2f3ee;--shadow:0 1px 2px rgba(15,36,48,.05),0 6px 20px rgba(15,36,48,.06);
+ --c-transfer:#0a7d6c;--c-concurrency:#6d4bd1;--c-failures:#c0392b;--c-database:#1f6fb2}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b141c;--card:#111f2b;--ink:#e6eef3;--soft:#9fb1bf;--line:#223444;--blue:#4fd1b5;--green:#4fd1a0;--red:#ff8a7a;--amber:#f2bf55;--code:#0e1a24;--mark:#16352f;--accent-soft:#16352f;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+ --c-transfer:#4fd1b5;--c-concurrency:#b39dff;--c-failures:#ff8a7a;--c-database:#78b7ff}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:Manrope,Inter,system-ui,sans-serif;font-size:16px;line-height:1.6}
+/* the earlier header, link row and horizontal nav are replaced by the sidebar and hero */
+main>header,.workspace-tools,#nav,section.hero,p.scenario-note{display:none!important}
+main{max-width:none!important;margin:0!important;padding:0 clamp(20px,3.2vw,56px) 120px calc(var(--side) + clamp(20px,3.2vw,56px))!important}
+.chapter,.hero2,.stats-strip{max-width:1220px;margin-inline:auto}
+h2{margin:0!important;font-size:clamp(26px,2.6vw,34px)!important;letter-spacing:-.025em!important;line-height:1.15}
+button,select{font-family:inherit}
+:focus-visible{outline:3px solid var(--blue)!important;outline-offset:2px}
+
+/* ---------- sidebar ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:var(--card);border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:60;transition:transform .3s ease}
+#side .prog{height:3px;background:var(--line)}#side .prog i{display:block;height:100%;width:0;background:var(--blue);transition:width .15s linear}
+#side .brand{display:flex;gap:12px;align-items:center;padding:20px 20px 18px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+#side .logo{width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,#0a7d6c,#1f6fb2);color:#fff;display:grid;place-items:center;font:800 14px "IBM Plex Mono",monospace;flex:none}
+#side .brand b{display:block;font-size:15px;line-height:1.25}#side .brand small{display:block;color:var(--soft);font-size:12px;line-height:1.3}
+#side .toc{display:block!important;position:static!important;flex:1;overflow-y:auto!important;padding:8px 12px 16px!important;border:0!important;border-radius:0!important;background:none!important;white-space:normal!important;margin:0!important}#side .toc a{white-space:normal!important}
+#side .toc-group{margin:18px 10px 6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-weight:800}
+#side .toc a{display:flex;align-items:center;gap:10px;padding:8px 10px;margin:1px 0;border-radius:9px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;line-height:1.3;position:relative}
+#side .toc a .n{font:600 11px "IBM Plex Mono",monospace;color:var(--soft);width:20px;flex:none}
+#side .toc a:hover{background:var(--code)}
+#side .toc a.active{background:var(--accent-soft);color:var(--blue)}#side .toc a.active .n{color:var(--blue)}
+#side .toc a.active::before{content:"";position:absolute;left:-12px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--blue)}
+#side .side-foot{border-top:1px solid var(--line);padding:12px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#side .side-foot a{font-size:13px;font-weight:700;color:var(--blue);text-decoration:none;padding:6px 8px;border-radius:8px}#side .side-foot a:hover{background:var(--code)}
+#side #theme{margin-left:auto;min-height:34px!important;padding:4px 10px;border-radius:8px!important;font-size:13px}
+#topbar{display:none;position:fixed;top:0;left:0;right:0;height:58px;align-items:center;gap:12px;padding:0 14px;background:var(--card);border-bottom:1px solid var(--line);z-index:55}
+#topbar b{font-size:15px}#topbar .menu{min-height:40px!important;width:44px;font-size:20px;line-height:1;padding:0;border-radius:10px!important}
+#topbar .where{margin-left:auto;font-size:12px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:45vw}
+#scrim{display:none;position:fixed;inset:0;background:rgba(5,15,22,.45);z-index:58}
+@media(max-width:1100px){
+ main{padding:74px clamp(14px,4vw,32px) 96px!important}
+ #topbar{display:flex}#side{transform:translateX(-102%);box-shadow:0 10px 40px rgba(0,0,0,.25)}
+ body.nav-open #side{transform:none}body.nav-open #scrim{display:block}
+ html{scroll-padding-top:72px}
+}
+
+/* ---------- hero ---------- */
+.hero2{margin-top:32px;border-radius:26px;background:radial-gradient(1200px 500px at 85% -10%,rgba(79,209,181,.25),transparent 60%),linear-gradient(135deg,#0a3b35 0%,#0d2c3c 100%);color:#eaf6f3;padding:clamp(26px,4.5vw,60px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;overflow:hidden;position:relative}
+.hero2 .eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#9fe8d6;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:6px 12px;border-radius:999px}
+.hero2 h1{font-size:clamp(32px,4.4vw,56px);line-height:1.05;letter-spacing:-.04em;margin:18px 0 14px;font-weight:800;color:#fff}
+.hero2 h1 span{color:#7ff0d3}
+.hero2 .lede{font-size:clamp(15px,1.3vw,18px);color:#c9e3dd;max-width:56ch;margin:0 0 26px}
+.hero2 .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero2 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;font-weight:800;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;min-height:48px}
+.hero2 .btn.primary{background:#7ff0d3;color:#06302a}.hero2 .btn.primary:hover{background:#a5f5e1}
+.hero2 .btn.ghost{background:rgba(255,255,255,.06);color:#eaf6f3;border-color:rgba(255,255,255,.22)}.hero2 .btn.ghost:hover{background:rgba(255,255,255,.12)}
+.hero2 .meta{margin-top:22px;font-size:13px;color:#9cc0b8}
+.arch{display:flex;flex-direction:column;align-items:center;gap:0;font-size:13px}
+.arch .tier{width:min(100%,360px);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:10px 14px;display:flex;gap:12px;align-items:center}
+.arch .tier .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:rgba(127,240,211,.14);font-size:18px;flex:none}
+.arch .tier b{display:block;color:#fff;font-size:14px}.arch .tier small{display:block;color:#a9cbc4;font-size:12px;line-height:1.35}
+.arch .link{width:2px;height:26px;background:repeating-linear-gradient(to bottom,rgba(127,240,211,.7) 0 5px,transparent 5px 9px);background-size:2px 9px;animation:flow 1s linear infinite;position:relative}
+.arch .link em{position:absolute;left:12px;top:4px;font-style:normal;font-size:11px;color:#8fbab1;white-space:nowrap}
+@keyframes flow{to{background-position:0 9px}}
+.arch .nodes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:min(100%,360px)}
+.arch .node{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:9px 6px;text-align:center}
+.arch .node b{display:block;color:#fff;font:700 13px "IBM Plex Mono",monospace}.arch .node small{color:#a9cbc4;font-size:11px}
+.arch .node.lead{border-color:#7ff0d3;box-shadow:0 0 0 3px rgba(127,240,211,.15)}
+.arch .raft{margin-top:8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8fbab1}
+.stats-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:16px}
+.stats-strip div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+.stats-strip b{display:block;font-size:24px;letter-spacing:-.03em;line-height:1.2}.stats-strip small{color:var(--soft);font-size:13px;line-height:1.35;display:block}
+@media(max-width:980px){.hero2{grid-template-columns:1fr}.stats-strip{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- chapters ---------- */
+.chapter{padding-top:64px}
+.ch-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;margin-bottom:22px}
+.ch-num{font:700 13px "IBM Plex Mono",monospace;color:var(--blue);background:var(--accent-soft);border-radius:10px;padding:8px 10px;margin-top:4px}
+.ch-kicker{margin:0 0 4px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.ch-lede{margin:10px 0 0;color:var(--soft);font-size:16.5px;max-width:78ch}
+.ch-next{display:flex;justify-content:flex-end;margin-top:26px}
+.ch-next a{display:inline-flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-weight:700;font-size:14px;box-shadow:var(--shadow)}
+.ch-next a small{color:var(--soft);font-weight:600}.ch-next a:hover{border-color:var(--blue);color:var(--blue)}
+.card{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:16px!important;box-shadow:var(--shadow)}
+.sub-h{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin:28px 0 12px}
+
+/* overview */
+.ov-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ov-grid .card{padding:20px}
+.ov-grid h3{margin:0 0 10px;font-size:17px}
+.ov-grid p{margin:0 0 8px;color:var(--soft);font-size:15px}
+.gtee{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.gtee li{display:grid;grid-template-columns:28px 1fr;gap:10px;font-size:14.5px;color:var(--soft);line-height:1.45}
+.gtee li i{font-style:normal;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--blue);font-weight:800;font-size:13px}
+.gtee li b{color:var(--ink);display:block}
+.flow{counter-reset:f;list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.flow li{counter-increment:f;display:grid;grid-template-columns:28px 1fr;gap:10px;font-size:14px;line-height:1.4}
+.flow li::before{content:counter(f,decimal-leading-zero);font:700 11px "IBM Plex Mono",monospace;color:var(--blue);padding-top:2px}
+.flow li a{color:var(--ink);font-weight:700;text-decoration:none}.flow li a:hover{color:var(--blue)}.flow li span{color:var(--soft);display:block;font-size:13px}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.keys kbd{font:600 12px "IBM Plex Mono",monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 7px;background:var(--code);color:var(--ink)}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.stack span{font:600 12px "IBM Plex Mono",monospace;background:var(--code);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+@media(max-width:980px){.ov-grid{grid-template-columns:1fr}}
+
+/* roles */
+#roles{display:block!important}#roles>h2{display:none}
+.rolesgrid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.rolecard{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:16px!important;padding:20px!important;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.rolecard .number{align-self:flex-start;background:var(--accent-soft)!important;color:var(--blue)!important}
+.rolecard h3{margin:12px 0 6px!important;font-size:17px}.rolecard p{min-height:0!important;flex:1}
+.rolecard button{align-self:flex-start;background:transparent!important;border:1px solid var(--line)!important;color:var(--blue)!important;font-weight:700}
+@media(max-width:980px){.rolesgrid{grid-template-columns:1fr!important}}
+
+/* ---------- case picker: category tabs + scenario cards ---------- */
+#pick.picker{display:block;background:var(--card)!important;border:1px solid var(--line)!important;border-radius:18px!important;padding:8px!important;margin:0 0 18px;box-shadow:var(--shadow)}
+.cat-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--code);border-radius:13px;padding:4px}
+#pick .cat-tab{display:flex;align-items:center;justify-content:center;gap:8px;border:0!important;background:transparent!important;color:var(--soft)!important;border-radius:10px!important;padding:10px 8px;font-weight:800;font-size:14.5px;min-height:48px;transition:background .2s,color .2s,box-shadow .2s}
+#pick .cat-tab:hover{color:var(--ink)!important}
+#pick .cat-tab .dot{width:9px;height:9px;border-radius:50%;background:var(--cc)}
+#pick .cat-tab .cnt{font:700 11px "IBM Plex Mono",monospace;background:var(--line);color:var(--ink);border-radius:999px;padding:1px 8px}
+#pick .cat-tab[aria-selected=true]{background:var(--card)!important;color:var(--ink)!important;box-shadow:0 1px 3px rgba(15,36,48,.12),inset 0 -3px 0 var(--cc)}
+#pick .cat-tab.playing::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--cc);animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.2}}
+.cat-desc{display:flex;gap:10px;align-items:baseline;padding:14px 12px 4px;color:var(--soft);font-size:15px}.cat-desc b{color:var(--ink)}
+.scen-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px;padding:10px}
+.scen-grid.swap{animation:swapin .28s ease}@keyframes swapin{from{opacity:0;transform:translateY(6px)}}
+#pick .scen{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;padding:14px 14px 12px!important;border:1px solid var(--line)!important;border-radius:14px!important;background:var(--card)!important;color:var(--ink)!important;min-height:132px;position:relative;transition:border-color .2s,transform .2s,box-shadow .2s;border-left:4px solid var(--cc)!important}
+#pick .scen:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--cc)!important}
+#pick .scen .no{font:700 11px "IBM Plex Mono",monospace;color:var(--cc)}
+#pick .scen .t{font-weight:800;font-size:15.5px;line-height:1.3}
+#pick .scen .d{font-size:13.5px;color:var(--soft);line-height:1.45}
+#pick .scen .m{margin-top:auto;font:600 11.5px "IBM Plex Mono",monospace;color:var(--soft)}
+#pick .scen.on{background:var(--accent-soft)!important;box-shadow:inset 0 0 0 1px var(--cc)}
+#pick .scen.on .m::after{content:"  ● now playing";color:var(--cc)}
+@media(max-width:700px){.cat-tabs{grid-template-columns:repeat(2,1fr)}#pick .scen{min-height:0}}
+
+/* ---------- player ---------- */
+#player{background:transparent}
+.nowbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.nowbar .pill{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--cc);border-radius:999px;padding:3px 10px}
+.nowbar strong{font-size:18px;letter-spacing:-.01em}
+.nowbar .stepinfo{margin-left:auto;font:600 13px "IBM Plex Mono",monospace;color:var(--soft)}
+#player .bar:not(.it){position:sticky!important;top:12px;z-index:20;display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--card)!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:8px 10px!important;box-shadow:var(--shadow)}
+@media(max-width:1100px){#player .bar:not(.it){top:66px}}
+#player .bar button,#player .bar select{min-height:40px;border-radius:10px!important;font-weight:700}
+#player #play{background:var(--blue)!important;color:var(--card)!important;border-color:var(--blue)!important;min-width:104px}
+#player .dots{flex:1;min-width:160px;gap:4px}
+#player .dots button{min-height:8px!important;height:8px;border-radius:999px!important}
+#player .dots button.on{background:var(--blue)!important}#player .dots button.done{background:color-mix(in srgb,var(--blue) 45%,var(--line))!important}
+#player #count{font-weight:700;min-width:46px;text-align:right}
+#player .stagebox{margin-top:12px;padding:14px!important;border-radius:18px!important}
+.cap{position:relative;background:#0c1f2a!important;color:#eef6f8!important;border:0!important;border-radius:14px!important;margin:12px 0 0!important;padding:16px 22px 18px!important;min-height:0!important;box-shadow:var(--shadow)}
+.cap::before{content:"SUBTITLES"!important;color:#7ff0d3!important;font-size:11px!important;letter-spacing:.16em!important;font-weight:800!important;display:block;margin-bottom:6px}
+.cap h3{color:#fff;font-size:18px;margin:0 0 4px}.cap p{color:#d5e6ea!important;font-size:16.5px!important;line-height:1.6!important;margin:0!important;max-width:110ch}
+.cap .http{display:inline-block;margin-top:10px;padding:2px 12px;border-radius:999px;background:#fff;font:700 13px "IBM Plex Mono",monospace}
+.legend{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:0}
+.legend summary{padding:12px 16px;font-weight:800;font-size:14px;cursor:pointer;list-style:none;display:flex;gap:8px;align-items:center}
+.legend summary::-webkit-details-marker{display:none}.legend summary::after{content:"▾";margin-left:auto;color:var(--soft)}.legend[open] summary::after{content:"▴"}
+.legend .lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:8px 18px;padding:0 16px 16px;font-size:13.5px;color:var(--soft)}
+.legend .lg div{display:grid;grid-template-columns:30px 1fr;gap:8px;align-items:start;line-height:1.4}.legend .lg b{color:var(--ink)}
+.legend .sw{width:26px;height:18px;border-radius:6px;display:grid;place-items:center;font-size:13px}
+.behind{margin-top:22px}
+#player .stage{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)!important;gap:14px!important;margin-top:0!important}
+@media(max-width:1250px){#player .stage{grid-template-columns:minmax(0,1fr)!important}}
+#player .stage>.card{padding:16px!important}
+.workspace-heading{font-size:12px!important;letter-spacing:.1em!important;font-weight:800!important;color:var(--soft)!important;margin:0 0 10px!important}
+.src{max-height:520px!important;overflow:auto!important;border-radius:10px;font-size:12.5px!important}
+.src .hl{background:var(--mark)!important}
+.notes{max-height:560px!important;overflow:auto!important}
+.tables{grid-template-columns:repeat(2,minmax(0,1fr))!important}@media(max-width:620px){.tables{grid-template-columns:1fr!important}}
+.tb{border-radius:10px!important;background:var(--card)}
+.deep-wrap{margin-top:22px}
+.deep{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important}
+@media(max-width:1200px){.deep{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:640px){.deep{grid-template-columns:1fr!important}}
+.deep .card{padding:16px!important;position:relative;border-top:3px solid var(--blue)!important}
+.deep .card h3{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin:0 0 8px}
+.deep .card p{font-size:14.5px;color:var(--ink);line-height:1.55}
+#player.full{background:var(--bg)!important;padding:18px 24px!important}
+#player.full .nowbar,#player.full .bar{max-width:1500px;margin-inline:auto}
+
+/* ---------- labs as tabs ---------- */
+.lab-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.lab-tabs button{display:inline-flex;gap:8px;align-items:center;padding:8px 12px!important;border-radius:999px!important;border:1px solid var(--line)!important;background:var(--card)!important;color:var(--ink)!important;font-weight:700;font-size:13.5px;min-height:40px}
+.lab-tabs button i{font-style:normal;font:700 11px "IBM Plex Mono",monospace;color:var(--soft)}
+.lab-tabs button[aria-selected=true]{background:var(--ink)!important;color:var(--card)!important;border-color:var(--ink)!important}.lab-tabs button[aria-selected=true] i{color:var(--card)}
+#labbox .lab{display:flex;flex-direction:column;padding:16px!important;margin:0!important}
+#labbox .lab.hide{display:none}
+#labbox .lh{order:1;margin-bottom:10px}#labbox .lh h3{font-size:19px}
+#labbox .lh button{min-height:38px;min-width:44px;border-radius:10px!important}
+#labbox .lh .ld{font:600 13px "IBM Plex Mono",monospace;color:var(--soft)}
+#labbox .lc{order:2;background:var(--code);border-radius:14px;padding:10px}
+#labbox .lt{order:3;background:#0c1f2a!important;color:#e7f2f4!important;border-radius:12px;padding:14px 18px!important;margin:12px 0 0!important;font-size:16px!important;min-height:3.6em}
+#labbox .lt::before{content:"SUBTITLES"!important;color:#7ff0d3!important}
+
+/* ---------- other sections ---------- */
+.files{gap:6px!important}.files button{border-radius:999px!important;min-height:34px!important;font-size:12px!important}
+.files button.on{background:var(--ink)!important;color:var(--card)!important;border-color:var(--ink)!important}
+.note{border-radius:0 10px 10px 0}.note.on,.note:hover{background:var(--accent-soft)}
+details{border-radius:12px!important;border:1px solid var(--line)!important;background:var(--card)!important;box-shadow:var(--shadow)}
+summary{font-weight:700!important}
+#glossbox{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
+#glossbox .card{padding:16px!important}#glossbox h3{font-size:16px;color:var(--blue)}#glossbox p{margin:0;font-size:14.5px;color:var(--soft)}
+.tw table{font-size:14px}.tw td,.tw th{padding:10px 12px!important}
+#apit tr:nth-child(odd){background:var(--code)}
+.stats article{border-radius:16px!important;box-shadow:var(--shadow)}
+.hb i{background:var(--blue)!important}
+.run-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}@media(max-width:980px){.run-grid{grid-template-columns:1fr}}
+.run-grid .card{padding:18px}.run-grid h3{margin:0 0 6px;font-size:17px}.run-grid p{margin:0 0 10px;color:var(--soft);font-size:14.5px}
+.run-grid pre{margin:0;background:var(--code);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:12.5px;overflow:auto;line-height:1.55}
+.res-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.res-grid a.card{display:block;padding:18px;text-decoration:none;color:var(--ink)}.res-grid a.card:hover{border-color:var(--blue)!important}
+.res-grid h3{margin:0 0 6px;font-size:16px}.res-grid p{margin:0;color:var(--soft);font-size:14px}.res-grid span{display:inline-block;margin-top:10px;color:var(--blue);font-weight:700;font-size:13px}
+#topbar b{white-space:nowrap}.chapter .g2{margin-bottom:14px}.chapter .card a:not(.btn){color:var(--blue);font-weight:700}#resp{color:var(--soft);margin:0 0 14px}
+#player.full .stagebox,#player.full .cap,#player.full .legend{max-width:min(100%,calc((100vh - 300px) * 2))!important;margin-inline:auto!important}
+#player.full .cap{padding:12px 18px!important}#player.full .cap p{font-size:15.5px!important}
+.swipe{display:none;font-size:12.5px;color:var(--soft);margin:6px 2px 0}
+@media(max-width:700px){#player .stagebox .cv,#labbox .cv{overflow-x:auto!important;-webkit-overflow-scrolling:touch}.swipe{display:block}}
+@media print{#side,#topbar,.ch-next,.bar{display:none!important}main{padding:0!important}}
+</style>
+<script>
+(()=>{
+'use strict';
+const doc=document,main=doc.querySelector('main');
+const h=(tag,attrs={},html='')=>{const e=doc.createElement(tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(html)e.innerHTML=html;return e};
+const REPO='https://github.com/LaraaMohamed/distributed-banking-cockroachdb';
+const BLOB=REPO+'/blob/main/';
+
+/* ---------- 1. chapters: wrap every h2[data-h] with what follows it ---------- */
+const chapters={};
+[...main.querySelectorAll(':scope>h2[data-h]')].forEach(h2=>{
+  const key=h2.dataset.h,sec=h('section',{class:'chapter','data-key':key});
+  h2.before(sec);let n=h2;const move=[];
+  while(n&&!(n!==h2&&n.matches&&n.matches('h2[data-h]'))){move.push(n);n=n.nextSibling}
+  move.forEach(x=>sec.appendChild(x));chapters[key]=sec;
+});
+/* roles become their own chapter */
+const roles=doc.querySelector('#roles');
+if(roles){const sec=h('section',{class:'chapter','data-key':'team'});roles.before(sec);sec.appendChild(h('h2',{id:'team'},'Six roles, one system'));sec.appendChild(roles);chapters.team=sec}
+
+/* new chapters built from the project's README and docs */
+const mk=(key,title,html)=>{const sec=h('section',{class:'chapter','data-key':key});sec.appendChild(h('h2',{id:key},title));sec.insertAdjacentHTML('beforeend',html);main.appendChild(sec);chapters[key]=sec};
+mk('overview','The project in one page',`
+<div class="ov-grid">
+ <div class="card"><h3>What it does</h3><p>A bank that moves money between accounts over a REST API. Every account and every transfer lives in a <b>three-node CockroachDB cluster</b>, so the data survives a server failure.</p><p>A request travels from the client to <b>FastAPI</b>, through <b>HAProxy</b>, to one of the three database nodes. Raft copies each committed write to a majority of nodes.</p>
+  <div class="stack"><span>CockroachDB v23.1.30</span><span>HAProxy 2.8</span><span>Python 3.12</span><span>FastAPI</span><span>Psycopg 3</span><span>psycopg_pool</span><span>Docker Compose</span></div></div>
+ <div class="card"><h3>What it guarantees</h3><ul class="gtee">
+  <li><i>A</i><div><b>Atomic transfers</b>Every write of a transfer commits together in one transaction, or none of them does.</div></li>
+  <li><i>1×</i><div><b>Exactly-once effect</b>The Idempotency-Key and the stored response make a re-sent request return the first result instead of paying twice.</div></li>
+  <li><i>S</i><div><b>Serializable concurrency</b>Row locks and SERIALIZABLE isolation make parallel transfers behave as if they ran one after another.</div></li>
+  <li><i>2/3</i><div><b>Survives one node failure</b>Three replicas and a Raft majority: one node of three can stop without losing committed data.</div></li>
+  <li><i>=</i><div><b>Money is conserved</b>A double-entry ledger records a debit and an equal credit for every transfer, so totals can be audited.</div></li></ul></div>
+ <div class="card"><h3>How to present this page</h3><ol class="flow" id="flowlist"></ol>
+  <p style="margin-top:14px">In the animated cases:</p><div class="keys"><kbd>▶ play</kbd><kbd>←</kbd><kbd>→</kbd> steps <kbd>⛶ present</kbd> full screen <kbd>Esc</kbd> exit</div></div>
+</div>`);
+mk('run','Run it yourself',`
+<div class="run-grid">
+ <div class="card"><h3>1. Start the cluster and HAProxy</h3><p>Starts roach1, roach2 and roach3, applies the schema with three replicas, and exposes HAProxy on port 26257 (stats on 8404).</p><pre>./scripts/start-cluster.sh
+./scripts/verify-cluster.sh
+# Windows: .\\scripts\\start-cluster.ps1</pre></div>
+ <div class="card"><h3>2. Start the banking API</h3><p>Run it in Docker on the cluster network, or locally. Swagger docs open at localhost:8000/docs and the dashboard at localhost:8000/dashboard.</p><pre>docker compose -f docker-compose.yml \\
+  -f docker-compose.api.yml up -d --build api
+# or: uvicorn app.main:app --port 8000</pre></div>
+ <div class="card"><h3>3. Run the tests</h3><p>Offline tests need no cluster; the cluster and API tests are skipped automatically when the cluster is not reachable.</p><pre>pip install -r requirements-dev.txt
+pytest</pre></div>
+ <div class="card"><h3>4. Concurrency, load and failure demos</h3><p>Six race scenarios, a worker sweep, the idempotent client, and a 90-second run while roach3 is stopped.</p><pre>python loadtest/concurrency_tests.py --api http://localhost:8000
+python loadtest/load_test.py --api http://localhost:8000 --sweep 4,8,16,32 --duration 30
+python tools/idempotent_client.py --api http://localhost:8000 --sends 5
+python tools/recovery_test.py --api http://localhost:8000 --seconds 90
+docker stop roach3   # in a second terminal, about 20 s in</pre></div>
+ <div class="card"><h3>Security and persistence</h3><p>TLS and the API key are described in docs/security.md. Set <code>CRDB_STORE=/cockroach/cockroach-data</code> to keep data on disk instead of in memory. The default cluster runs with --insecure for coursework only.</p></div>
+ <div class="card"><h3>Failover and housekeeping</h3><p>scripts/failover-leaseholder.sh stops the node that holds the lease; person6/verify_failover.py runs the targeted outage audit; tools/purge_expired_keys.py removes expired idempotency keys.</p></div>
+</div>`);
+mk('docs','Reports and study material',`
+<div class="res-grid">
+ <a class="card" href="${BLOB}docs/Final_Report_Updated.pdf" target="_blank" rel="noopener"><h3>Updated technical report</h3><p>Seven pages covering all six roles, integrated verification, distribution results and the dashboard.</p><span>Open PDF ↗</span></a>
+ <a class="card" href="${BLOB}docs/Final_Report.pdf" target="_blank" rel="noopener"><h3>Original team report</h3><p>Requirements, schema and ERD, cluster topology, retries, fault tolerance, and load benchmarks.</p><span>Open PDF ↗</span></a>
+ <a class="card" href="${BLOB}docs/Project_Study_Guide_and_Glossary.pdf" target="_blank" rel="noopener"><h3>Study guide and glossary</h3><p>A beginner walkthrough of every phase, every concept and error code, with viva questions.</p><span>Open PDF ↗</span></a>
+ <a class="card" href="${BLOB}docs/design-decisions.md" target="_blank" rel="noopener"><h3>Design decisions</h3><p>Why the schema, keys, replication and isolation level were chosen.</p><span>Open ↗</span></a>
+ <a class="card" href="${BLOB}docs/reliability.md" target="_blank" rel="noopener"><h3>Reliability</h3><p>Pool self-healing, fallback hosts, client retries and the node-failure recovery run.</p><span>Open ↗</span></a>
+ <a class="card" href="${BLOB}docs/load-testing.md" target="_blank" rel="noopener"><h3>Load testing</h3><p>The six concurrency scenarios and the worker sweep, with every measured figure.</p><span>Open ↗</span></a>
+ <a class="card" href="${BLOB}person6/DISTRIBUTION_LAB.md" target="_blank" rel="noopener"><h3>Distribution lab</h3><p>Range, replica and leaseholder inspection and the UUID range-splitting experiment.</p><span>Open ↗</span></a>
+ <a class="card" href="${BLOB}person6/Submission_Checklist.md" target="_blank" rel="noopener"><h3>Submission checklist</h3><p>Maps each assignment requirement to its implementation and evidence.</p><span>Open ↗</span></a>
+ <a class="card" href="${REPO}" target="_blank" rel="noopener"><h3>Source repository</h3><p>All code, scripts, tests, evidence and CI on GitHub.</p><span>Open on GitHub ↗</span></a>
+</div>`);
+
+/* ---------- 2. order, numbering and explanations ---------- */
+const PLAN=[
+ ['Start here',[
+  ['overview','Overview','The system, the guarantees it gives, and the order to present it in.'],
+  ['team','Team and roles','The project was split into six roles. Each card says what that person built and opens their main source file.']]],
+ ['See it run',[
+  ['cases','Every case, step by step','Choose a category, then a scenario. The animation follows one request from the client through FastAPI and HAProxy to the three nodes, while the database tables and the exact source lines change with every step.'],
+  ['labs','Inside the database','Seven short scenes that open the database itself: ranges and replicas, Raft elections, write intents, row locks, deadlocks, serializable conflicts and retry jitter. Subtitles under each scene explain what is happening.']]],
+ ['How it is built',[
+  ['data','Database and relations','Four tables hold the bank. Primary keys, foreign keys, unique and check constraints make wrong states impossible to store; the moving lines are the foreign keys.'],
+  ['code','All the code, explained','Every source file of the project. Pick a file, then click a note on the right to highlight the lines it explains.'],
+  ['api','API endpoints','The HTTP endpoints the FastAPI service exposes, with their success status and what each one returns.'],
+  ['run','Run it yourself','The commands that start the cluster, the API, the tests and the failure demos, plus the security and persistence options.']]],
+ ['Proof',[
+  ['results','Test results','Figures from the project’s own runs: application and concurrency tests, throughput and latency, activity on every node, range distribution and the node-failure check.'],
+  ['dashboard','Live dashboard','The read-only monitoring page for a running cluster and the metrics it reports.']]],
+ ['Discussion',[
+  ['qa','Architecture discussion','Short answers to the design questions an examiner is most likely to ask.'],
+  ['weak','Known limits','The honest limits of the implementation and the reliability issues that were found and fixed.'],
+  ['gloss','Glossary','Every technical term on this page, in plain words.'],
+  ['docs','Reports and study material','The written reports, the study guide and the supporting documents.']]]];
+const ORDER=[];PLAN.forEach(([g,items])=>items.forEach(([k,t,l])=>{if(chapters[k])ORDER.push({g,k,t,l})}));
+let anchor=null;
+ORDER.forEach((c,i)=>{const sec=chapters[c.k];c.n=String(i).padStart(2,'0');
+  const h2=sec.querySelector('h2');c.id=h2.id;
+  if(c.k!=='overview'&&c.k!=='team'&&c.k!=='run'&&c.k!=='docs')h2.textContent=c.t;
+  const head=h('div',{class:'ch-head'});head.appendChild(h('span',{class:'ch-num'},c.n));
+  const txt=h('div');txt.appendChild(h('p',{class:'ch-kicker'},c.g));txt.appendChild(h2);txt.appendChild(h('p',{class:'ch-lede'},c.l));head.appendChild(txt);
+  sec.prepend(head);
+  if(anchor)anchor.after(sec);else main.prepend(sec);anchor=sec;
+  /* keep the old short intro lines only where they add something */
+  ['#labp','#datap','#codep','#weakp'].forEach(s=>{const p=sec.querySelector(s);if(p)p.style.display='none'});
+});
+ORDER.forEach((c,i)=>{const nx=ORDER[i+1];if(!nx)return;const d=h('div',{class:'ch-next'});d.innerHTML=`<a href="#${nx.id}"><small>Next · ${nx.n}</small> ${nx.t} →</a>`;chapters[c.k].appendChild(d)});
+doc.querySelector('#flowlist').innerHTML=ORDER.slice(1).map(c=>`<li><div><a href="#${c.id}">${c.t}</a></div></li>`).join('');
+
+/* ---------- 3. hero ---------- */
+const hero=h('section',{class:'hero2',id:'top'},`
+ <div><span class="eyebrow">Distributed Database Systems · Fall 2026</span>
+  <h1>Distributed Banking<br><span>Transfer System</span></h1>
+  <p class="lede">A fault-tolerant bank on a three-node CockroachDB cluster. Follow one payment from the HTTP request to replication, consistency and recovery, step by step, with the real code beside it.</p>
+  <div class="cta"><button class="btn primary" id="heroPlay">▶ Start the guided walkthrough</button><a class="btn ghost" href="#overview">How it works</a><a class="btn ghost" href="${BLOB}docs/Final_Report_Updated.pdf" target="_blank" rel="noopener">Report PDF ↗</a></div>
+  <p class="meta">Faculty of Computers and Data Sciences, Alexandria University · six roles, one integrated system</p></div>
+ <div class="arch" aria-label="Request path: client, FastAPI, HAProxy, three CockroachDB nodes">
+  <div class="tier"><span class="ic">📱</span><div><b>Client</b><small>HTTP request with an Idempotency-Key</small></div></div>
+  <div class="link"><em>POST /transfers</em></div>
+  <div class="tier"><span class="ic">⚙️</span><div><b>FastAPI</b><small>validation · connection pool · retries · SERIALIZABLE</small></div></div>
+  <div class="link"><em>SQL over the pool</em></div>
+  <div class="tier"><span class="ic">🔀</span><div><b>HAProxy</b><small>leastconn routing and health checks</small></div></div>
+  <div class="link"><em>to a healthy node</em></div>
+  <div class="nodes"><div class="node lead"><b>roach1</b><small>★ leaseholder</small></div><div class="node"><b>roach2</b><small>replica</small></div><div class="node"><b>roach3</b><small>replica</small></div></div>
+  <div class="raft">Raft · 3 replicas · commit on 2 of 3</div></div>`);
+const strip=h('div',{class:'stats-strip'},`
+ <div><b>3</b><small>CockroachDB nodes, one copy of the data on each</small></div>
+ <div><b>2 of 3</b><small>Raft majority needed to commit a write</small></div>
+ <div><b>4</b><small>tables: accounts, keys, transfers, ledger</small></div>
+ <div><b>6 / 6</b><small>concurrency scenarios passed</small></div>
+ <div><b>22</b><small>animated cases on this page</small></div>`);
+main.prepend(strip);main.prepend(hero);
+try{strip.lastElementChild.querySelector('b').textContent=SCEN.length}catch(e){}
+
+/* ---------- 4. sidebar ---------- */
+const side=h('aside',{id:'side','aria-label':'Chapters'});
+let toc='';PLAN.forEach(([g,items])=>{const its=items.filter(([k])=>chapters[k]);if(!its.length)return;toc+=`<div class="toc-group">${g}</div>`;its.forEach(([k])=>{const c=ORDER.find(o=>o.k===k);toc+=`<a href="#${c.id}" data-k="${k}"><span class="n">${c.n}</span><span>${c.t}</span></a>`})});
+side.innerHTML=`<div class="prog"><i></i></div><a class="brand" href="#top"><span class="logo">DB</span><span><b>Distributed Banking</b><small>Interactive project walkthrough</small></span></a><nav class="toc">${toc}</nav><div class="side-foot"><a href="${BLOB}docs/Final_Report_Updated.pdf" target="_blank" rel="noopener">Report ↗</a><a href="${REPO}" target="_blank" rel="noopener">GitHub ↗</a></div>`;
+const theme=doc.querySelector('#theme');if(theme){theme.textContent='◐ Theme';theme.setAttribute('aria-label','Switch light or dark theme');side.querySelector('.side-foot').appendChild(theme)}
+doc.body.appendChild(side);
+const top=h('div',{id:'topbar'},`<button class="menu" aria-label="Open chapters" aria-expanded="false">☰</button><b>Distributed Banking</b><span class="where"></span>`);
+doc.body.appendChild(top);const scrim=h('div',{id:'scrim'});doc.body.appendChild(scrim);
+const menu=top.querySelector('.menu'),setNav=o=>{doc.body.classList.toggle('nav-open',o);menu.setAttribute('aria-expanded',o)};
+menu.onclick=()=>setNav(!doc.body.classList.contains('nav-open'));scrim.onclick=()=>setNav(false);
+side.addEventListener('click',e=>{if(e.target.closest('a'))setNav(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')setNav(false)});
+/* scroll spy and reading progress */
+const links=[...side.querySelectorAll('.toc a')],where=top.querySelector('.where'),bar=side.querySelector('.prog i');
+const spy=()=>{const y=innerHeight*.3;let cur=ORDER[0];for(const c of ORDER){if(chapters[c.k].getBoundingClientRect().top<=y)cur=c}
+  links.forEach(a=>a.classList.toggle('active',a.dataset.k===cur.k));where.textContent=cur.n+' · '+cur.t;
+  const max=doc.documentElement.scrollHeight-innerHeight;bar.style.width=(max>0?scrollY/max*100:0)+'%'};
+addEventListener('scroll',()=>requestAnimationFrame(spy),{passive:true});addEventListener('resize',spy);
+
+/* ---------- 5. case picker: category tabs that filter scenario cards ---------- */
+const CAT=[['Transfer','--c-transfer','The normal path of a payment, and every way the API refuses a bad one.'],
+ ['Concurrency','--c-concurrency','Many requests touching the same accounts at the same moment.'],
+ ['Failures','--c-failures','A node, a connection, the load balancer or the pool failing mid-way.'],
+ ['Database','--c-database','The schema, Raft replication, and the everyday account operations.']];
+const catOf=id=>GROUPS.findIndex(g=>g[1].includes(id));
+const pick=doc.querySelector('#pick');let shown=0;
+const ccv=i=>`var(${CAT[i]?CAT[i][1]:'--blue'})`;
+const drawPick=()=>{const playingCat=catOf(SCEN[sc][0]);
+  pick.className='picker';
+  pick.innerHTML=`<div class="cat-tabs" role="tablist" aria-label="Case categories">${GROUPS.map((g,i)=>`<button class="cat-tab${i===playingCat?' playing':''}" role="tab" data-cat="${i}" aria-selected="${i===shown}" style="--cc:${ccv(i)}"><span class="dot"></span>${L(g[0])}<span class="cnt">${g[1].length}</span></button>`).join('')}</div>
+   <div class="cat-desc"><b>${L(GROUPS[shown][0])}:</b> ${CAT[shown]?CAT[shown][2]:''}</div>
+   <div class="scen-grid swap" role="tabpanel">${GROUPS[shown][1].map((id,k)=>{const s=SCEN.find(x=>x[0]===id),d=DEEP[id]?L(DEEP[id][0]):'';return `<button class="scen${id===SCEN[sc][0]?' on':''}" data-id="${id}" style="--cc:${ccv(shown)}"><span class="no">${String(k+1).padStart(2,'0')}</span><span class="t">${L(s[1])}</span><span class="d">${d}</span><span class="m">${s[3].length} steps</span></button>`}).join('')}</div>`};
+pick.onclick=e=>{const t=e.target.closest('[data-cat]');if(t){shown=+t.dataset.cat;drawPick();return}
+  const b=e.target.closest('[data-id]');if(!b)return;sc=SCEN.findIndex(s=>s[0]===b.dataset.id);st=0;playing=true;render();doc.querySelector('#player').scrollIntoView({behavior:'smooth',block:'start'})};
+pick.onkeydown=e=>{const t=e.target.closest('[data-cat]');if(!t||!['ArrowLeft','ArrowRight'].includes(e.key))return;e.stopPropagation();shown=(shown+(e.key==='ArrowRight'?1:GROUPS.length-1))%GROUPS.length;drawPick();pick.querySelector(`[data-cat="${shown}"]`).focus()};
+
+/* ---------- 6. player: now-playing line, legend, explanation headings ---------- */
+const player=doc.querySelector('#player');
+const now=h('div',{class:'nowbar'},`<span class="pill"></span><strong></strong><span class="stepinfo"></span>`);player.prepend(now);
+const legend=h('details',{class:'legend'},`<summary>How to read the animation</summary><div class="lg">
+ <div><span class="sw" style="background:var(--blue);color:#fff">✉</span><span><b>Blue message:</b> a request or SQL statement on its way.</span></div>
+ <div><span class="sw" style="background:var(--green);color:#fff">✉</span><span><b>Green message:</b> a successful answer coming back.</span></div>
+ <div><span class="sw" style="background:var(--red);color:#fff">✉</span><span><b>Red message:</b> an error or a refused request.</span></div>
+ <div><span class="sw" style="background:var(--amber);color:#fff">✉</span><span><b>Amber message:</b> locking or Raft replication traffic.</span></div>
+ <div><span class="sw">★</span><span><b>Leaseholder:</b> the node that serves reads and coordinates writes for the range.</span></div>
+ <div><span class="sw">▦</span><span><b>FastAPI pool slots:</b> how many of the 20 pooled connections are busy.</span></div>
+ <div><span class="sw">🔒</span><span><b>Locked row:</b> held by the open transaction with SELECT … FOR UPDATE.</span></div>
+ <div><span class="sw">🟡</span><span><b>Transaction workspace:</b> yellow while writes are pending, green after COMMIT, red after ROLLBACK.</span></div>
+ <div><span class="sw">📄</span><span><b>Copy:</b> the committed write replicated to each live node.</span></div>
+ <div><span class="sw">💥</span><span><b>Red dashed node:</b> a node that is down; its wire is cut.</span></div>
+ <div><span class="sw">❄️</span><span><b>Frozen account:</b> cannot send or receive money.</span></div>
+ <div><span class="sw">▤</span><span><b>Tables below:</b> highlighted rows are uncommitted; the code panel highlights the line that runs.</span></div></div>`);
+doc.querySelector('#cap').after(legend);player.querySelector('.stagebox').after(h('p',{class:'swipe'},'Swipe the animation sideways to see all three database nodes.'));
+const stageEl=player.querySelector('.stage');const bh=h('p',{class:'sub-h behind'},'Behind the scenes · the database tables and the code for this step');stageEl.before(bh);
+const deep=doc.querySelector('#deep');const dh=h('p',{class:'sub-h deep-wrap'},'Understanding this case');deep.before(dh);
+const sync=()=>{const s=SCEN[sc],ci=catOf(s[0]);
+  now.style.setProperty('--cc',ccv(ci));now.querySelector('.pill').textContent=L(GROUPS[ci][0]);now.querySelector('strong').textContent=L(s[1]);
+  now.querySelector('.stepinfo').textContent=`Step ${st+1} of ${s[3].length}`;
+  if(!pick.querySelector(`.scen[data-id="${s[0]}"]`)||!pick.querySelector('.scen.on')||pick.querySelector('.scen.on').dataset.id!==s[0]){if(playing&&ci!==shown)shown=ci;drawPick()}
+  else pick.querySelectorAll('.cat-tab').forEach((b,i)=>b.classList.toggle('playing',i===ci))};
+const base=render;render=function(){base.apply(this,arguments);sync()};
+doc.querySelector('#heroPlay').onclick=()=>{sc=0;st=0;playing=true;shown=0;render();player.scrollIntoView({behavior:'smooth',block:'start'})};
+doc.querySelector('#present').textContent='⛶ Present';
+
+/* ---------- 7. labs: one scene at a time, chosen from tabs ---------- */
+if(typeof labs!=='undefined'&&labs.length){const box=doc.querySelector('#labbox');const tabs=h('div',{class:'lab-tabs',role:'tablist'});
+  tabs.innerHTML=labs.map((l,i)=>`<button role="tab" data-lab="${i}" aria-selected="${i===0}"><i>${i+1}</i>${L(l.title)}</button>`).join('');box.before(tabs);
+  const show=i=>{labs.forEach((l,k)=>{l.el.classList.toggle('hide',k!==i);if(k!==i){l.vis=false;l.tick()}});tabs.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-selected',k===i));labs[i].cv.fit();labs[i].draw()};
+  tabs.onclick=e=>{const b=e.target.closest('[data-lab]');if(b)show(+b.dataset.lab)};show(0)}
+
+drawPick();sync();spy();
+if(location.hash){const t=doc.querySelector(location.hash);if(t)setTimeout(()=>t.scrollIntoView(),60)}
+})();
+</script>
+</body></html>
