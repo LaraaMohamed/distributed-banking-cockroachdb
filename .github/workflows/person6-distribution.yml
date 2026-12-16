@@ -1,7 +1,7 @@
 name: Person 6 distribution verification
 on:
   push:
-    branches: [main, person6-submission]
+    branches: [main, person6-submission, person6-final-full-project]
     paths:
       - 'app/**'
       - 'schema/**'
